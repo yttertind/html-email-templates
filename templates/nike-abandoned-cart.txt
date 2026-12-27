@@ -1,0 +1,68 @@
+Free delivery on everything over 20 kilos (https://example.com/delivery)
+
+Heft
+
+Ready when you are.
+
+Your cart is just how you left it.
+
+View Cart: https://example.com/cart
+
+Black kettlebell with orange bands: https://example.com/kettlebell-16
+
+Heft Kettlebell, 16 kg
+€79
+
+View Cart: https://example.com/cart
+
+You May Also Like
+
+Hex Dumbbells, 8 kg: https://example.com/dumbbells
+Hex Dumbbells, 8 kg
+€64
+Shop (https://example.com/dumbbells)
+
+Slam Ball, 6 kg: https://example.com/ball
+Slam Ball, 6 kg
+€42
+Shop (https://example.com/ball)
+
+Ridge Roller: https://example.com/roller
+Ridge Roller
+€29
+Shop (https://example.com/roller)
+
+Steel Bottle, 0.7 l: https://example.com/bottle
+Steel Bottle, 0.7 l
+€24
+Shop (https://example.com/bottle)
+
+For Heft Members
+
+Ask Somebody Who Lifts
+
+Our coaches answer every day. Ask which weight to start with, or how to stop your back from hurting.
+
+Chat With a Coach: https://example.com/coach
+
+For Heft Members
+
+Free Delivery. Try It at Home. Send It Back If It Isn’t Right.
+
+You have 60 days, and we pay the return, even for the heavy ones. It’s better as a member.
+
+Log In: https://example.com/login
+
+Heft
+
+Weights (https://example.com/weights)
+Mats (https://example.com/mats)
+Balls (https://example.com/balls)
+Sale (https://example.com/sale)
+
+Free delivery for members. Read more (https://example.com/members).
+© 2026 Heft, {{company_address}}
+
+In the browser (https://example.com/web) Privacy (https://example.com/privacy) Help (https://example.com/help) Unsubscribe ({{unsubscribe_url}})
+
+Unofficial example of how Nike builds its reminder about a cart. Not made by or sent from Nike. The name, words and pictures are our own, not Nike’s.

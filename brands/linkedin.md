@@ -2,7 +2,7 @@
 
 Work network. 5 emails described. The same facts for code: [`linkedin.json`](linkedin.json).
 
-<table><tr><td valign="top" width="170"><a href="#new-message"><img src="sketches/linkedin/message.svg" width="150" alt="Sketch: New message"></a><br>New message</td><td valign="top" width="170"><a href="#unread-messages"><img src="sketches/linkedin/messages-digest.svg" width="150" alt="Sketch: Unread messages"></a><br>Unread messages</td><td valign="top" width="170"><a href="#how-your-posts-did"><img src="sketches/linkedin/post-numbers.svg" width="150" alt="Sketch: How your posts did"></a><br>How your posts did</td><td valign="top" width="170"><a href="#new-jobs"><img src="sketches/linkedin/jobs.svg" width="150" alt="Sketch: New jobs"></a><br>New jobs</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#how-your-posts-did"><img src="../pictures/linkedin-post-numbers.webp" width="150" alt="Picture: How your posts did"></a><br>How your posts did</td><td valign="top" width="170"><a href="#new-message"><img src="sketches/linkedin/message.svg" width="150" alt="Picture: New message"></a><br>New message</td><td valign="top" width="170"><a href="#unread-messages"><img src="sketches/linkedin/messages-digest.svg" width="150" alt="Picture: Unread messages"></a><br>Unread messages</td><td valign="top" width="170"><a href="#new-jobs"><img src="sketches/linkedin/jobs.svg" width="150" alt="Picture: New jobs"></a><br>New jobs</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -52,6 +52,8 @@ What makes an email look like LinkedIn:
 
 **Source:** an email we received, 2026
 
+**Start from:** [Comment notification](../templates/comment-notification.html)
+
 </td></tr></table>
 
 ### Unread messages
@@ -70,11 +72,13 @@ What makes an email look like LinkedIn:
 
 **Source:** an email we received, 2026
 
+**Start from:** [LinkedIn post numbers](../templates/linkedin-post-numbers.html)
+
 </td></tr></table>
 
 ### How your posts did
 
-<table><tr><td width="230" valign="top"><img src="sketches/linkedin/post-numbers.svg" width="210" alt="Sketch of LinkedIn&#x27;s email: How your posts did"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/linkedin-post-numbers.webp" width="210" alt="Unofficial example of LinkedIn&#x27;s email: How your posts did"></td><td valign="top">
 
 **Kind:** [Weekly summary](by-type.md#weekly-summary)
 
@@ -89,6 +93,8 @@ What makes an email look like LinkedIn:
 **From top to bottom:** logo, heading, 4 large numbers (in boxes), outlined button, footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/last-week-your-posts-got-60175-views), 14 January 2026; an email we received, 2026
+
+**Unofficial example:** [a whole email built like this one](../templates/linkedin-post-numbers.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
@@ -108,6 +114,8 @@ What makes an email look like LinkedIn:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/9-new-jobs-for-customer-success-manager), 17 March 2022
 
+**Start from:** [Spotify concerts near you](../templates/spotify-concerts-near-you.html)
+
 </td></tr></table>
 
 ### Comment on a post
@@ -120,6 +128,8 @@ What makes an email look like LinkedIn:
 
 **Source:** an email we received, 2026
 
+**Start from:** [Comment notification](../templates/comment-notification.html)
+
 ---
 
-Not connected to LinkedIn. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to LinkedIn. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

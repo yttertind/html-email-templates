@@ -15,12 +15,13 @@
     "body": {"size": 16, "line": 28, "color": "#000000"},
     "button": {"background": "#000000", "color": "#ffffff", "radius": 0, "height": 48, "fontSize": 16},
     "logo": "The word Uber at the top left, 69 by 24. The total and the date stand small at the top right.",
-    "images": "Flat drawings, 144 by 144 in receipts and 700 by 200 to 350 in campaigns."
+    "images": "Flat drawings, 144 by 144 in receipts and 700 by 200 to 350 in campaigns.",
+    "dark": "The footer is black. The email has no version for dark mode."
   },
   "signature": [
-    "Every corner is square.",
-    "A receipt opens with the total twice: small at the top right, then at 44 pixels beside the word Total.",
-    "The colored field behind the greeting tells products apart, cream (#fff2d9) for food.",
+    "Older emails have square corners. The receipt of 2026 has boxes with corners of 16 pixels and gray pills (#f3f3f3).",
+    "A receipt says thanks at 44 pixels and shows the total at 32, before any detail.",
+    "The colored field behind the greeting tells products apart: gray (#e8e8e8) for rides, cream (#fff2d9) for food.",
     "The footer is black."
   ],
   "emails": [
@@ -33,19 +34,28 @@
       "basis": "observed",
       "subject": "Your {weekday} {part of the day} trip with Uber",
       "layout": [
+        {"block": "section", "background": "#e8e8e8"},
         {"block": "logo"},
-        {"block": "text", "count": 1, "align": "right", "note": "total, date"},
+        {"block": "text", "count": 1, "align": "right", "note": "date, time"},
         {"block": "heading", "note": "thanks"},
-        {"block": "image", "height": 144, "inset": true, "note": "drawing"},
+        {"block": "image", "height": 160, "inset": true, "note": "drawing of the car"},
+        {"block": "section", "background": "#ffffff"},
         {"block": "total"},
-        {"block": "rows", "count": 4, "note": "fare, tolls, waiting"},
-        {"block": "divider"},
+        {"block": "rows", "count": 2, "note": "trip, tip"},
+        {"block": "heading", "size": 24, "note": "payment"},
         {"block": "rows", "count": 1, "note": "card"},
-        {"block": "list", "count": 1, "note": "driver and car"},
-        {"block": "button", "align": "left"},
+        {"block": "buttons", "count": 2, "note": "pay another way, save as PDF"},
+        {"block": "heading", "size": 24, "note": "your trip"},
+        {"block": "list", "count": 1, "note": "car, distance and minutes"},
+        {"block": "map", "height": 319, "note": "beside the two addresses"},
+        {"block": "box"},
+        {"block": "text", "count": 1, "note": "the driver and the rating"},
+        {"block": "button", "full": true, "note": "rate or tip"},
+        {"block": "endbox"},
+        {"block": "grid", "columns": 2, "rows": 1, "note": "help, lost things"},
         {"block": "footer", "background": "#000000"}
       ],
-      "style": {"buttonBackground": "#276ef1"},
+      "style": {"buttonBackground": "#f3f3f3", "buttonColor": "#000000"},
       "sources": [
         {
           "kind": "gallery",

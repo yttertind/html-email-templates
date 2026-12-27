@@ -2,7 +2,7 @@
 
 Issue tracker. 2 emails described. The same facts for code: [`linear.json`](linear.json).
 
-<table><tr><td valign="top" width="170"><a href="#welcome"><img src="sketches/linear/welcome.svg" width="150" alt="Sketch: Welcome"></a><br>Welcome</td><td valign="top" width="170"><a href="#unread-notifications"><img src="sketches/linear/digest.svg" width="150" alt="Sketch: Unread notifications"></a><br>Unread notifications</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#welcome"><img src="sketches/linear/welcome.svg" width="150" alt="Picture: Welcome"></a><br>Welcome</td><td valign="top" width="170"><a href="#unread-notifications"><img src="sketches/linear/digest.svg" width="150" alt="Picture: Unread notifications"></a><br>Unread notifications</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -49,7 +49,7 @@ What makes an email look like Linear:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/welcome-to-linear), 10 January 2023
 
-**Start from:** [our welcome & first steps template](../templates/welcome.html)
+**Start from:** [Discord welcome](../templates/discord-welcome.html)
 
 </td></tr></table>
 
@@ -69,8 +69,10 @@ What makes an email look like Linear:
 
 **Source:** an email we received, 2026; [the brand's help page](https://linear.app/docs/notifications), read 27 December 2026
 
+**Start from:** [LinkedIn post numbers](../templates/linkedin-post-numbers.html)
+
 </td></tr></table>
 
 ---
 
-Not connected to Linear. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Linear. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

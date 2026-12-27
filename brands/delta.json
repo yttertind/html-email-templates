@@ -15,7 +15,7 @@
     "body": {"size": 14, "line": 20, "color": "#7c828a"},
     "logo": "At the top left. Name, member number, status and miles stand at the top right.",
     "images": "A wide photo of the place, 600 by 383.",
-    "dark": "The flight confirmation is dark navy (#001e3c)."
+    "dark": "The top of the flight confirmation is navy (#091426). The rest is white."
   },
   "signature": [
     "The airport codes are the heading, up to 72 pixels.",
@@ -32,18 +32,18 @@
       "basis": "inferred",
       "subject": "Your flight confirmation: {airport}",
       "layout": [
-        {"block": "section", "background": "#001e3c"},
+        {"block": "section", "background": "#091426"},
         {"block": "logo"},
         {"block": "text", "count": 1, "align": "right", "note": "member line"},
         {"block": "heading", "size": 42, "align": "center", "note": "from and to"},
         {"block": "text", "count": 1, "align": "center", "note": "confirmation number"},
+        {"block": "section", "background": "#fffffe"},
         {"block": "rows", "count": 4, "note": "the flights"},
         {"block": "rows", "count": 3, "note": "passengers, seats"},
         {"block": "total"},
         {"block": "text", "count": 3},
         {"block": "footer"}
       ],
-      "style": {"page": "#001e3c", "surface": "#001e3c", "text": "#ffffff"},
       "sources": [
         {
           "kind": "gallery",

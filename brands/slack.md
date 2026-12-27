@@ -2,7 +2,7 @@
 
 Chat for teams. 6 emails described. The same facts for code: [`slack.json`](slack.json).
 
-<table><tr><td valign="top" width="170"><a href="#confirmation-code"><img src="sketches/slack/code.svg" width="150" alt="Sketch: Confirmation code"></a><br>Confirmation code</td><td valign="top" width="170"><a href="#invitation-to-a-workspace"><img src="sketches/slack/invite.svg" width="150" alt="Sketch: Invitation to a workspace"></a><br>Invitation to a workspace</td><td valign="top" width="170"><a href="#trial-ends"><img src="sketches/slack/trial-ends.svg" width="150" alt="Sketch: Trial ends"></a><br>Trial ends</td><td valign="top" width="170"><a href="#old-messages-go"><img src="sketches/slack/messages-deleted.svg" width="150" alt="Sketch: Old messages go"></a><br>Old messages go</td><td valign="top" width="170"><a href="#we-miss-you"><img src="sketches/slack/come-back.svg" width="150" alt="Sketch: We miss you"></a><br>We miss you</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#trial-ends"><img src="../pictures/slack-trial-ends.webp" width="150" alt="Picture: Trial ends"></a><br>Trial ends</td><td valign="top" width="170"><a href="#confirmation-code"><img src="sketches/slack/code.svg" width="150" alt="Picture: Confirmation code"></a><br>Confirmation code</td><td valign="top" width="170"><a href="#invitation-to-a-workspace"><img src="sketches/slack/invite.svg" width="150" alt="Picture: Invitation to a workspace"></a><br>Invitation to a workspace</td><td valign="top" width="170"><a href="#old-messages-go"><img src="sketches/slack/messages-deleted.svg" width="150" alt="Picture: Old messages go"></a><br>Old messages go</td><td valign="top" width="170"><a href="#we-miss-you"><img src="sketches/slack/come-back.svg" width="150" alt="Picture: We miss you"></a><br>We miss you</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -54,7 +54,7 @@ What makes an email look like Slack:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/slack-confirmation-code), 11 September 2025
 
-**Start from:** [our one-time login code template](../templates/login-code.html)
+**Start from:** [Login code](../templates/login-code.html)
 
 </td></tr></table>
 
@@ -76,7 +76,7 @@ What makes an email look like Slack:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/smiles-davis-has-invited-you-to-join-a-slack-workspace), 23 May 2018
 
-**Start from:** [our team invitation template](../templates/team-invitation.html)
+**Start from:** [GitHub team invitation](../templates/github-team-invitation.html)
 
 </td></tr></table>
 
@@ -90,9 +90,11 @@ What makes an email look like Slack:
 
 **Source:** [the brand's help page](https://slack.com/intl/en-ca/help/articles/360042339754-Guide-to-email-notifications), read 27 December 2026
 
+**Start from:** [Comment notification](../templates/comment-notification.html)
+
 ### Trial ends
 
-<table><tr><td width="230" valign="top"><img src="sketches/slack/trial-ends.svg" width="210" alt="Sketch of Slack&#x27;s email: Trial ends"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/slack-trial-ends.webp" width="210" alt="Unofficial example of Slack&#x27;s email: Trial ends"></td><td valign="top">
 
 **Kind:** [Trial ending](by-type.md#trial-ending)
 
@@ -106,7 +108,7 @@ What makes an email look like Slack:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/rges-free-trial-of-slack-pro-ends-in-7-days), 8 January 2026
 
-**Start from:** [our subscription renewal template](../templates/subscription-renewal.html)
+**Unofficial example:** [a whole email built like this one](../templates/slack-trial-ends.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
@@ -126,7 +128,7 @@ What makes an email look like Slack:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-messages-will-be-deleted-soon-upgrade-with-50-off-slack-pro), 30 January 2025
 
-**Start from:** [our promotional offer template](../templates/promotional-offer.html)
+**Start from:** [DoorDash grocery offer](../templates/doordash-grocery-offer.html)
 
 </td></tr></table>
 
@@ -146,10 +148,10 @@ What makes an email look like Slack:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-slack-workspace-misses-you-smiles-davis), 25 February 2025
 
-**Start from:** [our win-back campaign template](../templates/win-back.html)
+**Start from:** [Duolingo win-back](../templates/duolingo-win-back.html)
 
 </td></tr></table>
 
 ---
 
-Not connected to Slack. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Slack. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

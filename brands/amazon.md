@@ -2,7 +2,7 @@
 
 Online shop. 4 emails described. The same facts for code: [`amazon.json`](amazon.json).
 
-<table><tr><td valign="top" width="170"><a href="#order-confirmation"><img src="sketches/amazon/order.svg" width="150" alt="Sketch: Order confirmation"></a><br>Order confirmation</td><td valign="top" width="170"><a href="#gift-card"><img src="sketches/amazon/gift-card.svg" width="150" alt="Sketch: Gift card"></a><br>Gift card</td><td valign="top" width="170"><a href="#your-gift-was-opened-or-delivered"><img src="sketches/amazon/gift-delivered.svg" width="150" alt="Sketch: Your gift was opened or delivered"></a><br>Your gift was opened or delivered</td><td valign="top" width="170"><a href="#prime-renews-soon"><img src="sketches/amazon/prime-renews.svg" width="150" alt="Sketch: Prime renews soon"></a><br>Prime renews soon</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#order-confirmation"><img src="../pictures/amazon-order-confirmation.webp" width="150" alt="Picture: Order confirmation"></a><br>Order confirmation</td><td valign="top" width="170"><a href="#prime-renews-soon"><img src="../pictures/amazon-membership-renewal.webp" width="150" alt="Picture: Prime renews soon"></a><br>Prime renews soon</td><td valign="top" width="170"><a href="#gift-card"><img src="sketches/amazon/gift-card.svg" width="150" alt="Picture: Gift card"></a><br>Gift card</td><td valign="top" width="170"><a href="#your-gift-was-opened-or-delivered"><img src="sketches/amazon/gift-delivered.svg" width="150" alt="Picture: Your gift was opened or delivered"></a><br>Your gift was opened or delivered</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -27,7 +27,7 @@ Online shop. 4 emails described. The same facts for code: [`amazon.json`](amazon
 | **Button** | `#ffd814` with `#0f1111` words, 33 px high, corners 24 px, 13 px words |
 | **Logo** | At the top left, with the title of the email at the right on the same line. |
 | **Pictures** | Small product photos. Gift emails show the card at 500 by 309. |
-| **Dark** | The Prime notice is dark (#181a1a) with a yellow pill. |
+| **Dark** | The Prime notice has its own version for dark mode (#181a1a). |
 
 What makes an email look like Amazon:
 
@@ -39,7 +39,7 @@ What makes an email look like Amazon:
 
 ### Order confirmation
 
-<table><tr><td width="230" valign="top"><img src="sketches/amazon/order.svg" width="210" alt="Sketch of Amazon&#x27;s email: Order confirmation"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/amazon-order-confirmation.webp" width="210" alt="Unofficial example of Amazon&#x27;s email: Order confirmation"></td><td valign="top">
 
 **Kind:** [Order confirmation](by-type.md#order-confirmation)
 
@@ -55,7 +55,7 @@ What makes an email look like Amazon:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-amazoncom-order-111-7438081-0136219), 18 February 2021
 
-**Start from:** [our order confirmation template](../templates/order-confirmation.html)
+**Unofficial example:** [a whole email built like this one](../templates/amazon-order-confirmation.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
@@ -97,13 +97,13 @@ What makes an email look like Amazon:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/a-gift-from-smiles-davis-was-delivered), 24 September 2020
 
-**Start from:** [our shipping notification template](../templates/shipping-notification.html)
+**Start from:** [Shipping notification](../templates/shipping-notification.html)
 
 </td></tr></table>
 
 ### Prime renews soon
 
-<table><tr><td width="230" valign="top"><img src="sketches/amazon/prime-renews.svg" width="210" alt="Sketch of Amazon&#x27;s email: Prime renews soon"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/amazon-membership-renewal.webp" width="210" alt="Unofficial example of Amazon&#x27;s email: Prime renews soon"></td><td valign="top">
 
 **Kind:** [Renewal notice](by-type.md#renewal-notice)
 
@@ -113,16 +113,16 @@ What makes an email look like Amazon:
 
 **Subject:** Your Prime membership renews soon
 
-**Differs from the brand's usual look:** behind the email `#181a1a`, the email `#181a1a`, text `#ffffff`
+**Differs from the brand's usual look:** text `#0f1111`
 
-**From top to bottom:** background turns `#181a1a`, logo, heading of 28 px, 2 paragraphs (date and price), button, 3 list items, footer
+**From top to bottom:** logo, full-width picture, 272 px high, 3 paragraphs (date and price), button, heading of 20 px, grid of 3 by 2 (what the membership gives), background turns `#f0f2f2`, footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/smiles-davis-your-prime-membership-renews-soon), 11 July 2024
 
-**Start from:** [our subscription renewal template](../templates/subscription-renewal.html)
+**Unofficial example:** [a whole email built like this one](../templates/amazon-membership-renewal.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
 ---
 
-Not connected to Amazon. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Amazon. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

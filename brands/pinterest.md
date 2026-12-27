@@ -2,7 +2,7 @@
 
 Pictures and ideas. 2 emails described. The same facts for code: [`pinterest.json`](pinterest.json).
 
-<table><tr><td valign="top" width="170"><a href="#new-pictures-for-a-board"><img src="sketches/pinterest/new-pins.svg" width="150" alt="Sketch: New pictures for a board"></a><br>New pictures for a board</td><td valign="top" width="170"><a href="#people-to-follow"><img src="sketches/pinterest/creators.svg" width="150" alt="Sketch: People to follow"></a><br>People to follow</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#new-pictures-for-a-board"><img src="sketches/pinterest/new-pins.svg" width="150" alt="Picture: New pictures for a board"></a><br>New pictures for a board</td><td valign="top" width="170"><a href="#people-to-follow"><img src="sketches/pinterest/creators.svg" width="150" alt="Picture: People to follow"></a><br>People to follow</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -48,6 +48,8 @@ What makes an email look like Pinterest:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/10-new-pins-for-your-inspired-homes), 22 June 2016
 
+**Start from:** [Spotify concerts near you](../templates/spotify-concerts-near-you.html)
+
 </td></tr></table>
 
 ### People to follow
@@ -62,14 +64,16 @@ What makes an email look like Pinterest:
 
 **Subject:** Here are creators you might like
 
-**Differs from the brand's usual look:** behind the email `#111111`, the email `#111111`, text `#ffffff`
+**Differs from the brand's usual look:** text `#111111`, button `#e60023`
 
-**From top to bottom:** background turns `#111111`, logo, heading, grid of 3 by 3 (portraits with a follow button), footer
+**From top to bottom:** logo, heading, grid of 3 by 3 (portraits with a follow button), button, footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/here-are-creators-you-might-like), 3 January 2022
+
+**Start from:** [Spotify concerts near you](../templates/spotify-concerts-near-you.html)
 
 </td></tr></table>
 
 ---
 
-Not connected to Pinterest. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Pinterest. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

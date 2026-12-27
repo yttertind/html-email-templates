@@ -1,0 +1,109 @@
+Read in the browser (https://example.com/web)
+
+Tern Air
+Tern Club 6210 4471
+Silver, 18,240 points
+
+ALEX
+MORGAN
+Thu 17 September
+OSL → LIS
+Booking code
+XK4T9M
+
+You’re going to Lisbon.
+
+Two flights, one bag, and a window seat all the way.
+
+Flight 1 of 2: TRN 1417
+
+Boarding closes 06:55
+07:10 1h 50m 09:00
+
+OSL
+Oslo
+AMS
+Amsterdam
+
+On board
+Main cabin
+Seat
+14A
+
+Wi-Fi Breakfast 1 bag
+
+Change planes in Amsterdam, 2h 05m
+
+Flight 2 of 2: TRN 602
+
+Boarding closes 10:50
+11:05 2h 55m 13:00
+
+AMS
+Amsterdam
+LIS
+Lisbon
+
+On board
+Main cabin
+Seat
+22A
+
+Wi-Fi Films Lunch Power
+
+All times are local. Doors close 15 minutes before departure.
+
+See or change the trip: https://example.com/trip
+
+Before you go
+
+Check in on the phone
+Opens 24 hours before, on Wednesday at 07:10.
+
+Check in ➔ (https://example.com/checkin)
+
+Look at your passport
+It should be valid for three months after you come home.
+
+What you need ➔ (https://example.com/documents)
+
+One bag, 23 kilos
+And one small one under the seat. More bags cost less in advance.
+
+Add a bag ➔ (https://example.com/bags)
+
+Be there by 05:40
+Mornings are busy at Oslo. The bag desk opens at 04:30.
+
+Oslo airport ➔ (https://example.com/airport)
+
+Change your seat
+Row 12 has more space for your legs, from €19.
+
+Pick a seat ➔ (https://example.com/seats)
+
+Things you can’t bring
+Batteries go in the cabin bag, never in the big one.
+
+See the list ➔ (https://example.com/safety)
+
+We’re here to help
+
+Write to us: https://example.com/chat
+Call us: https://example.com/call
+Find an answer: https://example.com/help
+
+After you land
+
+Stay near the river
+Tern Club members get a third night for free at 40 hotels in and around Lisbon, and points for all three.
+
+See the hotels: https://example.com/hotels
+
+This is your booking, not a boarding pass. The full receipt is on the trip page. Seats and times can change, and we write to you when they do.
+
+Terms of carriage (https://example.com/terms) · Privacy (https://example.com/privacy) · Email settings (https://example.com/settings)
+
+Tern Air, {{company_address}}
+
+Unofficial example of how Delta builds its flight confirmation. Not made by or sent from Delta. The name, words and pictures are our own, not Delta’s.

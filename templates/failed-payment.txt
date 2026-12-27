@@ -1,11 +1,20 @@
-Hi Alex, we could not process your $29.00 USD payment for Northstar Standard.
+Lanternhouse
 
-Your workspace is still available. We will try the payment again on September 13, 2026.
+Your card was declined
 
-Update payment method: https://example.com/billing/payment-method
+Hi Alex, your bank said no to the payment for September. That is often just an expired card. You can keep watching until 12 September.
 
-Check that your card details are current and that your bank allows the payment. Billing help: https://example.com/billing/help
+Update your card: https://example.com/billing
 
----
-Northstar
-Help: https://example.com/help
+Plan: Two screens
+Amount: €11.99
+Card: Visa ending in 4242
+We try again on: 8 September
+
+Nothing is lost. If the payment does not work out, we pause your plan, and your profiles, watchlist and the place where you stopped are kept for ten months.
+
+Is your card fine? Write to us (https://example.com/help) and a person will answer.
+
+Help (https://example.com/help) Account (https://example.com/account)
+
+Lanternhouse, {{company_address}}

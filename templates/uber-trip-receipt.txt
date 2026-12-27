@@ -1,0 +1,72 @@
+Pippin
+4 Sep 2026
+21:04
+
+Thanks for riding, Alex
+
+We hope you had a good evening.
+
+Total: €18.40
+
+Trip: €16.90
+
+Tip for Nadia: €1.50
+
+Payment
+
+Visa ending in 4242
+4 Sep 2026, 21:19
+€18.40
+
+Want to pay another way?
+Switch: https://example.com/pay
+Save the receipt as a PDF
+Download PDF: https://example.com/receipt.pdf
+Go to the trip page (https://example.com/trip) to read more and to get an invoice.
+The price does not include fees that your bank may add. Ask your bank about those.
+
+Your trip
+
+Pippin Comfort
+6.2 kilometers, 14 minutes
+
+21:04
+Mill Road 18
+Southgate
+
+21:18
+Alder Street 142
+Harbour
+
+You rode with Nadia: 4.92
+
+Say thank you with stars or a tip.
+
+Rate or tip: https://example.com/rate
+
+See where you have been
+My trips (https://example.com/trips)
+
+Need help?
+We answer day and night, and a person reads it.
+
+Write to us: https://example.com/help
+
+Lost something?
+Tell us what it was, and we ask the driver.
+
+Report it: https://example.com/lost
+
+Pippin Rides
+{{company_address}}
+My account (https://example.com/account)
+
+Privacy (https://example.com/privacy)
+
+Terms (https://example.com/terms)
+
+Facebook: https://example.com/facebook
+Instagram: https://example.com/instagram
+YouTube: https://example.com/youtube
+
+Unofficial example of how Uber builds its trip receipt. Not made by or sent from Uber. The name, words and pictures are our own, not Uber’s.

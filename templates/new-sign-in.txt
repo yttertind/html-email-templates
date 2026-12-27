@@ -1,0 +1,27 @@
+Lanternhouse
+
+A new device just signed in
+
+Hi Alex, somebody opened Lanternhouse with your password on a laptop we have not seen before.
+
+Laptop, web browser
+Lisbon, Portugal*
+Friday 4 September, 19:52
+
+Was it you?
+
+Then you are done, and you can delete this email.
+
+Was it somebody else?
+
+Sign out every device and choose a new password. It takes about a minute, and your watchlist stays as it is.
+
+Sign out every device: https://example.com/devices/sign-out
+
+*We guess the place from the internet address, so it can be a town or two off.
+
+We send this each time a new device signs in. It cannot be turned off, because it protects your account.
+
+Help (https://example.com/help) Account (https://example.com/account)
+
+Lanternhouse, {{company_address}}

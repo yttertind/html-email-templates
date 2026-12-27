@@ -1,9 +1,17 @@
-Thanks for creating a Northstar account. Please confirm your email address to finish setting it up.
+One click, and you can start digging
 
-Confirm email address: https://example.com/verify-email
+Hi alexmorgan, please confirm that this address is yours:
+alex@example.com
 
-This confirmation link expires in 24 hours. If you did not create an account, no action is needed.
+Confirm email address: https://example.com/verify?token=TOKEN
 
----
-Northstar
-Help: https://example.com/help
+The button works for 24 hours.
+
+If the button does not work, open this address:
+https://example.com/verify?token=TOKEN
+
+Did you not make an account at Molehill? Then ignore this email, and nothing happens.
+
+Help (https://example.com/help) Privacy (https://example.com/privacy)
+
+Molehill, {{company_address}}

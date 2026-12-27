@@ -1,0 +1,39 @@
+Sprigg
+
+Alex, we got your order
+
+Order from
+Greenhill, Torggata
+Delivery
+Today, 16:00 to 17:00
+
+To
+Alex Morgan, Oslo
+If something is sold out
+Pick the closest thing
+
+You can add to the order until your shopper starts, usually around 15:20. Then you see each thing as it goes in the bag, and you can write to the shopper.
+
+Change the order: https://example.com/order
+
+Give a friend €10 off, and get €10 too. Send the code (https://example.com/invite)
+
+Items in your order
+23 things, €61.40 before the bags are weighed
+
+6 bananas 4 red apples 2 garlic 3 lemons 6 kiwis 2 pears
+
+See all 23: https://example.com/items
+
+Get it for iPhone: https://example.com/iphone
+Get it for Android: https://example.com/android
+
+Facebook: https://example.com/facebook
+Instagram: https://example.com/instagram
+YouTube: https://example.com/youtube
+
+You pay when the order is packed. The bank may hold a little more until then, because apples are sold by weight.
+Help (https://example.com/help) · Terms (https://example.com/terms) · Privacy (https://example.com/privacy) · Email settings (https://example.com/settings)
+Sprigg, {{company_address}}
+
+Unofficial example of how Instacart builds its order confirmation. Not made by or sent from Instacart. The name, words and pictures are our own, not Instacart’s.

@@ -1,14 +1,16 @@
 # What emails brands send, when, and how they look
 
-221 emails from 37 brands. For each one: what makes it go out, the timing, the subject, the parts from top to bottom, and the colors, type and measures. [See them by kind of email](by-type.md) instead.
+225 emails from 41 brands. For each one: what makes it go out, the timing, the subject, the parts from top to bottom, and the colors, type and measures. [See them by kind of email](by-type.md) instead.
 
 | Brand | What it is | Emails | Kinds |
 |---|---|---|---|
+| [AG1](ag1.md) | Greens powder | 1 | back in stock |
 | [Airbnb](airbnb.md) | Places to stay | 13 | welcome, new sign-in, booking confirmation, trip reminder, new message, review request, gift card, recommendations, product launch, new feature |
 | [Amazon](amazon.md) | Online shop | 4 | order confirmation, gift card, order delivered, renewal notice |
 | [Apple](apple.md) | Devices, apps and subscriptions | 8 | product launch, new feature, getting started, offer, renewal notice, price change |
 | [Asana](asana.md) | Work management | 2 | team invitation, welcome |
 | [Booking.com](booking-com.md) | Hotels and travel | 3 | offer, recommendations, newsletter |
+| [Canva](canva.md) | Design tool | 1 | event reminder |
 | [Delta Air Lines](delta.md) | Flights | 5 | booking confirmation, trip reminder, monthly recap, loyalty and rewards |
 | [Discord](discord.md) | Chat for communities | 2 | welcome, account about to close |
 | [DoorDash](doordash.md) | Food delivery | 6 | food order, new sign-in, offer, abandoned cart |
@@ -21,6 +23,7 @@
 | [Google](google.md) | Accounts and services | 5 | new sign-in, account change, year in review, account about to close |
 | [Headspace](headspace.md) | Meditation | 2 | welcome, recommendations |
 | [Instacart](instacart.md) | Groceries delivered | 2 | food order |
+| [Klaviyo](klaviyo.md) | Email tool for shops | 1 | customer story |
 | [Linear](linear.md) | Issue tracker | 2 | welcome, activity digest |
 | [LinkedIn](linkedin.md) | Work network | 5 | new message, activity digest, weekly summary, recommendations, comment or mention |
 | [Loom](loom.md) | Video messages | 5 | team invitation, milestone, welcome, monthly recap, year in review |
@@ -41,17 +44,18 @@
 | [Uber](uber.md) | Rides and food delivery | 12 | ride receipt, food order, login code, new sign-in, payment receipt, monthly recap, welcome, account about to close, gift card, offer, terms update |
 | [Venmo](venmo.md) | Payments between friends | 1 | money moved |
 | [Vercel](vercel.md) | Web hosting | 9 | getting started, weekly summary, year in review, new sign-in, account change, security alert, renewal notice, failed payment |
+| [Vimeo](vimeo.md) | Video for companies | 1 | event invitation |
 
 ## How we know
 
-Colors, type and measures were read from the HTML of the emails, at 760 pixels wide. For emails that we received, the order of the parts comes from the text. The timing is marked in four ways:
+Colors, type and measures were read from the HTML of the emails, at 760 pixels wide and in light mode. For emails that we received, the order of the parts comes from the text. The timing is marked in four ways:
 
 | `basis` | What it means | Emails |
 |---|---|---|
 | `documented` | The brand's help pages say so | 28 |
 | `observed` | Seen in emails we received | 49 |
 | `stated` | The email itself says so | 25 |
-| `inferred` | Our guess from the words of the email | 119 |
+| `inferred` | Our guess from the words of the email | 123 |
 
 Each email has its source and the date. Brands change their emails, and some of these are several years old, so look at the date before you call it their style today.
 
@@ -59,6 +63,7 @@ Each email has its source and the date. Brands change their emails, and some of 
 
 - `<brand>.json` holds the facts. `<brand>.md` is the same as a page.
 - [`index.json`](index.json) has every email on one line, with brand, kind, trigger, timing and subject.
+- `example` there names a whole HTML email of ours, built like that one, when there is one.
 - `sketches/<brand>/<email>.svg` is a simplified drawing of the parts, in the brand's colors and measures.
 
 The parts in `layout`, from top to bottom:

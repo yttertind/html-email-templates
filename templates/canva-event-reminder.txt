@@ -1,0 +1,35 @@
+Pastello
+
+Two sleeps until we show you everything
+
+Two sleeps to go: Pastello Open. Two people on a stage in front of a large picture: https://example.com/open
+
+Hi Alex,
+
+Pastello Open starts on Thursday 17 September at 19:00, Lisbon time. We have kept quiet about it for eleven months, and it has not been easy.
+
+You see it first, live from the stage, together with everyone else who makes things. Save the page for Thursday (https://example.com/open) so you don’t have to look for it.
+
+Add the stream to your calendar
+
+Google: https://example.com/google
+Apple: https://example.com/apple
+Outlook.com: https://example.com/outlook
+
+Office 365: https://example.com/office
+Yahoo: https://example.com/yahoo
+Other (.ics): https://example.com/ics
+
+Can’t make it at seven? The recording is up the same evening. Remind me when it is ready (https://example.com/recording).
+
+See you on Thursday,
+everyone at Pastello
+
+You get this because you signed up for Pastello Open. Stop emails about the event ({{unsubscribe_url}})
+
+Made with ♥ and too much coffee
+Pastello, {{company_address}}
+
+Help (https://example.com/help) · Privacy (https://example.com/privacy)
+
+Unofficial example of how Canva builds its event reminder. Not made by or sent from Canva. The name, words and pictures are our own, not Canva’s.

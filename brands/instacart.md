@@ -2,7 +2,7 @@
 
 Groceries delivered. 2 emails described. The same facts for code: [`instacart.json`](instacart.json).
 
-<table><tr><td valign="top" width="170"><a href="#order-confirmed"><img src="sketches/instacart/confirmed.svg" width="150" alt="Sketch: Order confirmed"></a><br>Order confirmed</td><td valign="top" width="170"><a href="#receipt-after-delivery"><img src="sketches/instacart/receipt.svg" width="150" alt="Sketch: Receipt after delivery"></a><br>Receipt after delivery</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#order-confirmed"><img src="../pictures/instacart-order-confirmation.webp" width="150" alt="Picture: Order confirmed"></a><br>Order confirmed</td><td valign="top" width="170"><a href="#receipt-after-delivery"><img src="sketches/instacart/receipt.svg" width="150" alt="Picture: Receipt after delivery"></a><br>Receipt after delivery</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -35,7 +35,7 @@ What makes an email look like Instacart:
 
 ### Order confirmed
 
-<table><tr><td width="230" valign="top"><img src="sketches/instacart/confirmed.svg" width="210" alt="Sketch of Instacart&#x27;s email: Order confirmed"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/instacart-order-confirmation.webp" width="210" alt="Unofficial example of Instacart&#x27;s email: Order confirmed"></td><td valign="top">
 
 **Kind:** [Food order](by-type.md#food-order)
 
@@ -50,6 +50,8 @@ What makes an email look like Instacart:
 **From top to bottom:** logo, heading of 22 px, grid of 2 by 1 (address, time), button, 5 list items (the goods), 4 fact rows, large total, footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-sprouts-express-order-is-confirmed-for-september-20), 28 September 2023
+
+**Unofficial example:** [a whole email built like this one](../templates/instacart-order-confirmation.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
@@ -69,8 +71,10 @@ What makes an email look like Instacart:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-instacart-order-receipt), 7 October 2019
 
+**Start from:** [Instacart order confirmation](../templates/instacart-order-confirmation.html)
+
 </td></tr></table>
 
 ---
 
-Not connected to Instacart. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Instacart. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

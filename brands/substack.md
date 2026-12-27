@@ -2,7 +2,7 @@
 
 Newsletters by writers. 1 email described. The same facts for code: [`substack.json`](substack.json).
 
-<table><tr><td valign="top" width="170"><a href="#your-reading-this-summer"><img src="sketches/substack/season-review.svg" width="150" alt="Sketch: Your reading this summer"></a><br>Your reading this summer</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#your-reading-this-summer"><img src="sketches/substack/season-review.svg" width="150" alt="Picture: Your reading this summer"></a><br>Your reading this summer</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -48,8 +48,10 @@ What makes an email look like Substack:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/you-read-214673-words-on-substack-this-summer), 25 September 2024
 
+**Start from:** [Strava monthly recap](../templates/strava-monthly-recap.html)
+
 </td></tr></table>
 
 ---
 
-Not connected to Substack. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Substack. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

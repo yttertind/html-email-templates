@@ -1,0 +1,873 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: MIT. Full license at the end of this file. -->
+<html
+  lang="en"
+  xmlns="http://www.w3.org/1999/xhtml"
+  xmlns:v="urn:schemas-microsoft-com:vml"
+  xmlns:o="urn:schemas-microsoft-com:office:office"
+>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="x-apple-disable-message-reformatting" />
+    <meta name="format-detection" content="telephone=no,address=no,email=no,date=no,url=no" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="supported-color-schemes" content="light dark" />
+    <title>Mira commented on your pull request</title>
+    <!--[if mso
+      ]><noscript
+        ><xml
+          ><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml
+        ></noscript
+      ><style>
+        * {
+          font-family: Arial, sans-serif !important;
+        }
+      </style><!
+    [endif]-->
+
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        -webkit-text-size-adjust: 100%;
+      }
+      table {
+        border-collapse: separate;
+        mso-table-lspace: 0;
+        mso-table-rspace: 0;
+      }
+      a {
+        color: inherit;
+      }
+      @media screen and (max-width: 620px) {
+        .pad {
+          padding-left: 24px !important;
+          padding-right: 24px !important;
+        }
+        .stack {
+          display: block !important;
+          width: 100% !important;
+          box-sizing: border-box;
+        }
+        .gap {
+          height: 28px !important;
+        }
+        .full {
+          max-width: 100% !important;
+          width: 100% !important;
+        }
+        .hide {
+          display: none !important;
+        }
+        .h {
+          font-size: 24px !important;
+          line-height: 31px !important;
+        }
+        .nc,
+        .na,
+        .nd {
+          padding: 0 5px !important;
+          width: 18px !important;
+        }
+      }
+      @media (prefers-color-scheme: dark) {
+        body,
+        .page {
+          background-color: #161110 !important;
+          color: #f3e9e4 !important;
+        }
+        .line {
+          border-color: #3a2f2b !important;
+        }
+        .box {
+          border-color: #3a2f2b !important;
+        }
+        .bar {
+          background-color: #241c1a !important;
+          border-color: #3a2f2b !important;
+        }
+        .muted,
+        .muted a,
+        .muted p {
+          color: #b5a59d !important;
+        }
+        .cc {
+          background-color: #161110 !important;
+          color: #d9ccc6 !important;
+        }
+        .nc {
+          background-color: #1e1715 !important;
+        }
+        .ca {
+          background-color: #12301c !important;
+          color: #c9f5d3 !important;
+        }
+        .na {
+          background-color: #184126 !important;
+          color: #8fcfa0 !important;
+        }
+        .cd {
+          background-color: #3a1613 !important;
+          color: #ffd5cf !important;
+        }
+        .nd {
+          background-color: #52201b !important;
+          color: #e09c93 !important;
+        }
+        .plus {
+          color: #5fd38a !important;
+        }
+        .minus {
+          color: #ff8f7e !important;
+        }
+        .act {
+          background-color: #ffb52e !important;
+          border-color: #ffb52e !important;
+        }
+        .act a {
+          color: #231a17 !important;
+        }
+      }
+    </style>
+  </head>
+  <body style="margin: 0; padding: 0; background-color: #ffffff; color: #231a17">
+    <div style="display: none; max-height: 0; overflow: hidden; opacity: 0; mso-hide: all" aria-hidden="true">
+      Would a plain loop be easier to read
+      here?&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;
+    </div>
+    <table
+      role="presentation"
+      class="page"
+      width="100%"
+      border="0"
+      cellpadding="0"
+      cellspacing="0"
+      bgcolor="#ffffff"
+      style="
+        background-color: #ffffff;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+        color: #231a17;
+      "
+    >
+      <tr>
+        <td align="center" style="padding: 0">
+          <!--[if mso]><table role="presentation" width="600" border="0" cellpadding="0" cellspacing="0"><tr><td><![endif]-->
+          <table
+            role="presentation"
+            width="100%"
+            border="0"
+            cellpadding="0"
+            cellspacing="0"
+            style="width: 100%; max-width: 600px; margin: 0 auto"
+          >
+            <tr>
+              <td class="pad" style="padding: 32px 32px 22px">
+                <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0">
+                  <tr>
+                    <td width="40" style="padding: 0; width: 40px">
+                      <img
+                        src="https://cdn.jsdelivr.net/gh/yttertind/html-email-templates@2.0.0/images/burrow-mark-light.png"
+                        width="40"
+                        height="40"
+                        alt="Molehill"
+                        style="display: block; border: 0"
+                      />
+                    </td>
+                    <td style="padding: 0 0 0 12px">
+                      <p style="margin: 0; font-size: 16px; line-height: 24px; color: inherit">
+                        fernhill / <b>tunnels</b>
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+            <tr>
+              <td class="pad" style="padding: 0 32px 26px">
+                <h1
+                  class="h"
+                  style="
+                    margin: 0;
+                    font-size: 28px;
+                    line-height: 35px;
+                    color: inherit;
+                    font-weight: 650;
+                    letter-spacing: -0.5px;
+                  "
+                >
+                  Stop digging when the ground is wet
+                  <span class="muted" style="font-weight: 400; color: #6b5c57">#218</span>
+                </h1>
+                <p style="margin: 12px 0 0; font-size: 15px; line-height: 26px; color: inherit">
+                  <span
+                    style="
+                      background-color: #1a7f45;
+                      color: #ffffff;
+                      border-radius: 14px;
+                      padding: 4px 12px;
+                      font-weight: 600;
+                      font-size: 13px;
+                    "
+                    >Open</span
+                  >&nbsp; 3 files, <span class="plus" style="color: #1a7f45; font-weight: 600">41 lines added</span>,
+                  <span class="minus" style="color: #c2331f; font-weight: 600">12 removed</span>
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td class="pad line" style="padding: 26px 32px 40px; border-top: 1px solid #e3dad5">
+                <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0">
+                  <tr>
+                    <td width="44" valign="top" style="padding: 0; width: 44px">
+                      <img
+                        src="https://cdn.jsdelivr.net/gh/yttertind/html-email-templates@2.0.0/images/face-mira.png"
+                        width="44"
+                        height="44"
+                        alt=""
+                        style="display: block; border: 0; border-radius: 22px"
+                      />
+                    </td>
+                    <td style="padding: 0 0 0 14px">
+                      <p style="margin: 0 0 6px; font-size: 15px; line-height: 22px; color: inherit">
+                        <b>mira-castell</b> <span class="muted" style="color: #6b5c57">commented on line 42</span>
+                      </p>
+                      <p style="margin: 0; font-size: 17px; line-height: 27px; color: inherit">
+                        Would a plain loop be easier to read here? The old one changed
+                        <code
+                          style="
+                            font-family:
+                              ui-monospace,
+                              SFMono-Regular,
+                              Menlo,
+                              Consolas,
+                              Liberation Mono,
+                              monospace;
+                            font-size: 14px;
+                          "
+                          >depth</code
+                        >
+                        while we were still using it below.
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+                <div style="height: 18px; line-height: 18px; font-size: 1px">&nbsp;</div>
+                <table
+                  role="presentation"
+                  class="box"
+                  width="100%"
+                  border="0"
+                  cellpadding="0"
+                  cellspacing="0"
+                  style="border: 1px solid #e3dad5; border-radius: 10px; overflow: hidden"
+                >
+                  <tr>
+                    <td
+                      class="bar"
+                      bgcolor="#f7f3f0"
+                      style="padding: 11px 14px; background-color: #f7f3f0; border-bottom: 1px solid #e3dad5"
+                    >
+                      <p
+                        style="
+                          margin: 0;
+                          font-size: 13px;
+                          line-height: 20px;
+                          color: inherit;
+                          font-family:
+                            ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+                        "
+                      >
+                        src/tunnel/<b>dig.ts</b>
+                      </p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="padding: 0">
+                      <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0">
+                        <tr>
+                          <td
+                            class="nc"
+                            bgcolor="#f7f3f0"
+                            width="22"
+                            align="right"
+                            style="
+                              padding: 0 8px;
+                              background-color: #f7f3f0;
+                              width: 22px;
+                              font:
+                                12px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #7d6d66;
+                            "
+                          >
+                            41
+                          </td>
+                          <td
+                            class="nc"
+                            bgcolor="#f7f3f0"
+                            width="22"
+                            align="right"
+                            style="
+                              padding: 0 8px;
+                              background-color: #f7f3f0;
+                              width: 22px;
+                              font:
+                                12px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #7d6d66;
+                            "
+                          >
+                            41
+                          </td>
+                          <td
+                            class="cc"
+                            bgcolor="#ffffff"
+                            width="12"
+                            style="
+                              padding: 0 0 0 10px;
+                              background-color: #ffffff;
+                              width: 12px;
+                              font:
+                                13px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #3d322e;
+                            "
+                          >
+                            &nbsp;
+                          </td>
+                          <td
+                            class="cc"
+                            bgcolor="#ffffff"
+                            style="
+                              padding: 0 12px 0 6px;
+                              background-color: #ffffff;
+                              font:
+                                13px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #3d322e;
+                              word-break: break-word;
+                            "
+                          >
+                            export function dig(depth: number) {
+                          </td>
+                        </tr>
+                        <tr>
+                          <td
+                            class="nd"
+                            bgcolor="#ffd0ca"
+                            width="22"
+                            align="right"
+                            style="
+                              padding: 0 8px;
+                              background-color: #ffd0ca;
+                              width: 22px;
+                              font:
+                                12px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #7d6d66;
+                            "
+                          >
+                            42
+                          </td>
+                          <td
+                            class="nd"
+                            bgcolor="#ffd0ca"
+                            width="22"
+                            align="right"
+                            style="
+                              padding: 0 8px;
+                              background-color: #ffd0ca;
+                              width: 22px;
+                              font:
+                                12px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #7d6d66;
+                            "
+                          >
+                            &nbsp;
+                          </td>
+                          <td
+                            class="cd"
+                            bgcolor="#ffe7e4"
+                            width="12"
+                            style="
+                              padding: 0 0 0 10px;
+                              background-color: #ffe7e4;
+                              width: 12px;
+                              font:
+                                13px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #5a1510;
+                            "
+                          >
+                            &minus;
+                          </td>
+                          <td
+                            class="cd"
+                            bgcolor="#ffe7e4"
+                            style="
+                              padding: 0 12px 0 6px;
+                              background-color: #ffe7e4;
+                              font:
+                                13px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #5a1510;
+                              word-break: break-word;
+                            "
+                          >
+                            &nbsp;&nbsp;while (depth > 0) step()
+                          </td>
+                        </tr>
+                        <tr>
+                          <td
+                            class="na"
+                            bgcolor="#c3efcb"
+                            width="22"
+                            align="right"
+                            style="
+                              padding: 0 8px;
+                              background-color: #c3efcb;
+                              width: 22px;
+                              font:
+                                12px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #7d6d66;
+                            "
+                          >
+                            &nbsp;
+                          </td>
+                          <td
+                            class="na"
+                            bgcolor="#c3efcb"
+                            width="22"
+                            align="right"
+                            style="
+                              padding: 0 8px;
+                              background-color: #c3efcb;
+                              width: 22px;
+                              font:
+                                12px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #7d6d66;
+                            "
+                          >
+                            42
+                          </td>
+                          <td
+                            class="ca"
+                            bgcolor="#dff7e3"
+                            width="12"
+                            style="
+                              padding: 0 0 0 10px;
+                              background-color: #dff7e3;
+                              width: 12px;
+                              font:
+                                13px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #0f3d1c;
+                            "
+                          >
+                            +
+                          </td>
+                          <td
+                            class="ca"
+                            bgcolor="#dff7e3"
+                            style="
+                              padding: 0 12px 0 6px;
+                              background-color: #dff7e3;
+                              font:
+                                13px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #0f3d1c;
+                              word-break: break-word;
+                            "
+                          >
+                            &nbsp;&nbsp;for (let i = 0; i &lt; depth; i++) {
+                          </td>
+                        </tr>
+                        <tr>
+                          <td
+                            class="na"
+                            bgcolor="#c3efcb"
+                            width="22"
+                            align="right"
+                            style="
+                              padding: 0 8px;
+                              background-color: #c3efcb;
+                              width: 22px;
+                              font:
+                                12px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #7d6d66;
+                            "
+                          >
+                            &nbsp;
+                          </td>
+                          <td
+                            class="na"
+                            bgcolor="#c3efcb"
+                            width="22"
+                            align="right"
+                            style="
+                              padding: 0 8px;
+                              background-color: #c3efcb;
+                              width: 22px;
+                              font:
+                                12px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #7d6d66;
+                            "
+                          >
+                            43
+                          </td>
+                          <td
+                            class="ca"
+                            bgcolor="#dff7e3"
+                            width="12"
+                            style="
+                              padding: 0 0 0 10px;
+                              background-color: #dff7e3;
+                              width: 12px;
+                              font:
+                                13px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #0f3d1c;
+                            "
+                          >
+                            +
+                          </td>
+                          <td
+                            class="ca"
+                            bgcolor="#dff7e3"
+                            style="
+                              padding: 0 12px 0 6px;
+                              background-color: #dff7e3;
+                              font:
+                                13px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #0f3d1c;
+                              word-break: break-word;
+                            "
+                          >
+                            &nbsp;&nbsp;&nbsp;&nbsp;step(i)
+                          </td>
+                        </tr>
+                        <tr>
+                          <td
+                            class="na"
+                            bgcolor="#c3efcb"
+                            width="22"
+                            align="right"
+                            style="
+                              padding: 0 8px;
+                              background-color: #c3efcb;
+                              width: 22px;
+                              font:
+                                12px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #7d6d66;
+                            "
+                          >
+                            &nbsp;
+                          </td>
+                          <td
+                            class="na"
+                            bgcolor="#c3efcb"
+                            width="22"
+                            align="right"
+                            style="
+                              padding: 0 8px;
+                              background-color: #c3efcb;
+                              width: 22px;
+                              font:
+                                12px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #7d6d66;
+                            "
+                          >
+                            44
+                          </td>
+                          <td
+                            class="ca"
+                            bgcolor="#dff7e3"
+                            width="12"
+                            style="
+                              padding: 0 0 0 10px;
+                              background-color: #dff7e3;
+                              width: 12px;
+                              font:
+                                13px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #0f3d1c;
+                            "
+                          >
+                            +
+                          </td>
+                          <td
+                            class="ca"
+                            bgcolor="#dff7e3"
+                            style="
+                              padding: 0 12px 0 6px;
+                              background-color: #dff7e3;
+                              font:
+                                13px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #0f3d1c;
+                              word-break: break-word;
+                            "
+                          >
+                            &nbsp;&nbsp;}
+                          </td>
+                        </tr>
+                        <tr>
+                          <td
+                            class="nc"
+                            bgcolor="#f7f3f0"
+                            width="22"
+                            align="right"
+                            style="
+                              padding: 0 8px;
+                              background-color: #f7f3f0;
+                              width: 22px;
+                              font:
+                                12px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #7d6d66;
+                            "
+                          >
+                            43
+                          </td>
+                          <td
+                            class="nc"
+                            bgcolor="#f7f3f0"
+                            width="22"
+                            align="right"
+                            style="
+                              padding: 0 8px;
+                              background-color: #f7f3f0;
+                              width: 22px;
+                              font:
+                                12px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #7d6d66;
+                            "
+                          >
+                            45
+                          </td>
+                          <td
+                            class="cc"
+                            bgcolor="#ffffff"
+                            width="12"
+                            style="
+                              padding: 0 0 0 10px;
+                              background-color: #ffffff;
+                              width: 12px;
+                              font:
+                                13px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #3d322e;
+                            "
+                          >
+                            &nbsp;
+                          </td>
+                          <td
+                            class="cc"
+                            bgcolor="#ffffff"
+                            style="
+                              padding: 0 12px 0 6px;
+                              background-color: #ffffff;
+                              font:
+                                13px/24px ui-monospace,
+                                SFMono-Regular,
+                                Menlo,
+                                Consolas,
+                                'Liberation Mono',
+                                monospace;
+                              color: #3d322e;
+                              word-break: break-word;
+                            "
+                          >
+                            }
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+                <div style="height: 18px; line-height: 18px; font-size: 1px">&nbsp;</div>
+                <p style="margin: 0 0 26px; font-size: 17px; line-height: 27px; color: inherit">
+                  If you agree, I will approve it once the wet ground test is in.
+                </p>
+                <table role="presentation" width="auto" border="0" cellpadding="0" cellspacing="0">
+                  <tr>
+                    <td
+                      class="act"
+                      bgcolor="#1d1513"
+                      style="
+                        padding: 0;
+                        background-color: #1d1513;
+                        border-radius: 8px;
+                        border: 1px solid #1d1513;
+                        mso-padding-alt: 14px 22px;
+                      "
+                    >
+                      <a
+                        href="https://example.com/fernhill/tunnels/pull/218"
+                        style="
+                          display: inline-block;
+                          padding: 14px 22px;
+                          color: #ffffff;
+                          font-size: 16px;
+                          line-height: 20px;
+                          font-weight: 700;
+                          text-decoration: none;
+                        "
+                        >Reply on Molehill</a
+                      >
+                    </td>
+                  </tr>
+                </table>
+                <p class="muted" style="margin: 16px 0 0; font-size: 15px; line-height: 23px; color: #6b5c57">
+                  You can also answer this email, and your answer becomes a comment.
+                </p>
+              </td>
+            </tr>
+            <tr>
+              <td class="pad line muted" style="padding: 24px 32px 44px; border-top: 1px solid #e3dad5; color: #6b5c57">
+                <p style="margin: 0 0 8px; font-size: 13px; line-height: 21px; color: inherit">
+                  You get this because you opened the pull request.
+                  <a href="https://example.com/mute" style="color: inherit; font-weight: 600">Mute it</a> or
+                  <a href="https://example.com/settings" style="color: inherit; font-weight: 600"
+                    >choose what you hear about</a
+                  >.
+                </p>
+                <p style="margin: 0; font-size: 13px; line-height: 21px; color: inherit">
+                  Molehill, {{company_address}}
+                </p>
+              </td>
+            </tr>
+          </table>
+          <!--[if mso]></td></tr></table><![endif]-->
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
+<!-- MIT License
+
+Copyright (c) 2026 HTML Viewer Cat
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE. -->

@@ -1,0 +1,33 @@
+Everbarn Plus
+
+Hello Alex,
+
+Thank you for being with Everbarn Plus. Your membership renews by itself soon, and this is what happens:
+
+Renews on: 14 September 2026
+Price for one year: €59.00
+Paid with: Visa ending in 4242
+
+Want to go on? Then there is nothing to do. If not, end your membership (https://example.com/end) before 14 September and you pay nothing. You keep everything until that day.
+
+You can also switch to monthly (https://example.com/monthly) or pay another way (https://example.com/payment).
+
+See your membership: https://example.com/plus
+
+What you get with Plus
+
+Free delivery by tomorrow: https://example.com/delivery
+Films and series: https://example.com/watch
+A new book each month: https://example.com/read
+
+Music without breaks: https://example.com/listen
+Room for every photo: https://example.com/photos
+First in line for offers: https://example.com/offers
+
+This message tells you about a payment, so we send it even if you said no to offers.
+
+Your account (https://example.com/account) · Terms of Plus (https://example.com/terms) · Help (https://example.com/help)
+
+Everbarn, {{company_address}}
+
+Unofficial example of how Amazon Prime builds its renewal notice. Not made by or sent from Amazon Prime. The name, words and pictures are our own, not Amazon Prime’s.

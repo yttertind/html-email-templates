@@ -1,0 +1,26 @@
+Hootle
+
+Hi alex!
+
+Good to have you here. Hootle is a place to talk, play and do nothing much together, and it gets better with every friend you add. Bring them in and pick up where you left off.
+
+Open Hootle: https://example.com/open
+
+2 ways to add a friend
+
+1. By name. Go to Friends, press Add a friend and type the name they use on Hootle. No name to go by? Send them a link (https://example.com/invite) instead.
+
+2. From a room you share. Press and hold a person in the list of members, then choose Add friend.
+
+Add your first friend: https://example.com/friends
+
+Show me rooms to join (https://example.com/rooms)
+
+Facebook: https://example.com/facebook
+Instagram: https://example.com/instagram
+YouTube: https://example.com/youtube
+
+Sent by Hootle · Help (https://example.com/help) · Blog (https://example.com/blog)
+{{company_address}}
+Don’t want tips like these? Unsubscribe ({{unsubscribe_url}})
+Unofficial example of how Discord builds its welcome email. Not made by or sent from Discord. The name, words and pictures are our own, not Discord’s.

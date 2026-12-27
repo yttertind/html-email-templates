@@ -2,7 +2,7 @@
 
 Meditation. 2 emails described. The same facts for code: [`headspace.json`](headspace.json).
 
-<table><tr><td valign="top" width="170"><a href="#welcome-to-the-paid-plan"><img src="sketches/headspace/plus-welcome.svg" width="150" alt="Sketch: Welcome to the paid plan"></a><br>Welcome to the paid plan</td><td valign="top" width="170"><a href="#fits-into-any-day"><img src="sketches/headspace/any-day.svg" width="150" alt="Sketch: Fits into any day"></a><br>Fits into any day</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#welcome-to-the-paid-plan"><img src="sketches/headspace/plus-welcome.svg" width="150" alt="Picture: Welcome to the paid plan"></a><br>Welcome to the paid plan</td><td valign="top" width="170"><a href="#fits-into-any-day"><img src="sketches/headspace/any-day.svg" width="150" alt="Picture: Fits into any day"></a><br>Fits into any day</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -52,7 +52,7 @@ What makes an email look like Headspace:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/welcome-to-headspace-plus), 27 July 2020
 
-**Start from:** [our welcome & first steps template](../templates/welcome.html)
+**Start from:** [Discord welcome](../templates/discord-welcome.html)
 
 </td></tr></table>
 
@@ -74,8 +74,10 @@ What makes an email look like Headspace:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/fit-headspace-into-any-day-or-night-headspace), 16 November 2020
 
+**Start from:** [Spotify concerts near you](../templates/spotify-concerts-near-you.html)
+
 </td></tr></table>
 
 ---
 
-Not connected to Headspace. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Headspace. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

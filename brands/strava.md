@@ -2,7 +2,7 @@
 
 Training diary. 11 emails described. The same facts for code: [`strava.json`](strava.json).
 
-<table><tr><td valign="top" width="170"><a href="#welcome"><img src="sketches/strava/welcome.svg" width="150" alt="Sketch: Welcome"></a><br>Welcome</td><td valign="top" width="170"><a href="#new-follower"><img src="sketches/strava/new-follower.svg" width="150" alt="Sketch: New follower"></a><br>New follower</td><td valign="top" width="170"><a href="#a-friend-joined"><img src="sketches/strava/friend-joined.svg" width="150" alt="Sketch: A friend joined"></a><br>A friend joined</td><td valign="top" width="170"><a href="#new-comment"><img src="sketches/strava/comment.svg" width="150" alt="Sketch: New comment"></a><br>New comment</td><td valign="top" width="170"><a href="#monthly-numbers"><img src="sketches/strava/monthly-recap.svg" width="150" alt="Sketch: Monthly numbers"></a><br>Monthly numbers</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#monthly-numbers"><img src="../pictures/strava-monthly-recap.webp" width="150" alt="Picture: Monthly numbers"></a><br>Monthly numbers</td><td valign="top" width="170"><a href="#welcome"><img src="sketches/strava/welcome.svg" width="150" alt="Picture: Welcome"></a><br>Welcome</td><td valign="top" width="170"><a href="#new-follower"><img src="sketches/strava/new-follower.svg" width="150" alt="Picture: New follower"></a><br>New follower</td><td valign="top" width="170"><a href="#a-friend-joined"><img src="sketches/strava/friend-joined.svg" width="150" alt="Picture: A friend joined"></a><br>A friend joined</td><td valign="top" width="170"><a href="#new-comment"><img src="sketches/strava/comment.svg" width="150" alt="Picture: New comment"></a><br>New comment</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -62,7 +62,7 @@ What makes an email look like Strava:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/welcome-to-strava), 11 October 2017
 
-**Start from:** [our welcome & first steps template](../templates/welcome.html)
+**Start from:** [Discord welcome](../templates/discord-welcome.html)
 
 </td></tr></table>
 
@@ -118,6 +118,8 @@ What makes an email look like Strava:
 
 **Source:** an email we received, 2026
 
+**Start from:** [Comment notification](../templates/comment-notification.html)
+
 </td></tr></table>
 
 ### Mention
@@ -130,9 +132,11 @@ What makes an email look like Strava:
 
 **Source:** an email we received, 2026
 
+**Start from:** [Comment notification](../templates/comment-notification.html)
+
 ### Monthly numbers
 
-<table><tr><td width="230" valign="top"><img src="sketches/strava/monthly-recap.svg" width="210" alt="Sketch of Strava&#x27;s email: Monthly numbers"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/strava-monthly-recap.webp" width="210" alt="Unofficial example of Strava&#x27;s email: Monthly numbers"></td><td valign="top">
 
 **Kind:** [Monthly recap](by-type.md#monthly-recap)
 
@@ -147,6 +151,8 @@ What makes an email look like Strava:
 **From top to bottom:** background turns `#0b1527`, logo, heading of 48 px, 1 paragraph, button, full-width picture, 420 px high (the numbers), button, background turns `#f3f2ed`, footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-monthly-stats-recap-has-arrived), 30 January 2025
+
+**Unofficial example:** [a whole email built like this one](../templates/strava-monthly-recap.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
@@ -167,6 +173,8 @@ What makes an email look like Strava:
 **From top to bottom:** background turns `#1b1a20`, logo, heading of 102 px (one number), 1 paragraph, background turns `#4d0680`, 3 large numbers, button, footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-year-on-strava-so-far), 5 February 2018
+
+**Start from:** [Strava monthly recap](../templates/strava-monthly-recap.html)
 
 </td></tr></table>
 
@@ -204,7 +212,7 @@ What makes an email look like Strava:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/subscription-preview-4-days-left-dont-miss-out), 7 August 2024
 
-**Start from:** [our subscription renewal template](../templates/subscription-renewal.html)
+**Start from:** [Slack trial ending](../templates/slack-trial-ends.html)
 
 </td></tr></table>
 
@@ -224,7 +232,7 @@ What makes an email look like Strava:
 
 **Source:** an email we received, 2026
 
-**Start from:** [our payment receipt template](../templates/payment-receipt.html)
+**Start from:** [Invoice](../templates/invoice.html)
 
 </td></tr></table>
 
@@ -248,4 +256,4 @@ What makes an email look like Strava:
 
 ---
 
-Not connected to Strava. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Strava. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

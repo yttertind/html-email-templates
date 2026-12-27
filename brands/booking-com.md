@@ -2,7 +2,7 @@
 
 Hotels and travel. 3 emails described. The same facts for code: [`booking-com.json`](booking-com.json).
 
-<table><tr><td valign="top" width="170"><a href="#last-chance-of-a-sale"><img src="sketches/booking-com/sale.svg" width="150" alt="Sketch: Last chance of a sale"></a><br>Last chance of a sale</td><td valign="top" width="170"><a href="#your-next-trip"><img src="sketches/booking-com/next-trip.svg" width="150" alt="Sketch: Your next trip"></a><br>Your next trip</td><td valign="top" width="170"><a href="#city-guides"><img src="sketches/booking-com/city-guides.svg" width="150" alt="Sketch: City guides"></a><br>City guides</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#last-chance-of-a-sale"><img src="sketches/booking-com/sale.svg" width="150" alt="Picture: Last chance of a sale"></a><br>Last chance of a sale</td><td valign="top" width="170"><a href="#your-next-trip"><img src="sketches/booking-com/next-trip.svg" width="150" alt="Picture: Your next trip"></a><br>Your next trip</td><td valign="top" width="170"><a href="#city-guides"><img src="sketches/booking-com/city-guides.svg" width="150" alt="Picture: City guides"></a><br>City guides</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -48,7 +48,7 @@ What makes an email look like Booking.com:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/bookingcom-black-friday-last-chance), 10 December 2022
 
-**Start from:** [our promotional offer template](../templates/promotional-offer.html)
+**Start from:** [DoorDash grocery offer](../templates/doordash-grocery-offer.html)
 
 </td></tr></table>
 
@@ -68,6 +68,8 @@ What makes an email look like Booking.com:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/smiles-davis-your-next-adventure-is-calling), 8 August 2024
 
+**Start from:** [Spotify concerts near you](../templates/spotify-concerts-near-you.html)
+
 </td></tr></table>
 
 ### City guides
@@ -86,10 +88,10 @@ What makes an email look like Booking.com:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/5-city-guides-for-your-next-long-weekend-away), 14 July 2019
 
-**Start from:** [our editorial newsletter template](../templates/newsletter.html)
+**Start from:** [Medium weekly digest](../templates/medium-weekly-digest.html)
 
 </td></tr></table>
 
 ---
 
-Not connected to Booking.com. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Booking.com. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

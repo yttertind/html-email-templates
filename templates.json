@@ -1,446 +1,1299 @@
 [
   {
-    "id": "password-reset",
-    "name": "Password reset",
+    "id": "airbnb-booking-confirmed",
+    "name": "Airbnb booking confirmation",
+    "brand": "Airbnb",
+    "follows": "airbnb/confirmed",
+    "unofficial": true,
+    "sender": "Skogly",
     "category": "transactional",
-    "description": "One clear action, an expiring reset link and a short note for people who did not request it.",
-    "subject": "Reset your Northstar password",
-    "preheader": "Your reset link expires in 30 minutes.",
+    "description": "A booking confirmation built like Airbnb’s: the place as a large photo, both dates side by side, then the address, the house rules and the host.",
+    "subject": "Confirmed: your receipt for 18 to 21 September",
+    "preheader": "You are going to the lake. Check in after 16:00 on Friday.",
     "replace": [
       {
-        "find": "Northstar",
-        "with": "Your company or product name"
+        "find": "Skogly",
+        "with": "Your company"
       },
       {
-        "find": "Alex",
-        "with": "Recipient’s first name"
+        "find": "Fri, 18 Sep",
+        "with": "Check-in day"
       },
       {
-        "find": "30 minutes",
-        "with": "Actual link lifetime"
+        "find": "Mon, 21 Sep",
+        "with": "Checkout day"
       },
       {
-        "find": "https://example.com/reset-password",
-        "with": "One-time password reset URL"
+        "find": "Lake Road 14, 3614 Example, Norway",
+        "with": "Address of the place"
+      },
+      {
+        "find": "Ingrid",
+        "with": "Name of the host"
       }
     ],
     "notes": [
-      "Use the same one-time reset URL in both links. Generate and expire it on your server.",
-      "Make the expiry wording match your authentication system. Keep promotional content out of a password reset."
+      "Use a photo of the actual place, 600 px wide or more. It does most of the work of saying “yes, this is the one”.",
+      "Keep both dates with weekday and time. Those are the facts people come back for."
     ]
   },
   {
-    "id": "newsletter",
-    "name": "Editorial newsletter",
+    "id": "uber-trip-receipt",
+    "name": "Uber trip receipt",
+    "brand": "Uber",
+    "follows": "uber/trip-receipt",
+    "unofficial": true,
+    "sender": "Pippin",
+    "category": "transactional",
+    "description": "A receipt built like Uber’s: a thank you on gray, the total in large type, each part of the price, the card, the route on a map and the driver.",
+    "subject": "Your Friday evening trip",
+    "preheader": "€18.40. Mill Road to Alder Street, 14 minutes.",
+    "replace": [
+      {
+        "find": "Pippin",
+        "with": "Your company"
+      },
+      {
+        "find": "€18.40",
+        "with": "Total paid"
+      },
+      {
+        "find": "€16.90",
+        "with": "Price of the trip"
+      },
+      {
+        "find": "Visa ending in 4242",
+        "with": "Kind of card and last four digits"
+      },
+      {
+        "find": "Nadia",
+        "with": "Name of the driver"
+      }
+    ],
+    "notes": [
+      "Every line must add up to the total. Take the amounts from your payment system, never from the page.",
+      "The map is a picture. Make one for each trip on your server, or leave the whole block out."
+    ]
+  },
+  {
+    "id": "apple-product-launch",
+    "name": "Apple product launch",
+    "brand": "Apple",
+    "follows": "apple/watch-launch",
+    "unofficial": true,
+    "sender": "Odde",
     "category": "marketing",
-    "description": "A reading-first newsletter with one lead story, two shorter notes and a restrained footer.",
-    "subject": "Fieldnotes 08 · A little less, a little better",
-    "preheader": "A small desk, a good notebook, and room to think.",
+    "description": "A launch built like Apple’s: a rounded card for each product, very large type, the price, Buy beside Learn more, and pictures that do the talking.",
+    "subject": "Odde One and Odde Studio are here",
+    "preheader": "Small speaker. Big evening.",
     "replace": [
       {
-        "find": "Fieldnotes",
-        "with": "Your company or product name"
+        "find": "Odde One",
+        "with": "Your first product"
       },
       {
-        "find": "ISSUE 08 · SEPTEMBER 2026",
-        "with": "Issue number and date"
+        "find": "Odde Studio",
+        "with": "Your second product"
       },
       {
-        "find": "https://example.com/journal/a-clear-desk",
-        "with": "Lead story URL"
+        "find": "€249",
+        "with": "Price"
       },
       {
-        "find": "{{company_address}}",
-        "with": "Your company’s postal address"
-      },
-      {
-        "find": "{{unsubscribe_url}}",
-        "with": "Your provider’s working unsubscribe URL or merge tag"
+        "find": "https://example.com/buy",
+        "with": "Address of the shop page"
       }
     ],
     "notes": [
-      "Lead with one story. Replace each headline, summary and destination together so the email promises what the article delivers.",
-      "Update the issue/date and keep all three stories in the plain-text version too."
+      "One idea per card. If a card needs a second paragraph, give it a card of its own.",
+      "The pictures are twice as wide as they are shown, so that they are sharp on phones. Keep that when you change them."
     ]
   },
   {
-    "id": "welcome",
-    "name": "Welcome & first steps",
+    "id": "github-team-invitation",
+    "name": "GitHub team invitation",
+    "brand": "GitHub",
+    "follows": "github/org-invite",
+    "unofficial": true,
+    "sender": "Molehill",
     "category": "transactional",
-    "description": "A friendly account welcome with a workspace link and three small steps to get started.",
-    "subject": "Welcome to Studio, Alex",
-    "preheader": "Your workspace is ready. Here is where to start.",
+    "description": "An invitation built like GitHub’s: who invites you, to what, one green button, and the link as text for when the button fails.",
+    "subject": "@mira-castell has invited you to join the @fernhill organization",
+    "preheader": "The invitation works for 7 days.",
     "replace": [
       {
-        "find": "Studio",
-        "with": "Your company or product name"
+        "find": "@mira-castell",
+        "with": "The person who invites"
       },
       {
-        "find": "Alex",
-        "with": "Recipient’s first name"
+        "find": "fernhill",
+        "with": "Name of the team"
       },
       {
-        "find": "https://example.com/workspace",
-        "with": "Workspace URL"
+        "find": "7 days",
+        "with": "How long the invitation is open"
+      },
+      {
+        "find": "https://example.com/orgs/fernhill/invitation?via_email=1",
+        "with": "The invitation link"
+      },
+      {
+        "find": "Molehill",
+        "with": "Your product"
       }
     ],
     "notes": [
-      "Replace the three steps with actions a new account can actually take.",
-      "Link directly to the recipient’s workspace. Keep this account message focused on setup."
+      "Show the name of the person who invites. It is the reason the reader opens the email.",
+      "Make a new link for each invitation, and let it stop working after the time the email says."
     ]
   },
   {
-    "id": "payment-receipt",
-    "name": "Payment receipt",
-    "category": "transactional",
-    "description": "A quiet receipt with payment details, a clear total and a download link.",
-    "subject": "Your Northstar receipt · $29.00",
-    "preheader": "Payment received for your September subscription.",
-    "replace": [
-      {
-        "find": "Northstar",
-        "with": "Your company or product name"
-      },
-      {
-        "find": "$29.00",
-        "with": "Paid amount, also in subject"
-      },
-      {
-        "find": "4242",
-        "with": "Card’s last four digits"
-      },
-      {
-        "find": "https://example.com/receipts/0910",
-        "with": "Receipt download URL"
-      }
-    ],
-    "notes": [
-      "Use the completed payment’s amount, currency, billing dates and receipt identifier. Add tax details when applicable.",
-      "Show only a card brand and last four digits. Link to an authorized receipt download."
-    ]
-  },
-  {
-    "id": "product-launch",
-    "name": "Product launch",
+    "id": "netflix-new-season",
+    "name": "Netflix new season",
+    "brand": "Netflix",
+    "follows": "netflix/coming-soon",
+    "unofficial": true,
+    "sender": "Lanternhouse",
     "category": "marketing",
-    "description": "A product introduction with a bold feature panel, three practical benefits and one main action.",
-    "subject": "Meet Boards, a new home for your ideas",
-    "preheader": "Collect the things worth coming back to.",
+    "description": "A new season announced the way Netflix does it: black page, one large scene, two buttons, and three rows of titles below.",
+    "subject": "The Long Tide: Season 2 is out on Friday",
+    "preheader": "The lighthouse has a new keeper, and she knows whose boat it was.",
     "replace": [
       {
-        "find": "Studio",
-        "with": "Your company or product name"
+        "find": "Lanternhouse",
+        "with": "Your service"
       },
       {
-        "find": "Boards",
-        "with": "Product name"
+        "find": "The Long Tide",
+        "with": "Title of the show"
       },
       {
-        "find": "https://example.com/boards",
-        "with": "Product landing page"
+        "find": "Season 2 is out on Friday",
+        "with": "What is new and when"
       },
       {
-        "find": "{{company_address}}",
-        "with": "Your company’s postal address"
-      },
-      {
-        "find": "{{unsubscribe_url}}",
-        "with": "Your provider’s working unsubscribe URL or merge tag"
+        "find": "https://example.com/trailer",
+        "with": "Address of the trailer"
       }
     ],
     "notes": [
-      "Replace the product name, three benefits and launch URL. Describe features that are available on the linked page.",
-      "If access is limited by plan, region or waitlist, explain that beside the main action."
+      "Put the title of the show in the picture and also in the text, for people whose mail program hides pictures.",
+      "The rows below are easy to change: each poster is one table cell with a link."
     ]
   },
   {
-    "id": "seasonal-collection",
-    "name": "Seasonal collection",
+    "id": "spotify-concerts-near-you",
+    "name": "Spotify concerts near you",
+    "brand": "Spotify",
+    "follows": "spotify/concerts",
+    "unofficial": true,
+    "sender": "Tonearm",
     "category": "marketing",
-    "description": "A collection introduction with two product stories, prices and individual shopping links.",
-    "subject": "For slower mornings · the autumn collection",
-    "preheader": "Warm paper, soft colors and a fresh page.",
+    "description": "Concerts near the reader, built like Spotify’s email: black page, square band photos in pairs, date, place and one button for each.",
+    "subject": "Four concerts near you this month",
+    "preheader": "Halden Row plays in Oslo on Thursday.",
     "replace": [
       {
-        "find": "Fieldnotes",
-        "with": "Your company or product name"
+        "find": "Tonearm",
+        "with": "Your service"
       },
       {
-        "find": "https://example.com/notebooks/oat",
-        "with": "First product URL"
+        "find": "Halden Row",
+        "with": "Name of the band"
       },
       {
-        "find": "https://example.com/weekly-pad",
-        "with": "Second product URL"
+        "find": "Thu 10 Sep, 20:00",
+        "with": "Day and time"
       },
       {
-        "find": "https://example.com/collections/autumn",
-        "with": "Collection landing page"
-      },
-      {
-        "find": "{{company_address}}",
-        "with": "Your company’s postal address"
-      },
-      {
-        "find": "{{unsubscribe_url}}",
-        "with": "Your provider’s working unsubscribe URL or merge tag"
+        "find": "Kiln Hall, Oslo",
+        "with": "Place and city"
       }
     ],
     "notes": [
-      "Replace both product blocks, prices and links with items in the collection. Match the season to your audience’s region.",
-      "The text-based product panels work without remote images. If you add product photos, use hosted HTTPS images, explicit widths and descriptive alt text."
+      "Only send it to people whose city you know, and let them change it. The link for that is at the end.",
+      "Say why somebody is on the list, as in “Because you play Halden Row”."
     ]
   },
   {
-    "id": "verify-email",
-    "name": "Email verification",
-    "category": "transactional",
-    "description": "Confirm a new email address with an expiring button and a fallback text link.",
-    "subject": "Confirm your Northstar email address",
-    "preheader": "One last step to finish setting up your account.",
+    "id": "nike-abandoned-cart",
+    "name": "Nike abandoned cart",
+    "brand": "Nike",
+    "follows": "nike/cart",
+    "unofficial": true,
+    "sender": "Heft",
+    "category": "marketing",
+    "description": "A cart reminder built like Nike’s: one short line, the product on light gray, the price, and four more products that fit.",
+    "subject": "Something good is in your cart",
+    "preheader": "The 16 kilo kettlebell is still there, and so is your size of handle.",
     "replace": [
       {
-        "find": "Northstar",
-        "with": "Your company or product name"
+        "find": "Heft",
+        "with": "Your shop"
       },
       {
-        "find": "24 hours",
-        "with": "Verification link lifetime"
+        "find": "Heft Kettlebell, 16 kg",
+        "with": "Product in the cart"
       },
       {
-        "find": "https://example.com/verify-email",
-        "with": "Signed verification URL"
+        "find": "€79",
+        "with": "Price"
+      },
+      {
+        "find": "https://example.com/cart",
+        "with": "Link to the saved cart"
       }
     ],
     "notes": [
-      "Both confirmation links must use the same signed verification URL.",
-      "Only mark an address verified after your server validates the token. Set the expiry copy to match."
+      "Open the same cart from the button, on any device, without asking for a sign-in first if you can.",
+      "Check price and stock right before you send. Leave out a product that is sold out."
     ]
   },
   {
-    "id": "magic-link",
-    "name": "Magic sign-in link",
-    "category": "transactional",
-    "description": "A short passwordless sign-in email with a single-use link and request context.",
-    "subject": "Your Northstar sign-in link",
-    "preheader": "Use this link within 15 minutes to sign in.",
+    "id": "starbucks-rewards",
+    "name": "Starbucks rewards",
+    "brand": "Starbucks",
+    "follows": "starbucks/stars",
+    "unofficial": true,
+    "sender": "Morrow Coffee",
+    "category": "marketing",
+    "description": "A rewards email built like Starbucks’: a full-height photo with the headline on it, what each number of stars is worth, and the ways to earn more.",
+    "subject": "Your first 25 stars are worth a shot of caramel",
+    "preheader": "How the stars work, and what you get on your birthday.",
     "replace": [
       {
-        "find": "Northstar",
-        "with": "Your company or product name"
+        "find": "Morrow",
+        "with": "Your company"
       },
       {
-        "find": "Alex",
-        "with": "Recipient’s first name"
+        "find": "Every sip counts for something",
+        "with": "Headline"
       },
       {
-        "find": "15 minutes",
-        "with": "Link lifetime"
+        "find": "two stars for every euro",
+        "with": "How people earn"
       },
       {
-        "find": "https://example.com/sign-in",
-        "with": "Single-use sign-in URL"
+        "find": "https://example.com/join",
+        "with": "Address where people join"
       }
     ],
     "notes": [
-      "Replace the sample URL with a short-lived, single-use sign-in URL.",
-      "Do not put the real sign-in token in the subject or preheader. Set the lifetime to match your server."
+      "Say what the points are worth in things, not in points. “100 stars is a filter coffee” needs no table.",
+      "The words on the photo are part of the picture. The alt text and the preheader say the same."
+    ]
+  },
+  {
+    "id": "delta-flight-confirmation",
+    "name": "Delta flight confirmation",
+    "brand": "Delta",
+    "follows": "delta/confirmation",
+    "unofficial": true,
+    "sender": "Tern Air",
+    "category": "transactional",
+    "description": "A flight confirmation built like Delta’s: the route and the booking code on navy, a card for each flight, what is on board, and six tips for the trip.",
+    "subject": "Your trip to Lisbon: XK4T9M",
+    "preheader": "Thursday 17 September, 07:10 from Oslo.",
+    "replace": [
+      {
+        "find": "Tern Air",
+        "with": "Your airline or agency"
+      },
+      {
+        "find": "XK4T9M",
+        "with": "Booking code"
+      },
+      {
+        "find": "TRN 1417",
+        "with": "Flight number"
+      },
+      {
+        "find": "07:10",
+        "with": "Departure, local time"
+      },
+      {
+        "find": "14A",
+        "with": "Seat"
+      }
+    ],
+    "notes": [
+      "Send times in the local time of each airport, and say so.",
+      "With one flight, take out the second card and the line about changing planes."
+    ]
+  },
+  {
+    "id": "duolingo-win-back",
+    "name": "Duolingo win-back",
+    "brand": "Duolingo",
+    "follows": "duolingo/sad-owl",
+    "unofficial": true,
+    "sender": "Pollywog",
+    "category": "marketing",
+    "description": "A nudge built like Duolingo’s: one drawing of a sad mascot, two short sentences and one button. Nothing else.",
+    "subject": "Ribbert is a little hurt",
+    "preheader": "The frog kept studying Norwegian. Without you.",
+    "replace": [
+      {
+        "find": "Pollywog",
+        "with": "Your app"
+      },
+      {
+        "find": "Ribbert",
+        "with": "Name of your mascot"
+      },
+      {
+        "find": "Norwegian",
+        "with": "What the reader was learning"
+      },
+      {
+        "find": "30 days",
+        "with": "How long they have been away"
+      },
+      {
+        "find": "https://example.com/lesson",
+        "with": "Link that opens the next lesson"
+      }
+    ],
+    "notes": [
+      "Draw your own mascot, or use a photo of something people know from your product. The feeling matters more than the frog.",
+      "Send it once or twice, not every day. It stops being funny fast."
+    ]
+  },
+  {
+    "id": "amazon-order-confirmation",
+    "name": "Amazon order confirmation",
+    "brand": "Amazon",
+    "follows": "amazon/order",
+    "unofficial": true,
+    "sender": "Everbarn",
+    "category": "transactional",
+    "description": "An order confirmation built like Amazon’s: the day it arrives, where it goes, the total, and one yellow button to view or change the order.",
+    "subject": "Your Everbarn order of a storm lantern and 1 more",
+    "preheader": "It arrives on Tuesday 8 September.",
+    "replace": [
+      {
+        "find": "Everbarn",
+        "with": "Your shop"
+      },
+      {
+        "find": "EB-4471-20938",
+        "with": "Order number"
+      },
+      {
+        "find": "Tuesday, 8 September",
+        "with": "Day of delivery"
+      },
+      {
+        "find": "€46.30",
+        "with": "Total"
+      },
+      {
+        "find": "https://example.com/orders/4471",
+        "with": "Link to the order"
+      }
+    ],
+    "notes": [
+      "Put the day of delivery above the total. It is what people look for first.",
+      "The two products at the end are optional. A plain confirmation is a good email too."
+    ]
+  },
+  {
+    "id": "doordash-grocery-offer",
+    "name": "DoorDash grocery offer",
+    "brand": "DoorDash",
+    "follows": "doordash/cart",
+    "unofficial": true,
+    "sender": "Scurry",
+    "category": "marketing",
+    "description": "An offer built like DoorDash’s: shouting capitals, the code in a red box, a heap of fruit, three reasons and two shops.",
+    "subject": "€0 delivery on a full cart, until Sunday",
+    "preheader": "Three shops, one hour, no fee over €25.",
+    "replace": [
+      {
+        "find": "Scurry",
+        "with": "Your service"
+      },
+      {
+        "find": "FRIDGE",
+        "with": "Discount code"
+      },
+      {
+        "find": "€25",
+        "with": "Smallest order"
+      },
+      {
+        "find": "13 September",
+        "with": "Last day"
+      },
+      {
+        "find": "Greenhill",
+        "with": "A shop you deliver from"
+      }
+    ],
+    "notes": [
+      "Keep the code as text, so that it can be copied.",
+      "Say the last day and the smallest order in the box, not only in the small print."
+    ]
+  },
+  {
+    "id": "etsy-seasonal-collection",
+    "name": "Etsy seasonal collection",
+    "brand": "Etsy",
+    "follows": "etsy/collection",
+    "unofficial": true,
+    "sender": "Tansy",
+    "category": "marketing",
+    "description": "A collection built like Etsy’s: a serif headline, one framed photo, then four finds with picture and text changing sides.",
+    "subject": "Stitch by stitch: things that took a whole winter",
+    "preheader": "Moons in silver thread, birds on linen, and a flower the size of your hand.",
+    "replace": [
+      {
+        "find": "Tansy",
+        "with": "Your shop"
+      },
+      {
+        "find": "Stitch by stitch, all winter long",
+        "with": "Name of the collection"
+      },
+      {
+        "find": "A moon in silver thread",
+        "with": "First product"
+      },
+      {
+        "find": "https://example.com/stitched",
+        "with": "Link to the collection"
+      }
+    ],
+    "notes": [
+      "Tell one small fact about each thing, such as how long it took. That is what makes people click.",
+      "Picture and text change sides on a computer and stand one under the other on a phone."
+    ]
+  },
+  {
+    "id": "linkedin-post-numbers",
+    "name": "LinkedIn post numbers",
+    "brand": "LinkedIn",
+    "follows": "linkedin/post-numbers",
+    "unofficial": true,
+    "sender": "Coworth",
+    "category": "marketing",
+    "description": "Last week in three numbers, built like LinkedIn’s email: views, comments and reactions, who the readers were, and three tips.",
+    "subject": "Last week your posts got 4,812 views",
+    "preheader": "Alex, 3.1 times more people than the week before.",
+    "replace": [
+      {
+        "find": "Coworth",
+        "with": "Your service"
+      },
+      {
+        "find": "4,812",
+        "with": "Views last week"
+      },
+      {
+        "find": "31 August to 6 September",
+        "with": "The week"
+      },
+      {
+        "find": "https://example.com/numbers",
+        "with": "Link to all numbers"
+      }
+    ],
+    "notes": [
+      "Compare with the week before. A number alone says little.",
+      "Leave the email out in weeks when nothing happened, or it turns into noise."
+    ]
+  },
+  {
+    "id": "slack-trial-ends",
+    "name": "Slack trial ending",
+    "brand": "Slack",
+    "follows": "slack/trial-ends",
+    "unofficial": true,
+    "sender": "Natterly",
+    "category": "transactional",
+    "description": "A trial reminder built like Slack’s: how many days are left, the exact date, and what is lost when the trial ends.",
+    "subject": "Fernhill’s free trial of Natterly Plus ends in 7 days",
+    "preheader": "After Monday, messages older than 90 days are out of reach.",
+    "replace": [
+      {
+        "find": "Natterly",
+        "with": "Your product"
+      },
+      {
+        "find": "Fernhill",
+        "with": "Name of the team"
+      },
+      {
+        "find": "Monday 14 September",
+        "with": "Day the trial ends"
+      },
+      {
+        "find": "https://example.com/open",
+        "with": "Link to the plan page"
+      }
+    ],
+    "notes": [
+      "Write the date in full. “In 7 days” is wrong for everybody who opens the email two days late.",
+      "List only what this team really used in the trial. The rest is not a loss."
+    ]
+  },
+  {
+    "id": "figma-release-notes",
+    "name": "Figma release notes",
+    "brand": "Figma",
+    "follows": "figma/release-notes",
+    "unofficial": true,
+    "sender": "Plotwork",
+    "category": "marketing",
+    "description": "Release notes built like Figma’s: a poster on top, one large feature, two smaller ones and a list with colored tiles.",
+    "subject": "Release notes: drag a deadline and the plan follows",
+    "preheader": "Plus tables, comments that close themselves and a calmer inbox.",
+    "replace": [
+      {
+        "find": "Plotwork",
+        "with": "Your product"
+      },
+      {
+        "find": "Move one deadline. The rest follow.",
+        "with": "The largest news"
+      },
+      {
+        "find": "https://example.com/timeline",
+        "with": "Link that opens the feature"
+      },
+      {
+        "find": "first Tuesday of every month",
+        "with": "How often you send it"
+      }
+    ],
+    "notes": [
+      "Lead with what people can do now, not with the name of the feature.",
+      "The tiles in the list are 80 px pictures. One simple shape for each is enough."
+    ]
+  },
+  {
+    "id": "strava-monthly-recap",
+    "name": "Strava monthly recap",
+    "brand": "Strava",
+    "follows": "strava/monthly-recap",
+    "unofficial": true,
+    "sender": "Stridewell",
+    "category": "marketing",
+    "description": "A monthly recap built like Strava’s: the winding road of a run as the picture, one line of praise and one orange button to the numbers.",
+    "subject": "Your August is ready",
+    "preheader": "Eleven runs, and one more hill than in July.",
+    "replace": [
+      {
+        "find": "Stridewell",
+        "with": "Your app"
+      },
+      {
+        "find": "August",
+        "with": "The month"
+      },
+      {
+        "find": "Alex Morgan",
+        "with": "Name of the reader"
+      },
+      {
+        "find": "https://example.com/august",
+        "with": "Link to the recap"
+      }
+    ],
+    "notes": [
+      "Send it in the first two days of the month, while people still remember.",
+      "Keep the numbers for the app if you want visits, or put three of them in the email if you want thanks."
+    ]
+  },
+  {
+    "id": "medium-weekly-digest",
+    "name": "Medium weekly digest",
+    "brand": "Medium",
+    "follows": "medium/digest",
+    "unofficial": true,
+    "sender": "Foolscap",
+    "category": "marketing",
+    "description": "A weekly digest built like Medium’s: a cream header with serif type, then three stories in thin boxes with a few honest sentences on each.",
+    "subject": "One quiet hour: three stories for Sunday",
+    "preheader": "A typewriter from 1934, spinach in the snow and one path walked 200 times.",
+    "replace": [
+      {
+        "find": "Foolscap",
+        "with": "Your publication"
+      },
+      {
+        "find": "The Foolscap Letter",
+        "with": "Name of the letter"
+      },
+      {
+        "find": "Nobody types on this machine by accident",
+        "with": "Headline of the first story"
+      },
+      {
+        "find": "https://example.com/typewriter",
+        "with": "Link to the first story"
+      }
+    ],
+    "notes": [
+      "Write two or three sentences on each story yourself. The first lines of an article are seldom a good summary.",
+      "Three stories are enough. People who want more can press the last button."
+    ]
+  },
+  {
+    "id": "vercel-weekly-usage",
+    "name": "Vercel weekly usage summary",
+    "brand": "Vercel",
+    "follows": "vercel/weekly-usage",
+    "unofficial": true,
+    "sender": "Slipway",
+    "category": "transactional",
+    "description": "A usage summary built like Vercel’s: a table of what was used, the change since last month, the credit in the plan and the total so far.",
+    "subject": "Weekly usage summary for Fernhill",
+    "preheader": "$59.74 so far, and 48 percent of the month left.",
+    "replace": [
+      {
+        "find": "Slipway",
+        "with": "Your service"
+      },
+      {
+        "find": "Fernhill",
+        "with": "Name of the team"
+      },
+      {
+        "find": "30 September 2026",
+        "with": "End of the billing month"
+      },
+      {
+        "find": "$39.74",
+        "with": "Total so far"
+      },
+      {
+        "find": "https://example.com/limits",
+        "with": "Page where a limit can be set"
+      }
+    ],
+    "notes": [
+      "Sort the lines by cost, with the largest first.",
+      "Show the same day last month beside each number. Then nobody has to remember what is normal."
+    ]
+  },
+  {
+    "id": "eventbrite-ticket-confirmation",
+    "name": "Eventbrite ticket confirmation",
+    "brand": "Eventbrite",
+    "follows": "eventbrite/tickets",
+    "unofficial": true,
+    "sender": "Tixwell",
+    "category": "transactional",
+    "description": "Tickets built like Eventbrite’s email: the event, the time and the place in the first lines, one button to the tickets, and the code at the end.",
+    "subject": "Your 2 tickets for Balloon Morning",
+    "preheader": "Saturday 19 September, 06:30, Ekebergsletta in Oslo.",
+    "replace": [
+      {
+        "find": "Tixwell",
+        "with": "Your service"
+      },
+      {
+        "find": "Balloon Morning",
+        "with": "Name of the event"
+      },
+      {
+        "find": "Saturday 19 September at 06:30",
+        "with": "Day and time"
+      },
+      {
+        "find": "Ekebergsletta, Oslo",
+        "with": "Place"
+      },
+      {
+        "find": "https://example.com/tickets",
+        "with": "Link to the tickets"
+      }
+    ],
+    "notes": [
+      "Put day, time and place in the first lines. Many open this email while standing at the gate.",
+      "The code in the ticket is a drawing. Make a real one for each ticket on your server."
+    ]
+  },
+  {
+    "id": "instacart-order-confirmation",
+    "name": "Instacart order confirmation",
+    "brand": "Instacart",
+    "follows": "instacart/confirmed",
+    "unofficial": true,
+    "sender": "Sprigg",
+    "category": "transactional",
+    "description": "A grocery order built like Instacart’s email: the shop, the delivery window, what happens when something is sold out, and pictures of what was ordered.",
+    "subject": "We got your order",
+    "preheader": "Delivery today between 16:00 and 17:00.",
+    "replace": [
+      {
+        "find": "Sprigg",
+        "with": "Your service"
+      },
+      {
+        "find": "Greenhill, Torggata",
+        "with": "The shop"
+      },
+      {
+        "find": "Today, 16:00 to 17:00",
+        "with": "Delivery window"
+      },
+      {
+        "find": "Pick the closest thing",
+        "with": "What happens when something is sold out"
+      },
+      {
+        "find": "https://example.com/order",
+        "with": "Link to the order"
+      }
+    ],
+    "notes": [
+      "Say until when the order can be changed. It saves both sides a phone call.",
+      "Show at most six products and link to the rest."
+    ]
+  },
+  {
+    "id": "discord-welcome",
+    "name": "Discord welcome",
+    "brand": "Discord",
+    "follows": "discord/welcome",
+    "unofficial": true,
+    "sender": "Hootle",
+    "category": "transactional",
+    "description": "A welcome built like Discord’s: one drawing, one button, and two ways to add the first friend, each with a picture of the screen.",
+    "subject": "Your first friend request is waiting to be sent",
+    "preheader": "Two ways to find the people you know on Hootle.",
+    "replace": [
+      {
+        "find": "Hootle",
+        "with": "Your app"
+      },
+      {
+        "find": "alex",
+        "with": "Name of the reader"
+      },
+      {
+        "find": "https://example.com/open",
+        "with": "Link that opens the app"
+      },
+      {
+        "find": "https://example.com/friends",
+        "with": "Link to the first step"
+      }
+    ],
+    "notes": [
+      "Choose the one action that makes people stay, and repeat it. Here it is adding a friend.",
+      "Show the real screen beside each step, and change the pictures when the app changes."
+    ]
+  },
+  {
+    "id": "etsy-review-request",
+    "name": "Etsy review request",
+    "brand": "Etsy",
+    "follows": "etsy/review",
+    "unofficial": true,
+    "sender": "Tansy",
+    "category": "marketing",
+    "description": "A request for a review built like Etsy’s: a photo of each product and five stars that can be pressed right in the email.",
+    "subject": "What do you think of your two finds?",
+    "preheader": "A few words help small shops more than you would guess.",
+    "replace": [
+      {
+        "find": "Tansy",
+        "with": "Your shop"
+      },
+      {
+        "find": "Stoneware bowl, cream with a raw clay foot, 14 cm",
+        "with": "First product"
+      },
+      {
+        "find": "KilnAndMoss",
+        "with": "Name of the seller"
+      },
+      {
+        "find": "19 August",
+        "with": "Day of the order"
+      },
+      {
+        "find": "https://example.com/review-1",
+        "with": "Link to the review form"
+      }
+    ],
+    "notes": [
+      "Each star is a link of its own, so the first press already counts. Make the page behind it remember the number.",
+      "Ask when people have had time to use the thing, not on the day it arrives."
+    ]
+  },
+  {
+    "id": "canva-event-reminder",
+    "name": "Canva event reminder",
+    "brand": "Canva",
+    "follows": "canva/keynote",
+    "unofficial": true,
+    "sender": "Pastello",
+    "category": "marketing",
+    "description": "An event reminder built like Canva’s: a large picture that counts the days, one paragraph, and a button for every kind of calendar.",
+    "subject": "Two sleeps until Pastello Open",
+    "preheader": "Thursday 17 September at 19:00. Add it to your calendar now.",
+    "replace": [
+      {
+        "find": "Pastello",
+        "with": "Your company"
+      },
+      {
+        "find": "Pastello Open",
+        "with": "Name of the event"
+      },
+      {
+        "find": "Thursday 17 September at 19:00",
+        "with": "Day and time"
+      },
+      {
+        "find": "Lisbon time",
+        "with": "Time zone"
+      },
+      {
+        "find": "https://example.com/ics",
+        "with": "Calendar file"
+      }
+    ],
+    "notes": [
+      "Always write the time zone. The reader may not be where you are.",
+      "Make the calendar links with the same start time as the text, and test each of them."
+    ]
+  },
+  {
+    "id": "vimeo-webinar-invitation",
+    "name": "Vimeo webinar invitation",
+    "brand": "Vimeo",
+    "follows": "vimeo/webinar",
+    "unofficial": true,
+    "sender": "Reelwell",
+    "category": "marketing",
+    "description": "A webinar invitation built like Vimeo’s: the promise as the headline, the date and time zone, two speakers with portraits, and what you will learn.",
+    "subject": "Film your team at work without scaring them",
+    "preheader": "Free session on Tuesday 22 September, 45 minutes.",
+    "replace": [
+      {
+        "find": "Reelwell",
+        "with": "Your company"
+      },
+      {
+        "find": "Film your team at work without scaring them",
+        "with": "Title of the session"
+      },
+      {
+        "find": "Tuesday 22 September, 17:00 to 17:45",
+        "with": "Day and time"
+      },
+      {
+        "find": "Ingrid Solberg",
+        "with": "First speaker"
+      },
+      {
+        "find": "https://example.com/register",
+        "with": "Link to sign up"
+      }
+    ],
+    "notes": [
+      "The headline is a promise. Write what people can do after 45 minutes that they could not do before.",
+      "Portraits of the speakers are 200 px pictures. Use photos of people who said yes to it."
+    ]
+  },
+  {
+    "id": "ag1-back-in-stock",
+    "name": "AG1 back in stock",
+    "brand": "AG1",
+    "follows": "ag1/back-in-stock",
+    "unofficial": true,
+    "sender": "Nettle",
+    "category": "marketing",
+    "description": "A restock email built like AG1’s: green bar, a headline cut like a label, one large photo, one button and two things that are new.",
+    "subject": "The shaker is back, with a lid that doesn’t drip",
+    "preheader": "We made 4,000. The last round was gone in nine days.",
+    "replace": [
+      {
+        "find": "Nettle",
+        "with": "Your shop"
+      },
+      {
+        "find": "GET THE SHAKER",
+        "with": "Words on the button"
+      },
+      {
+        "find": "https://example.com/shaker",
+        "with": "Link to the product"
+      },
+      {
+        "find": "612",
+        "with": "A number you can stand behind"
+      }
+    ],
+    "notes": [
+      "Say what is better this time, if anything is. If nothing is, say only that it is back.",
+      "Send it first to the people who asked to hear about it."
+    ]
+  },
+  {
+    "id": "amazon-membership-renewal",
+    "name": "Amazon Prime renewal notice",
+    "brand": "Amazon",
+    "follows": "amazon/prime-renews",
+    "unofficial": true,
+    "sender": "Everbarn Plus",
+    "category": "transactional",
+    "description": "A renewal notice built like Amazon Prime’s: the date and price, how to cancel, one yellow button, and six things the membership gives.",
+    "subject": "Your Everbarn Plus renews on 14 September",
+    "preheader": "Here is the price, the date and how to stop it.",
+    "replace": [
+      {
+        "find": "Everbarn Plus",
+        "with": "Your membership"
+      },
+      {
+        "find": "14 September 2026",
+        "with": "Day of the renewal"
+      },
+      {
+        "find": "€59.00",
+        "with": "Price with tax"
+      },
+      {
+        "find": "Visa ending in 4242",
+        "with": "Kind of card and last four digits"
+      },
+      {
+        "find": "https://example.com/end",
+        "with": "Link to cancel"
+      }
+    ],
+    "notes": [
+      "Make the way out as easy to see as the way on. In some countries the law says so.",
+      "Take the date, the price and the card from your billing system."
+    ]
+  },
+  {
+    "id": "klaviyo-customer-story",
+    "name": "Klaviyo customer story",
+    "brand": "Klaviyo",
+    "follows": "klaviyo/customer-story",
+    "unofficial": true,
+    "sender": "Pennon",
+    "category": "marketing",
+    "description": "A customer story built like Klaviyo’s newsletter: a photo cut like a flag, one result in bold, two lessons and a lilac field for news.",
+    "subject": "How Tarn & Fell sold out twice without a sale",
+    "preheader": "One question after the first purchase did most of the work.",
+    "replace": [
+      {
+        "find": "Pennon",
+        "with": "Your company"
+      },
+      {
+        "find": "Tarn & Fell",
+        "with": "Name of the customer"
+      },
+      {
+        "find": "41% of buyers came back within 60 days",
+        "with": "The result, with proof"
+      },
+      {
+        "find": "https://example.com/story",
+        "with": "Link to the whole story"
+      }
+    ],
+    "notes": [
+      "Lead with one number that the customer has said yes to. Here it is made up.",
+      "The two V shapes are pictures as wide as the email. Change their colors together with the field between them."
     ]
   },
   {
     "id": "login-code",
-    "name": "One-time login code",
+    "name": "Login code",
+    "sender": "Vantry",
     "category": "transactional",
-    "description": "A large, selectable six-digit code with expiry and clear instructions. No images required.",
-    "subject": "Your Northstar verification code",
-    "preheader": "Enter this code to finish signing in.",
+    "description": "A sign-in code as large text that can be copied, with when, where and on what it was asked for, and nothing to click.",
+    "subject": "482 913 is your sign-in code",
+    "preheader": "It works for ten minutes.",
     "replace": [
       {
-        "find": "Northstar",
-        "with": "Your company or product name"
+        "find": "Vantry",
+        "with": "Your product"
       },
       {
-        "find": "482&nbsp;913",
-        "with": "One-time code (HTML)"
+        "find": "482 913",
+        "with": "The code"
       },
       {
-        "find": "10 minutes",
-        "with": "Code lifetime"
+        "find": "ten minutes",
+        "with": "How long it works"
+      },
+      {
+        "find": "Oslo, Norway",
+        "with": "Where it was asked for"
+      },
+      {
+        "find": "https://example.com/lock",
+        "with": "Link to lock the account"
       }
     ],
     "notes": [
-      "Replace 482 913 in both the HTML and plain text with the generated code. The HTML uses a nonbreaking space between the groups.",
-      "Match code length and expiry to your authentication system. Keep the code out of the subject and preheader."
+      "Put the code in the subject too. Many then never have to open the email.",
+      "Keep the code as text and not in a picture, so that phones can fill it in by themselves."
     ]
   },
   {
-    "id": "team-invitation",
-    "name": "Team invitation",
+    "id": "password-reset",
+    "name": "Password reset",
+    "sender": "Quillby",
     "category": "transactional",
-    "description": "An invitation that names the sender, workspace and role before asking someone to join.",
-    "subject": "Sam invited you to join Acorn on Studio",
-    "preheader": "Join the Acorn workspace as an editor.",
+    "description": "A password reset with one drawing, one button, how long the link works, and a calm answer for people who did not ask.",
+    "subject": "Choose a new password",
+    "preheader": "The link works for one hour.",
     "replace": [
       {
-        "find": "Studio",
-        "with": "Your company or product name"
+        "find": "Quillby",
+        "with": "Your product"
       },
       {
-        "find": "Sam",
-        "with": "Inviter name"
+        "find": "Alex",
+        "with": "Name of the reader"
       },
       {
-        "find": "Acorn",
-        "with": "Workspace name"
+        "find": "one hour",
+        "with": "How long the link works"
       },
       {
-        "find": "Editor",
-        "with": "Permission level"
-      },
-      {
-        "find": "https://example.com/invitation",
-        "with": "Invitation URL"
+        "find": "https://example.com/reset?token=TOKEN",
+        "with": "The reset link"
       }
     ],
     "notes": [
-      "Show the real inviter, workspace and permission level. Escape user-controlled names before inserting them into HTML.",
-      "Use an invitation token tied to the intended workspace and recipient."
+      "Make a link that works once, on your server, and let it stop working after the time the email says.",
+      "Keep offers and news out of it."
     ]
   },
   {
-    "id": "order-confirmation",
-    "name": "Order confirmation",
+    "id": "verify-email",
+    "name": "Verify email address",
+    "sender": "Molehill",
     "category": "transactional",
-    "description": "An itemized order summary with delivery address, shipping estimate and a link to order details.",
-    "subject": "We have your order, #1048",
-    "preheader": "Two good things are on their way to you.",
+    "description": "One click to confirm an address: the address itself in a box, one button, and the same link as text.",
+    "subject": "Confirm your email address",
+    "preheader": "One click, and you can start digging.",
     "replace": [
       {
-        "find": "Northstar",
-        "with": "Your company or product name"
+        "find": "Molehill",
+        "with": "Your product"
       },
       {
-        "find": "#1048",
-        "with": "Order number"
+        "find": "alexmorgan",
+        "with": "Name of the reader"
       },
       {
-        "find": "Alex Morgan",
-        "with": "Recipient name"
+        "find": "alex@example.com",
+        "with": "The address to confirm"
       },
       {
-        "find": "https://example.com/orders/1048",
-        "with": "Secure order details URL"
+        "find": "24 hours",
+        "with": "How long the link works"
+      },
+      {
+        "find": "https://example.com/verify?token=TOKEN",
+        "with": "The confirmation link"
       }
     ],
     "notes": [
-      "Replace all line items, quantity, currency, tax, totals and the address using the confirmed order record.",
-      "Say “total due” instead of “total paid” if payment has not completed. Use a realistic dispatch estimate."
+      "Show the address that is being confirmed. People have more than one, and mistype them.",
+      "Let the link open a page with one more button, since some mail programs open links by themselves."
     ]
   },
   {
-    "id": "invoice",
-    "name": "Invoice & payment request",
+    "id": "new-sign-in",
+    "name": "New sign-in alert",
+    "sender": "Lanternhouse",
     "category": "transactional",
-    "description": "A payment request with an invoice number, due date and a concise balance breakdown.",
-    "subject": "Invoice INV-204 · due September 24",
-    "preheader": "Your invoice for the September design retainer is ready.",
+    "description": "A new device signed in: what, where and when, then two clear answers, one for “it was me” and one for “it was not”.",
+    "subject": "A new device is using your account",
+    "preheader": "A laptop in Lisbon signed in at 19:52. Was it you?",
     "replace": [
       {
-        "find": "Northstar",
-        "with": "Your company or product name"
+        "find": "Lanternhouse",
+        "with": "Your product"
       },
       {
-        "find": "INV-204",
-        "with": "Invoice number"
+        "find": "Laptop, web browser",
+        "with": "Kind of device"
       },
       {
-        "find": "September 24, 2026",
-        "with": "Payment due date"
+        "find": "Lisbon, Portugal",
+        "with": "Rough place"
       },
       {
-        "find": "https://example.com/invoices/204",
-        "with": "Hosted invoice URL"
+        "find": "Friday 4 September, 19:52",
+        "with": "When"
+      },
+      {
+        "find": "https://example.com/devices/sign-out",
+        "with": "Link that signs out every device"
       }
     ],
     "notes": [
-      "Replace the invoice number, actual services, tax, currency and due date. Add issuer details required for your invoice.",
-      "Link to the invoice in your billing system; this email is a notification, not a substitute for the invoice itself."
+      "Send it at once. An hour later the wrong person may have changed the password.",
+      "Say that the place is a guess. It comes from the internet address and is often off."
     ]
   },
   {
     "id": "failed-payment",
     "name": "Failed payment",
+    "sender": "Lanternhouse",
     "category": "transactional",
-    "description": "A calm payment reminder that explains what happened and gives the customer a way to fix it.",
-    "subject": "Please update your Northstar payment details",
-    "preheader": "We could not process your $29.00 subscription payment.",
+    "description": "A declined card without blame: what was refused, until when everything still works, the next attempt, and one button.",
+    "subject": "Your payment did not go through",
+    "preheader": "Your card was declined. Update it by 12 September to keep watching.",
     "replace": [
       {
-        "find": "Northstar",
-        "with": "Your company or product name"
+        "find": "Lanternhouse",
+        "with": "Your product"
       },
       {
-        "find": "$29.00",
-        "with": "Attempted charge"
+        "find": "€11.99",
+        "with": "The amount"
       },
       {
-        "find": "September 13, 2026",
-        "with": "Next scheduled retry"
+        "find": "Visa ending in 4242",
+        "with": "Kind of card and last four digits"
       },
       {
-        "find": "https://example.com/billing/payment-method",
-        "with": "Secure billing settings URL"
+        "find": "12 September",
+        "with": "Last day before the plan is paused"
+      },
+      {
+        "find": "https://example.com/billing",
+        "with": "Page where the card is changed"
       }
     ],
     "notes": [
-      "State the actual retry date and account status. Remove the access assurance if the account is already restricted.",
-      "Do not speculate about why a bank declined a payment. Link to your secure billing portal."
+      "Say until when everything still works. That is the first thing people worry about.",
+      "Stop the reminders at once when the payment goes through."
     ]
   },
   {
-    "id": "subscription-renewal",
-    "name": "Subscription renewal",
+    "id": "invoice",
+    "name": "Invoice",
+    "sender": "Vantry",
     "category": "transactional",
-    "description": "An advance renewal notice with the upcoming amount, date and a direct subscription-management link.",
-    "subject": "Your Northstar plan renews on October 10",
-    "preheader": "Review your upcoming $29.00 subscription renewal.",
+    "description": "An invoice that is readable without the PDF: the amount first, who is billed, every line with its price, tax and total.",
+    "subject": "Invoice for August, €182.50",
+    "preheader": "Paid with Visa on 1 September. Nothing to do.",
     "replace": [
       {
-        "find": "Northstar",
-        "with": "Your company or product name"
+        "find": "Vantry",
+        "with": "Your company"
       },
       {
-        "find": "October 10, 2026",
-        "with": "Next billing date"
+        "find": "VN-2026-0817",
+        "with": "Invoice number"
       },
       {
-        "find": "Monthly",
-        "with": "Billing frequency"
+        "find": "€182.50",
+        "with": "Total with tax"
       },
       {
-        "find": "https://example.com/billing/subscription",
-        "with": "Subscription management URL"
+        "find": "Fernhill Studio AS",
+        "with": "The customer"
+      },
+      {
+        "find": "https://example.com/invoice.pdf",
+        "with": "Link to the PDF"
       }
     ],
     "notes": [
-      "Use the next billing date and final amount including any applicable tax or price changes.",
-      "Keep the manage/cancel link easy to find. Match the cancellation wording to what your settings actually allow."
+      "Check that lines, tax and total agree with the PDF to the cent.",
+      "If the invoice is not paid yet, change the line under the amount and the button."
+    ]
+  },
+  {
+    "id": "comment-notification",
+    "name": "Comment notification",
+    "sender": "Molehill",
+    "category": "transactional",
+    "description": "A comment on a pull request with the words and the lines of code in the email, so that many can answer without opening the site.",
+    "subject": "Mira commented on your pull request",
+    "preheader": "Would a plain loop be easier to read here?",
+    "replace": [
+      {
+        "find": "Molehill",
+        "with": "Your product"
+      },
+      {
+        "find": "mira-castell",
+        "with": "Who commented"
+      },
+      {
+        "find": "Stop digging when the ground is wet",
+        "with": "What it is about"
+      },
+      {
+        "find": "Would a plain loop be easier to read here?",
+        "with": "The comment"
+      },
+      {
+        "find": "https://example.com/fernhill/tunnels/pull/218",
+        "with": "Link to the comment"
+      }
+    ],
+    "notes": [
+      "Put the whole comment in the email. A mail that only says “you have a comment” is a chore.",
+      "If people can answer by email, say so. If not, take that line out."
+    ]
+  },
+  {
+    "id": "magic-link",
+    "name": "Magic link",
+    "sender": "Paperpaw",
+    "category": "transactional",
+    "description": "A sign-in link with a cat, one button and the same link as text. It says how long it works and what to do if you did not ask.",
+    "subject": "Your link to Paperpaw",
+    "preheader": "Press the button and you are in. It works for 15 minutes.",
+    "replace": [
+      {
+        "find": "Paperpaw",
+        "with": "Your product"
+      },
+      {
+        "find": "Alex",
+        "with": "Name of the reader"
+      },
+      {
+        "find": "15 minutes",
+        "with": "How long the link works"
+      },
+      {
+        "find": "https://example.com/sign-in?token=example",
+        "with": "The sign-in link"
+      }
+    ],
+    "notes": [
+      "Make the link work once and for a short time.",
+      "Some mail programs open links to check them. Ask for one more press on your page, so that such a check does not use up the link."
     ]
   },
   {
     "id": "shipping-notification",
     "name": "Shipping notification",
+    "sender": "Tarn & Fell",
     "category": "transactional",
-    "description": "A dispatch update with shipment status, delivery estimate and tracking details.",
-    "subject": "Order #1048 is on its way",
-    "preheader": "Your parcel has shipped. Follow its progress here.",
+    "description": "A parcel on its way: four steps with the current one marked, what is inside with photos and prices, and the address.",
+    "subject": "Your order has left the workshop",
+    "preheader": "Arrives Tuesday or Wednesday. Track it here.",
     "replace": [
       {
-        "find": "Studio",
-        "with": "Your company or product name"
+        "find": "Tarn & Fell",
+        "with": "Your shop"
       },
       {
-        "find": "#1048",
+        "find": "TF-20418",
         "with": "Order number"
       },
       {
@@ -448,343 +1301,110 @@
         "with": "Tracking number"
       },
       {
-        "find": "https://example.com/tracking/1048",
-        "with": "Carrier tracking URL"
+        "find": "Tuesday or Wednesday",
+        "with": "When it arrives"
+      },
+      {
+        "find": "https://example.com/track",
+        "with": "Tracking page"
       }
     ],
     "notes": [
-      "Send this after the shipment event your wording describes; a printed label alone does not mean the parcel has left.",
-      "Use the carrier’s tracking URL, identifier and current delivery estimate."
+      "Each of the four steps is a table cell. Move the green to the step the parcel has reached.",
+      "Link straight to the page of the carrier, with the number filled in."
     ]
   },
   {
-    "id": "feature-announcement",
-    "name": "Feature announcement",
+    "id": "weekly-summary",
+    "name": "Weekly summary",
+    "sender": "Paperpaw",
     "category": "marketing",
-    "description": "A focused update that explains one new feature, where to find it and how to use it.",
-    "subject": "New in Studio: leave a note, right where it matters",
-    "preheader": "Comments are now available on every board.",
+    "description": "A week in books: the days that counted, pages a day as bars made of table cells, three numbers and the shelf.",
+    "subject": "Your week in books",
+    "preheader": "312 pages, 5 days out of 7, one book finished.",
     "replace": [
       {
-        "find": "Studio",
-        "with": "Your company or product name"
+        "find": "Paperpaw",
+        "with": "Your app"
       },
       {
-        "find": "https://example.com/boards/comments",
-        "with": "Feature entry point"
+        "find": "312 pages",
+        "with": "The number of the week"
       },
       {
-        "find": "https://example.com/releases/comments",
-        "with": "Release notes URL"
+        "find": "The Salt Road",
+        "with": "First book"
       },
       {
-        "find": "{{company_address}}",
-        "with": "Your company’s postal address"
+        "find": "6h 10m",
+        "with": "Time spent"
       },
       {
-        "find": "{{unsubscribe_url}}",
-        "with": "Your provider’s working unsubscribe URL or merge tag"
+        "find": "https://example.com/read",
+        "with": "Link that opens the app"
       }
     ],
     "notes": [
-      "Describe one feature and the exact steps to find it in your product. Replace the sample comment with a fictional example.",
-      "Link to a screen where eligible users can try it, and explain plan restrictions if there are any."
+      "The bars are table cells with a height, so they show even when pictures are blocked. Set each height from your numbers.",
+      "Praise a good week and stay quiet about a bad one."
     ]
   },
   {
-    "id": "promotional-offer",
-    "name": "Promotional offer",
+    "id": "product-story",
+    "name": "Product story",
+    "sender": "Oriel",
     "category": "marketing",
-    "description": "A simple discount announcement with a visible code, end date and space for the offer terms.",
-    "subject": "A small thank-you: 20% off notebooks",
-    "preheader": "Use THANKYOU20 through September 20.",
+    "description": "One product, told slowly: a large photo, two short paragraphs on when to use it, and two more from the same shelf.",
+    "subject": "For skin that has been outside",
+    "preheader": "Wind, sun and city air, and the oil we made to take them off.",
     "replace": [
       {
-        "find": "Fieldnotes",
-        "with": "Your company or product name"
+        "find": "Oriel",
+        "with": "Your brand"
       },
       {
-        "find": "THANKYOU20",
-        "with": "Working discount code"
+        "find": "Fig Leaf Cleansing Oil",
+        "with": "The product"
       },
       {
-        "find": "September 20, 2026 at 23:59 UTC",
-        "with": "Offer deadline and time zone"
+        "find": "200 ml, €34",
+        "with": "Size and price"
       },
       {
-        "find": "https://example.com/notebooks",
-        "with": "Eligible collection URL"
-      },
-      {
-        "find": "{{company_address}}",
-        "with": "Your company’s postal address"
-      },
-      {
-        "find": "{{unsubscribe_url}}",
-        "with": "Your provider’s working unsubscribe URL or merge tag"
+        "find": "https://example.com/oil",
+        "with": "Link to the product"
       }
     ],
     "notes": [
-      "Replace the discount, code, eligible products, deadline and time zone as one set. Keep the terms visible.",
-      "Remove urgency if there is no real deadline. Test the code in your checkout before sending."
+      "Write about the moment the product is for, not about the product.",
+      "One large photo is enough. Take it in the light of the time of day you write about."
     ]
   },
   {
-    "id": "abandoned-cart",
-    "name": "Abandoned cart",
+    "id": "new-releases",
+    "name": "New releases",
+    "sender": "Lanternhouse",
     "category": "marketing",
-    "description": "A low-pressure cart reminder with the saved item, price and a return-to-cart link.",
-    "subject": "Your notebook is still in your basket",
-    "preheader": "Pick up where you left off, whenever you are ready.",
+    "description": "What is new this week: one large title with a description, then posters in pairs with a line on each.",
+    "subject": "The Long Tide is back",
+    "preheader": "Season 2 is out tonight, with six more new titles this week.",
     "replace": [
       {
-        "find": "Fieldnotes",
-        "with": "Your company or product name"
+        "find": "Lanternhouse",
+        "with": "Your service"
       },
       {
-        "find": "The everyday notebook",
-        "with": "Cart item title"
+        "find": "The Long Tide",
+        "with": "The largest title"
       },
       {
-        "find": "https://example.com/cart/restore",
-        "with": "Recipient’s cart recovery URL"
-      },
-      {
-        "find": "{{company_address}}",
-        "with": "Your company’s postal address"
-      },
-      {
-        "find": "{{unsubscribe_url}}",
-        "with": "Your provider’s working unsubscribe URL or merge tag"
+        "find": "https://example.com/watch",
+        "with": "Link to everything new"
       }
     ],
     "notes": [
-      "Use the recipient’s actual cart items and current prices. Remove the message from your queue if the order is completed.",
-      "Use a secure cart-restoration link and apply your audience’s marketing consent rules."
-    ]
-  },
-  {
-    "id": "back-in-stock",
-    "name": "Back in stock",
-    "category": "marketing",
-    "description": "A restock alert for one requested item, with its variant, price and a direct product link.",
-    "subject": "The everyday notebook in Moss is back",
-    "preheader": "You asked us to let you know. It is available again.",
-    "replace": [
-      {
-        "find": "Fieldnotes",
-        "with": "Your company or product name"
-      },
-      {
-        "find": "Moss",
-        "with": "Requested variant"
-      },
-      {
-        "find": "https://example.com/notebooks/moss",
-        "with": "Restocked product URL"
-      },
-      {
-        "find": "{{company_address}}",
-        "with": "Your company’s postal address"
-      },
-      {
-        "find": "{{unsubscribe_url}}",
-        "with": "Your provider’s working unsubscribe URL or merge tag"
-      }
-    ],
-    "notes": [
-      "Match the exact product and variant the recipient requested. Confirm stock before triggering the notification.",
-      "Keep the reason for the email accurate; remove the requested-alert wording for a general campaign."
-    ]
-  },
-  {
-    "id": "win-back",
-    "name": "Win-back campaign",
-    "category": "marketing",
-    "description": "A considerate invitation to return, built around two useful updates and no invented deadline.",
-    "subject": "A couple of things have changed at Studio",
-    "preheader": "A quicker start, and a little more room for your work.",
-    "replace": [
-      {
-        "find": "Studio",
-        "with": "Your company or product name"
-      },
-      {
-        "find": "https://example.com/workspace",
-        "with": "Return destination"
-      },
-      {
-        "find": "https://example.com/preferences",
-        "with": "Email preference center"
-      },
-      {
-        "find": "{{company_address}}",
-        "with": "Your company’s postal address"
-      },
-      {
-        "find": "{{unsubscribe_url}}",
-        "with": "Your provider’s working unsubscribe URL or merge tag"
-      }
-    ],
-    "notes": [
-      "Describe changes made since this audience last used the product. Do not claim you saved their work unless you did.",
-      "Link to a working preferences page as well as the required unsubscribe destination."
-    ]
-  },
-  {
-    "id": "webinar-invitation",
-    "name": "Webinar invitation",
-    "category": "marketing",
-    "description": "An event invitation with a date, time zone, host and an agenda people can scan.",
-    "subject": "Join us: a calmer way to plan your next project",
-    "preheader": "A 30-minute live session on September 24.",
-    "replace": [
-      {
-        "find": "Studio",
-        "with": "Your company or product name"
-      },
-      {
-        "find": "Maya Chen",
-        "with": "Host name"
-      },
-      {
-        "find": "September 24, 2026",
-        "with": "Event date"
-      },
-      {
-        "find": "16:00 UTC",
-        "with": "Time and time zone"
-      },
-      {
-        "find": "https://example.com/events/project-planning",
-        "with": "Registration URL"
-      },
-      {
-        "find": "{{company_address}}",
-        "with": "Your company’s postal address"
-      },
-      {
-        "find": "{{unsubscribe_url}}",
-        "with": "Your provider’s working unsubscribe URL or merge tag"
-      }
-    ],
-    "notes": [
-      "Replace the fictional host, agenda, duration, date and explicit time zone. Make the registration page agree with the email.",
-      "Only promise a recording if one will be provided. Keep registration separate from the private joining link."
-    ]
-  },
-  {
-    "id": "event-reminder",
-    "name": "Event reminder",
-    "category": "marketing",
-    "description": "A registered-attendee reminder that puts the joining link, start time and preparation first.",
-    "subject": "Tomorrow: your Studio planning workshop",
-    "preheader": "Your joining link and a few things to bring.",
-    "replace": [
-      {
-        "find": "Studio",
-        "with": "Your company or product name"
-      },
-      {
-        "find": "https://example.com/events/join",
-        "with": "Attendee joining URL"
-      },
-      {
-        "find": "https://example.com/events/calendar.ics",
-        "with": "Hosted calendar file URL"
-      },
-      {
-        "find": "16:00 UTC",
-        "with": "Time and time zone"
-      },
-      {
-        "find": "{{company_address}}",
-        "with": "Your company’s postal address"
-      },
-      {
-        "find": "{{unsubscribe_url}}",
-        "with": "Your provider’s working unsubscribe URL or merge tag"
-      }
-    ],
-    "notes": [
-      "Send at the right time for the word “tomorrow”, or use the calendar date in the subject and heading.",
-      "Use the attendee’s joining URL and a real calendar file. Decide whether to treat this as a service reminder or marketing in your sending system."
-    ]
-  },
-  {
-    "id": "customer-story",
-    "name": "Customer story",
-    "category": "marketing",
-    "description": "A case-study introduction with a short narrative and a clearly identified example quote.",
-    "subject": "At the workbench with Acorn Studio",
-    "preheader": "How one small team keeps its references in order.",
-    "replace": [
-      {
-        "find": "Fieldnotes",
-        "with": "Your company or product name"
-      },
-      {
-        "find": "Acorn Studio",
-        "with": "Customer organization"
-      },
-      {
-        "find": "Sam Lee",
-        "with": "Approved quote attribution"
-      },
-      {
-        "find": "https://example.com/stories/acorn",
-        "with": "Published customer story URL"
-      },
-      {
-        "find": "{{company_address}}",
-        "with": "Your company’s postal address"
-      },
-      {
-        "find": "{{unsubscribe_url}}",
-        "with": "Your provider’s working unsubscribe URL or merge tag"
-      }
-    ],
-    "notes": [
-      "This story and quote are fictional examples. Replace them with an approved customer story and a quote you have permission to use.",
-      "Remove the “fictional example” label only after replacing the example. Include results only when you can substantiate them."
-    ]
-  },
-  {
-    "id": "review-request",
-    "name": "Review request",
-    "category": "marketing",
-    "description": "A short post-purchase request that welcomes an honest review and offers a separate help link.",
-    "subject": "How is your everyday notebook?",
-    "preheader": "We would like to hear what you think.",
-    "replace": [
-      {
-        "find": "Northstar",
-        "with": "Your company or product name"
-      },
-      {
-        "find": "#1048",
-        "with": "Order reference"
-      },
-      {
-        "find": "https://example.com/reviews/1048",
-        "with": "Review form URL"
-      },
-      {
-        "find": "https://example.com/orders/help",
-        "with": "Order support URL"
-      },
-      {
-        "find": "{{company_address}}",
-        "with": "Your company’s postal address"
-      },
-      {
-        "find": "{{unsubscribe_url}}",
-        "with": "Your provider’s working unsubscribe URL or merge tag"
-      }
-    ],
-    "notes": [
-      "Send after the customer has had time to use the item. Replace the product and order reference.",
-      "Ask for an honest review without filtering for a positive rating. Keep customer support available as a separate action."
+      "Lead with the one title most readers wait for, and choose it for each group if you can.",
+      "All posters have the same shape, two by three, so they can be changed without touching the layout."
     ]
   }
 ]

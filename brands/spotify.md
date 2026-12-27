@@ -2,7 +2,7 @@
 
 Music streaming. 12 emails described. The same facts for code: [`spotify.json`](spotify.json).
 
-<table><tr><td valign="top" width="170"><a href="#confirm-your-account"><img src="sketches/spotify/confirm.svg" width="150" alt="Sketch: Confirm your account"></a><br>Confirm your account</td><td valign="top" width="170"><a href="#log-in-without-a-password"><img src="sketches/spotify/login-link.svg" width="150" alt="Sketch: Log in without a password"></a><br>Log in without a password</td><td valign="top" width="170"><a href="#login-code"><img src="sketches/spotify/login-code.svg" width="150" alt="Sketch: Login code"></a><br>Login code</td><td valign="top" width="170"><a href="#new-login"><img src="sketches/spotify/new-login.svg" width="150" alt="Sketch: New login"></a><br>New login</td><td valign="top" width="170"><a href="#order-confirmation"><img src="sketches/spotify/order.svg" width="150" alt="Sketch: Order confirmation"></a><br>Order confirmation</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#concerts-near-you"><img src="../pictures/spotify-concerts-near-you.webp" width="150" alt="Picture: Concerts near you"></a><br>Concerts near you</td><td valign="top" width="170"><a href="#confirm-your-account"><img src="sketches/spotify/confirm.svg" width="150" alt="Picture: Confirm your account"></a><br>Confirm your account</td><td valign="top" width="170"><a href="#log-in-without-a-password"><img src="sketches/spotify/login-link.svg" width="150" alt="Picture: Log in without a password"></a><br>Log in without a password</td><td valign="top" width="170"><a href="#login-code"><img src="sketches/spotify/login-code.svg" width="150" alt="Picture: Login code"></a><br>Login code</td><td valign="top" width="170"><a href="#new-login"><img src="sketches/spotify/new-login.svg" width="150" alt="Picture: New login"></a><br>New login</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -61,7 +61,7 @@ What makes an email look like Spotify:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/confirm-your-account-spotify), 30 October 2020
 
-**Start from:** [our email verification template](../templates/verify-email.html)
+**Start from:** [Verify email address](../templates/verify-email.html)
 
 </td></tr></table>
 
@@ -81,7 +81,7 @@ What makes an email look like Spotify:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/log-in-to-spotify), 15 November 2023
 
-**Start from:** [our magic sign-in link template](../templates/magic-link.html)
+**Start from:** [Magic link](../templates/magic-link.html)
 
 </td></tr></table>
 
@@ -101,7 +101,7 @@ What makes an email look like Spotify:
 
 **Source:** an email we received, 2026
 
-**Start from:** [our one-time login code template](../templates/login-code.html)
+**Start from:** [Login code](../templates/login-code.html)
 
 </td></tr></table>
 
@@ -121,6 +121,8 @@ What makes an email look like Spotify:
 
 **Source:** an email we received, 2026
 
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
+
 </td></tr></table>
 
 ### Order confirmation
@@ -139,7 +141,7 @@ What makes an email look like Spotify:
 
 **Source:** an email we received, 2026
 
-**Start from:** [our payment receipt template](../templates/payment-receipt.html)
+**Start from:** [Invoice](../templates/invoice.html)
 
 </td></tr></table>
 
@@ -159,13 +161,13 @@ What makes an email look like Spotify:
 
 **Source:** an email we received, 2026
 
-**Start from:** [our subscription renewal template](../templates/subscription-renewal.html)
+**Start from:** [Amazon Prime renewal notice](../templates/amazon-membership-renewal.html)
 
 </td></tr></table>
 
 ### Concerts near you
 
-<table><tr><td width="230" valign="top"><img src="sketches/spotify/concerts.svg" width="210" alt="Sketch of Spotify&#x27;s email: Concerts near you"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/spotify-concerts-near-you.webp" width="210" alt="Unofficial example of Spotify&#x27;s email: Concerts near you"></td><td valign="top">
 
 **Kind:** [Recommendations](by-type.md#recommendations)
 
@@ -180,6 +182,8 @@ What makes an email look like Spotify:
 **From top to bottom:** background turns `#000000`, full-width picture, 108 px high, heading, grid of 2 by 1 (tour pictures), 2 paragraphs, 2 buttons, grid of 2 by 2, footer on `#000000`
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/spotify-upcoming-concerts), 28 July 2026
+
+**Unofficial example:** [a whole email built like this one](../templates/spotify-concerts-near-you.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
@@ -201,6 +205,8 @@ What makes an email look like Spotify:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/personalized-playlist-recommendations-curated-just-for-your-taste-scarf-season), 30 November 2023
 
+**Start from:** [Spotify concerts near you](../templates/spotify-concerts-near-you.html)
+
 </td></tr></table>
 
 ### New music
@@ -218,6 +224,8 @@ What makes an email look like Spotify:
 **From top to bottom:** 1 paragraph, full-width picture, 480 px high (cover), heading of 24 px, 1 paragraph, full-width picture, 480 px high, heading of 24 px, button, footer on `#f7f7f7`
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/new-music-from-artists-you-love-with-a-winged-victory-for-the-sullen-on-your-release-radar-now), 20 May 2020
+
+**Start from:** [Spotify concerts near you](../templates/spotify-concerts-near-you.html)
 
 </td></tr></table>
 
@@ -237,7 +245,7 @@ What makes an email look like Spotify:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/for-top-fans-limited-edition-merch-from-mac-demarco-and-more), 15 November 2023
 
-**Start from:** [our promotional offer template](../templates/promotional-offer.html)
+**Start from:** [DoorDash grocery offer](../templates/doordash-grocery-offer.html)
 
 </td></tr></table>
 
@@ -257,7 +265,7 @@ What makes an email look like Spotify:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/groove-to-3-free-months-of-premium), 19 August 2022; an email we received, 2026
 
-**Start from:** [our promotional offer template](../templates/promotional-offer.html)
+**Start from:** [DoorDash grocery offer](../templates/doordash-grocery-offer.html)
 
 </td></tr></table>
 
@@ -281,4 +289,4 @@ What makes an email look like Spotify:
 
 ---
 
-Not connected to Spotify. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Spotify. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

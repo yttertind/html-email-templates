@@ -2,7 +2,7 @@
 
 Payments for businesses. 15 emails described. The same facts for code: [`stripe.json`](stripe.json).
 
-<table><tr><td valign="top" width="170"><a href="#verify-your-address"><img src="sketches/stripe/verify.svg" width="150" alt="Sketch: Verify your address"></a><br>Verify your address</td><td valign="top" width="170"><a href="#reset-your-password"><img src="sketches/stripe/reset.svg" width="150" alt="Sketch: Reset your password"></a><br>Reset your password</td><td valign="top" width="170"><a href="#confirm-your-login"><img src="sketches/stripe/confirm-login.svg" width="150" alt="Sketch: Confirm your login"></a><br>Confirm your login</td><td valign="top" width="170"><a href="#unknown-device"><img src="sketches/stripe/new-device.svg" width="150" alt="Sketch: Unknown device"></a><br>Unknown device</td><td valign="top" width="170"><a href="#address-changed"><img src="sketches/stripe/email-changed.svg" width="150" alt="Sketch: Address changed"></a><br>Address changed</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#verify-your-address"><img src="sketches/stripe/verify.svg" width="150" alt="Picture: Verify your address"></a><br>Verify your address</td><td valign="top" width="170"><a href="#reset-your-password"><img src="sketches/stripe/reset.svg" width="150" alt="Picture: Reset your password"></a><br>Reset your password</td><td valign="top" width="170"><a href="#confirm-your-login"><img src="sketches/stripe/confirm-login.svg" width="150" alt="Picture: Confirm your login"></a><br>Confirm your login</td><td valign="top" width="170"><a href="#unknown-device"><img src="sketches/stripe/new-device.svg" width="150" alt="Picture: Unknown device"></a><br>Unknown device</td><td valign="top" width="170"><a href="#address-changed"><img src="sketches/stripe/email-changed.svg" width="150" alt="Picture: Address changed"></a><br>Address changed</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -64,7 +64,7 @@ What makes an email look like Stripe:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/verify-your-email-to-start-using-stripe), 2 June 2020
 
-**Start from:** [our email verification template](../templates/verify-email.html)
+**Start from:** [Verify email address](../templates/verify-email.html)
 
 </td></tr></table>
 
@@ -84,7 +84,7 @@ What makes an email look like Stripe:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/reset-your-stripe-password), 25 June 2020
 
-**Start from:** [our password reset template](../templates/password-reset.html)
+**Start from:** [Password reset](../templates/password-reset.html)
 
 </td></tr></table>
 
@@ -104,7 +104,7 @@ What makes an email look like Stripe:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/confirm-your-login), 14 March 2020
 
-**Start from:** [our one-time login code template](../templates/login-code.html)
+**Start from:** [Login code](../templates/login-code.html)
 
 </td></tr></table>
 
@@ -124,6 +124,8 @@ What makes an email look like Stripe:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/unrecognized-device-signed-in-to-your-stripe-account), 25 June 2020; an email we received, 2026
 
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
+
 </td></tr></table>
 
 ### Address changed
@@ -141,6 +143,8 @@ What makes an email look like Stripe:
 **From top to bottom:** logo, 3 paragraphs, line, footer
 
 **Source:** an email we received, 2026
+
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
 
 </td></tr></table>
 
@@ -160,7 +164,7 @@ What makes an email look like Stripe:
 
 **Source:** an email we received, 2026
 
-**Start from:** [our welcome & first steps template](../templates/welcome.html)
+**Start from:** [Discord welcome](../templates/discord-welcome.html)
 
 </td></tr></table>
 
@@ -180,6 +184,8 @@ What makes an email look like Stripe:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/stripe-blocked-a-high-risk-payment-on-your-account), 5 October 2020
 
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
+
 </td></tr></table>
 
 ### Payout on its way
@@ -197,6 +203,8 @@ What makes an email look like Stripe:
 **From top to bottom:** logo, heading (the amount), 4 fact rows (amount, arrival, bank account, payout number), button across the full width, 4 paragraphs (what to do if the money does not arrive), line, footer
 
 **Source:** an email we received, 2026
+
+**Start from:** [Uber trip receipt](../templates/uber-trip-receipt.html)
 
 </td></tr></table>
 
@@ -216,7 +224,7 @@ What makes an email look like Stripe:
 
 **Source:** an email we received, 2026
 
-**Start from:** [our invoice & payment request template](../templates/invoice.html)
+**Start from:** [Invoice](../templates/invoice.html)
 
 </td></tr></table>
 
@@ -238,7 +246,7 @@ What makes an email look like Stripe:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/stripe-developer-digest-workbench-is-now-available-to-everyone), 6 November 2024
 
-**Start from:** [our editorial newsletter template](../templates/newsletter.html)
+**Start from:** [Medium weekly digest](../templates/medium-weekly-digest.html)
 
 </td></tr></table>
 
@@ -260,7 +268,7 @@ What makes an email look like Stripe:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-receipt-from-airdna-2617-7838), 5 May 2021; [the brand's help page](https://docs.stripe.com/receipts), read 27 December 2026
 
-**Start from:** [our payment receipt template](../templates/payment-receipt.html)
+**Start from:** [Invoice](../templates/invoice.html)
 
 </td></tr></table>
 
@@ -274,7 +282,7 @@ What makes an email look like Stripe:
 
 **Source:** [the brand's help page](https://docs.stripe.com/billing/revenue-recovery/customer-emails), read 27 December 2026
 
-**Start from:** [our failed payment template](../templates/failed-payment.html)
+**Start from:** [Failed payment](../templates/failed-payment.html)
 
 ### Trial ends, to a customer
 
@@ -286,7 +294,7 @@ What makes an email look like Stripe:
 
 **Source:** [the brand's help page](https://docs.stripe.com/billing/revenue-recovery/customer-emails), read 27 December 2026
 
-**Start from:** [our subscription renewal template](../templates/subscription-renewal.html)
+**Start from:** [Slack trial ending](../templates/slack-trial-ends.html)
 
 ### Card expires, to a customer
 
@@ -298,7 +306,7 @@ What makes an email look like Stripe:
 
 **Source:** [the brand's help page](https://docs.stripe.com/billing/revenue-recovery/customer-emails), read 27 December 2026
 
-**Start from:** [our failed payment template](../templates/failed-payment.html)
+**Start from:** [Failed payment](../templates/failed-payment.html)
 
 ### Renewal, to a customer
 
@@ -310,8 +318,8 @@ What makes an email look like Stripe:
 
 **Source:** [the brand's help page](https://docs.stripe.com/billing/revenue-recovery/customer-emails), read 27 December 2026
 
-**Start from:** [our subscription renewal template](../templates/subscription-renewal.html)
+**Start from:** [Amazon Prime renewal notice](../templates/amazon-membership-renewal.html)
 
 ---
 
-Not connected to Stripe. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Stripe. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

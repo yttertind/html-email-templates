@@ -2,7 +2,7 @@
 
 Chat for communities. 2 emails described. The same facts for code: [`discord.json`](discord.json).
 
-<table><tr><td valign="top" width="170"><a href="#welcome"><img src="sketches/discord/welcome.svg" width="150" alt="Sketch: Welcome"></a><br>Welcome</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#welcome"><img src="../pictures/discord-welcome.webp" width="150" alt="Picture: Welcome"></a><br>Welcome</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -35,7 +35,7 @@ What makes an email look like Discord:
 
 ### Welcome
 
-<table><tr><td width="230" valign="top"><img src="sketches/discord/welcome.svg" width="210" alt="Sketch of Discord&#x27;s email: Welcome"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/discord-welcome.webp" width="210" alt="Unofficial example of Discord&#x27;s email: Welcome"></td><td valign="top">
 
 **Kind:** [Welcome](by-type.md#welcome)
 
@@ -49,7 +49,7 @@ What makes an email look like Discord:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/welcome-to-discord), 2 June 2022
 
-**Start from:** [our welcome & first steps template](../templates/welcome.html)
+**Unofficial example:** [a whole email built like this one](../templates/discord-welcome.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
@@ -65,4 +65,4 @@ What makes an email look like Discord:
 
 ---
 
-Not connected to Discord. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Discord. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

@@ -1,0 +1,24 @@
+Stridewell
+
+Well done, Alex Morgan
+
+That was another month on your feet.
+Open the app to see your August, and show it to a friend.
+
+See Your August: https://example.com/august
+
+See the Whole Month
+
+Time, distance, climbing and rest days, all on one calendar. It makes it easy to see what worked, and to plan September.
+
+Open It in the App: https://example.com/app
+
+Get the Stridewell app
+
+Get it for iPhone: https://example.com/iphone
+Get it for Android: https://example.com/android
+Nobody reads replies to this address. You get this email because you have an account at stridewell.example (https://example.com/). To get fewer, change your email settings (https://example.com/settings) or unsubscribe ({{unsubscribe_url}}).
+
+© 2026 Stridewell, {{company_address}}
+
+Unofficial example of how Strava builds its monthly recap. Not made by or sent from Strava. The name, words and pictures are our own, not Strava’s.

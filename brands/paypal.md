@@ -2,7 +2,7 @@
 
 Payments. 4 emails described. The same facts for code: [`paypal.json`](paypal.json).
 
-<table><tr><td valign="top" width="170"><a href="#receipt-for-a-payment"><img src="sketches/paypal/receipt.svg" width="150" alt="Sketch: Receipt for a payment"></a><br>Receipt for a payment</td><td valign="top" width="170"><a href="#money-in-your-account"><img src="sketches/paypal/money-waiting.svg" width="150" alt="Sketch: Money in your account"></a><br>Money in your account</td><td valign="top" width="170"><a href="#monthly-statement"><img src="sketches/paypal/statement.svg" width="150" alt="Sketch: Monthly statement"></a><br>Monthly statement</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#receipt-for-a-payment"><img src="sketches/paypal/receipt.svg" width="150" alt="Picture: Receipt for a payment"></a><br>Receipt for a payment</td><td valign="top" width="170"><a href="#money-in-your-account"><img src="sketches/paypal/money-waiting.svg" width="150" alt="Picture: Money in your account"></a><br>Money in your account</td><td valign="top" width="170"><a href="#monthly-statement"><img src="sketches/paypal/statement.svg" width="150" alt="Picture: Monthly statement"></a><br>Monthly statement</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -51,7 +51,7 @@ What makes an email look like PayPal:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/receipt-for-your-payment-to-ebay-inc-shipping), 30 October 2022
 
-**Start from:** [our payment receipt template](../templates/payment-receipt.html)
+**Start from:** [Invoice](../templates/invoice.html)
 
 </td></tr></table>
 
@@ -73,6 +73,8 @@ What makes an email look like PayPal:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/theres-money-in-your-account-with-paypal), 17 February 2023
 
+**Start from:** [Uber trip receipt](../templates/uber-trip-receipt.html)
+
 </td></tr></table>
 
 ### Monthly statement
@@ -93,6 +95,8 @@ What makes an email look like PayPal:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/smiles-davis-your-june-account-statement-is-available), 18 August 2017
 
+**Start from:** [Strava monthly recap](../templates/strava-monthly-recap.html)
+
 </td></tr></table>
 
 ### Policy update
@@ -107,4 +111,4 @@ What makes an email look like PayPal:
 
 ---
 
-Not connected to PayPal. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to PayPal. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

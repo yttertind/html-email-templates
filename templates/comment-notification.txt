@@ -1,0 +1,25 @@
+Molehill: fernhill / tunnels
+
+Stop digging when the ground is wet #218
+
+Open 3 files, 41 lines added, 12 removed
+
+mira-castell commented on line 42
+Would a plain loop be easier to read here? The old one changed depth while we were still using it below.
+
+src/tunnel/dig.ts
+41 41 export function dig(depth: number) {
+42 − while (depth > 0) step()
+42 + for (let i = 0; i < depth; i++) {
+43 + step(i)
+44 + }
+43 45 }
+
+If you agree, I will approve it once the wet ground test is in.
+
+Reply on Molehill: https://example.com/fernhill/tunnels/pull/218
+
+You can also answer this email, and your answer becomes a comment.
+
+You get this because you opened the pull request. Mute it (https://example.com/mute) or choose what you hear about (https://example.com/settings).
+Molehill, {{company_address}}

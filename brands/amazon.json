@@ -16,7 +16,7 @@
     "button": {"background": "#ffd814", "color": "#0f1111", "radius": 24, "height": 33, "fontSize": 13},
     "logo": "At the top left, with the title of the email at the right on the same line.",
     "images": "Small product photos. Gift emails show the card at 500 by 309.",
-    "dark": "The Prime notice is dark (#181a1a) with a yellow pill."
+    "dark": "The Prime notice has its own version for dark mode (#181a1a)."
   },
   "signature": [
     "Small words and much information in little space.",
@@ -111,15 +111,16 @@
       "basis": "stated",
       "subject": "Your Prime membership renews soon",
       "layout": [
-        {"block": "section", "background": "#181a1a"},
         {"block": "logo"},
-        {"block": "heading", "size": 28},
-        {"block": "text", "count": 2, "note": "date and price"},
+        {"block": "image", "height": 272},
+        {"block": "text", "count": 3, "note": "date and price"},
         {"block": "button", "align": "left"},
-        {"block": "list", "count": 3},
+        {"block": "heading", "size": 20},
+        {"block": "grid", "columns": 3, "rows": 2, "note": "what the membership gives"},
+        {"block": "section", "background": "#f0f2f2"},
         {"block": "footer"}
       ],
-      "style": {"page": "#181a1a", "surface": "#181a1a", "text": "#ffffff"},
+      "style": {"text": "#0f1111"},
       "sources": [
         {
           "kind": "gallery",

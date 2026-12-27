@@ -1,0 +1,50 @@
+Hi there,
+
+April was a big month for us. You can now move one deadline and see the whole plan move with it, build a table inside a board, and close a comment by doing what it asks. There is also a live show on Thursday (https://example.com/live) where the people who made it answer questions.
+
+A plan where one task is pulled two days longer and the next one moves along: https://example.com/timeline
+
+Move one deadline. The rest follow.
+
+Pull the end of a task and everything that waits for it moves too. Before you let go, you see who gets a new date, and Plotwork asks them before it changes anything.
+
+Try it on your plan (https://example.com/timeline)
+
+Comments that close themselves
+
+Do what the comment asks, and it closes with a note of what changed.
+Learn more (https://example.com/comments)
+
+Start from last time
+
+Turn any finished plan into a template. The dates count from the day you begin.
+Learn more (https://example.com/templates)
+
+...and there is more
+
+See the critical path
+
+One switch shows which tasks can’t slip without moving the launch. Learn more (https://example.com/path)
+
+Tables on the board
+
+Budgets, guest lists, packing lists. They sum up, and tasks can point at a cell. Learn more (https://example.com/tables)
+
+Yes, in one key
+
+Press Y to agree with a comment, and N to say why not. Learn more (https://example.com/keys)
+
+A calmer inbox
+
+You get one summary at the time you choose, instead of forty small ones. Learn more (https://example.com/inbox)
+
+Did a friend send you this? You can get your own on the first Tuesday of every month.
+
+Facebook: https://example.com/facebook
+Instagram: https://example.com/instagram
+YouTube: https://example.com/youtube
+
+Plotwork, {{company_address}}
+Unsubscribe ({{unsubscribe_url}}) · Read in the browser (https://example.com/web)
+
+Unofficial example of how Figma builds its release notes. Not made by or sent from Figma. The name, words and pictures are our own, not Figma’s.

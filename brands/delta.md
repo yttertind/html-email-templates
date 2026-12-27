@@ -2,7 +2,7 @@
 
 Flights. 5 emails described. The same facts for code: [`delta.json`](delta.json).
 
-<table><tr><td valign="top" width="170"><a href="#flight-booked"><img src="sketches/delta/confirmation.svg" width="150" alt="Sketch: Flight booked"></a><br>Flight booked</td><td valign="top" width="170"><a href="#your-trip"><img src="sketches/delta/trip-details.svg" width="150" alt="Sketch: Your trip"></a><br>Your trip</td><td valign="top" width="170"><a href="#what-waits-on-board"><img src="sketches/delta/on-board.svg" width="150" alt="Sketch: What waits on board"></a><br>What waits on board</td><td valign="top" width="170"><a href="#miles-statement"><img src="sketches/delta/miles.svg" width="150" alt="Sketch: Miles statement"></a><br>Miles statement</td><td valign="top" width="170"><a href="#halfway-to-your-status"><img src="sketches/delta/status.svg" width="150" alt="Sketch: Halfway to your status"></a><br>Halfway to your status</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#flight-booked"><img src="../pictures/delta-flight-confirmation.webp" width="150" alt="Picture: Flight booked"></a><br>Flight booked</td><td valign="top" width="170"><a href="#your-trip"><img src="sketches/delta/trip-details.svg" width="150" alt="Picture: Your trip"></a><br>Your trip</td><td valign="top" width="170"><a href="#what-waits-on-board"><img src="sketches/delta/on-board.svg" width="150" alt="Picture: What waits on board"></a><br>What waits on board</td><td valign="top" width="170"><a href="#miles-statement"><img src="sketches/delta/miles.svg" width="150" alt="Picture: Miles statement"></a><br>Miles statement</td><td valign="top" width="170"><a href="#halfway-to-your-status"><img src="sketches/delta/status.svg" width="150" alt="Picture: Halfway to your status"></a><br>Halfway to your status</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -27,7 +27,7 @@ Flights. 5 emails described. The same facts for code: [`delta.json`](delta.json)
 | **Body text** | 14/20 px, `#7c828a` |
 | **Logo** | At the top left. Name, member number, status and miles stand at the top right. |
 | **Pictures** | A wide photo of the place, 600 by 383. |
-| **Dark** | The flight confirmation is dark navy (#001e3c). |
+| **Dark** | The top of the flight confirmation is navy (#091426). The rest is white. |
 
 What makes an email look like Delta Air Lines:
 
@@ -39,7 +39,7 @@ What makes an email look like Delta Air Lines:
 
 ### Flight booked
 
-<table><tr><td width="230" valign="top"><img src="sketches/delta/confirmation.svg" width="210" alt="Sketch of Delta Air Lines&#x27;s email: Flight booked"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/delta-flight-confirmation.webp" width="210" alt="Unofficial example of Delta Air Lines&#x27;s email: Flight booked"></td><td valign="top">
 
 **Kind:** [Booking confirmation](by-type.md#booking-confirmation)
 
@@ -49,11 +49,11 @@ What makes an email look like Delta Air Lines:
 
 **Subject:** Your flight confirmation: {airport}
 
-**Differs from the brand's usual look:** behind the email `#001e3c`, the email `#001e3c`, text `#ffffff`
-
-**From top to bottom:** background turns `#001e3c`, logo, 1 paragraph (member line), heading of 42 px (from and to), 1 paragraph (confirmation number), 4 fact rows (the flights), 3 fact rows (passengers, seats), large total, 3 paragraphs, footer
+**From top to bottom:** background turns `#091426`, logo, 1 paragraph (member line), heading of 42 px (from and to), 1 paragraph (confirmation number), background turns `#fffffe`, 4 fact rows (the flights), 3 fact rows (passengers, seats), large total, 3 paragraphs, footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/delta-air-lines-flight-confirmation-slc), 31 July 2026
+
+**Unofficial example:** [a whole email built like this one](../templates/delta-flight-confirmation.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
@@ -73,6 +73,8 @@ What makes an email look like Delta Air Lines:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-bna-txl-trip-details), 14 March 2020
 
+**Start from:** [Airbnb booking confirmation](../templates/airbnb-booking-confirmed.html)
+
 </td></tr></table>
 
 ### What waits on board
@@ -90,6 +92,8 @@ What makes an email look like Delta Air Lines:
 **From top to bottom:** logo, 1 paragraph, full-width picture, 383 px high, heading, 2 paragraphs, grid of 2 by 2 (food, films, wifi), footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/what-you-can-look-forward-to-on-your-flight-to-sfo), 8 May 2023
+
+**Start from:** [Airbnb booking confirmation](../templates/airbnb-booking-confirmed.html)
 
 </td></tr></table>
 
@@ -109,6 +113,8 @@ What makes an email look like Delta Air Lines:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/matthew-your-november-skymiles-statement-is-here), 26 April 2021
 
+**Start from:** [Strava monthly recap](../templates/strava-monthly-recap.html)
+
 </td></tr></table>
 
 ### Halfway to your status
@@ -127,8 +133,10 @@ What makes an email look like Delta Air Lines:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-mid-year-medallion-check-in), 1 August 2022
 
+**Start from:** [Starbucks rewards](../templates/starbucks-rewards.html)
+
 </td></tr></table>
 
 ---
 
-Not connected to Delta Air Lines. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Delta Air Lines. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

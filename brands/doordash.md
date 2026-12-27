@@ -2,7 +2,7 @@
 
 Food delivery. 6 emails described. The same facts for code: [`doordash.json`](doordash.json).
 
-<table><tr><td valign="top" width="170"><a href="#order-confirmed"><img src="sketches/doordash/order-confirmed.svg" width="150" alt="Sketch: Order confirmed"></a><br>Order confirmed</td><td valign="top" width="170"><a href="#final-receipt"><img src="sketches/doordash/final-receipt.svg" width="150" alt="Sketch: Final receipt"></a><br>Final receipt</td><td valign="top" width="170"><a href="#ready-for-pickup"><img src="sketches/doordash/pickup-ready.svg" width="150" alt="Sketch: Ready for pickup"></a><br>Ready for pickup</td><td valign="top" width="170"><a href="#new-login"><img src="sketches/doordash/new-login.svg" width="150" alt="Sketch: New login"></a><br>New login</td><td valign="top" width="170"><a href="#first-order-offer"><img src="sketches/doordash/welcome-offer.svg" width="150" alt="Sketch: First order offer"></a><br>First order offer</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#saved-cart"><img src="../pictures/doordash-grocery-offer.webp" width="150" alt="Picture: Saved cart"></a><br>Saved cart</td><td valign="top" width="170"><a href="#order-confirmed"><img src="sketches/doordash/order-confirmed.svg" width="150" alt="Picture: Order confirmed"></a><br>Order confirmed</td><td valign="top" width="170"><a href="#final-receipt"><img src="sketches/doordash/final-receipt.svg" width="150" alt="Picture: Final receipt"></a><br>Final receipt</td><td valign="top" width="170"><a href="#ready-for-pickup"><img src="sketches/doordash/pickup-ready.svg" width="150" alt="Picture: Ready for pickup"></a><br>Ready for pickup</td><td valign="top" width="170"><a href="#new-login"><img src="sketches/doordash/new-login.svg" width="150" alt="Picture: New login"></a><br>New login</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -18,7 +18,7 @@ Food delivery. 6 emails described. The same facts for code: [`doordash.json`](do
 | | |
 |---|---|
 | **Width** | 700 px |
-| **Behind the email** | `#ffffff` |
+| **Behind the email** | `#f4f4f4` |
 | **The email itself** | `#ffffff` |
 | **Text** | `#191919` |
 | **Small print** | `#9a9a9a` |
@@ -26,7 +26,7 @@ Food delivery. 6 emails described. The same facts for code: [`doordash.json`](do
 | **Font** | TT Norms, then system-ui, sans-serif |
 | **Heading** | 50/50 px, weight 800, `#ff3008`, left |
 | **Body text** | 16 px, `#191919` |
-| **Button** | `#ffffff` with `#191919` words, `#ff3008` border, 48 px high, corners 30 px, 18 px words |
+| **Button** | `#ff3008` with `#ffffff` words, 48 px high, corners 30 px, 18 px words |
 | **Logo** | The mark at the top left, in red. |
 | **Pictures** | Flat drawings, 577 by 298, one for each step of the order. Product photos at 230 in cart emails. |
 | **Dark** | The email has its own dark version (#191919 with white words) for readers who use dark mode. |
@@ -51,9 +51,11 @@ What makes an email look like DoorDash:
 
 **Subject:** Order confirmation for {first name} from {restaurant}
 
-**From top to bottom:** logo, heading, full-width picture, 298 px high (drawing), 1 paragraph (when it arrives), outlined button (follow the order), 3 list items (what was ordered), 5 fact rows, large total, footer
+**From top to bottom:** logo, heading, full-width picture, 298 px high (drawing), 1 paragraph (when it arrives), button (follow the order), 3 list items (what was ordered), 5 fact rows, large total, footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/order-confirmation-for-smiles-davis-from-ozzys-apizza), 12 March 2024
+
+**Start from:** [Instacart order confirmation](../templates/instacart-order-confirmation.html)
 
 </td></tr></table>
 
@@ -72,6 +74,8 @@ What makes an email look like DoorDash:
 **From top to bottom:** logo, heading, 2 paragraphs, 3 list items, 5 fact rows, large total (the new sum), footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/final-receipt-for-matt-from-sprouts-farmers-market), 5 August 2024
+
+**Start from:** [Instacart order confirmation](../templates/instacart-order-confirmation.html)
 
 </td></tr></table>
 
@@ -93,6 +97,8 @@ What makes an email look like DoorDash:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-masa-of-echo-park-pickup-order-is-ready), 7 May 2024
 
+**Start from:** [Instacart order confirmation](../templates/instacart-order-confirmation.html)
+
 </td></tr></table>
 
 ### New login
@@ -111,6 +117,8 @@ What makes an email look like DoorDash:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/new-login-to-your-doordash-account), 21 June 2022
 
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
+
 </td></tr></table>
 
 ### First order offer
@@ -125,19 +133,19 @@ What makes an email look like DoorDash:
 
 **Subject:** Hey, you made it. Here is 40% off
 
-**Differs from the brand's usual look:** behind the email `#520000`, the email `#eb1700`, heading `#ffc4fc`, text `#ffffff`, button `#feffff`, words on the button `#191919`
+**Differs from the brand's usual look:** behind the email `#f4f4f4`, the email `#ff3008`, heading `#ffc4fc`, text `#ffffff`, button `#feffff`, words on the button `#280f4d`
 
-**From top to bottom:** background turns `#eb1700`, logo, heading of 72 px, code (the offer code), button, background turns `#520000`, 3 list items, button, footer
+**From top to bottom:** background turns `#ff3008`, logo, heading of 72 px, code (the offer code), button, background turns `#feffff`, 3 list items, button, footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/hey-you-made-it-heres-40-off), 11 December 2025
 
-**Start from:** [our promotional offer template](../templates/promotional-offer.html)
+**Start from:** [DoorDash grocery offer](../templates/doordash-grocery-offer.html)
 
 </td></tr></table>
 
 ### Saved cart
 
-<table><tr><td width="230" valign="top"><img src="sketches/doordash/cart.svg" width="210" alt="Sketch of DoorDash&#x27;s email: Saved cart"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/doordash-grocery-offer.webp" width="210" alt="Unofficial example of DoorDash&#x27;s email: Saved cart"></td><td valign="top">
 
 **Kind:** [Abandoned cart](by-type.md#abandoned-cart)
 
@@ -147,14 +155,16 @@ What makes an email look like DoorDash:
 
 **Subject:** We saved this {shop} cart for you
 
+**Differs from the brand's usual look:** behind the email `#f4f4f4`, the email `#ffc7b5`, heading `#eb1700`
+
 **From top to bottom:** logo, heading, button, full-width picture, 450 px high, 3 list items (small product photos), grid of 3 by 1, button, footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/we-saved-this-dashmart-cart-for-you), 12 December 2025
 
-**Start from:** [our abandoned cart template](../templates/abandoned-cart.html)
+**Unofficial example:** [a whole email built like this one](../templates/doordash-grocery-offer.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
 ---
 
-Not connected to DoorDash. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to DoorDash. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

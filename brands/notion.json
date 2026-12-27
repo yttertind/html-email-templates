@@ -14,8 +14,7 @@
     "body": {"size": 16, "line": 24, "color": "#000000"},
     "button": {"background": "#0984cf", "color": "#ffffff", "radius": 6, "height": 38, "fontSize": 16},
     "logo": "The cube, small, at the top left.",
-    "images": "Screenshots with a thin gray border and rounded corners.",
-    "dark": "Newer launch emails are dark (#1e1e1e)."
+    "images": "Screenshots with a thin gray border and rounded corners."
   },
   "signature": [
     "The email looks like a page in the product: black words on white, small icons, no decoration.",
@@ -40,11 +39,7 @@
         {"block": "footer"}
       ],
       "sources": [
-        {
-          "kind": "gallery",
-          "url": "https://reallygoodemails.com/emails/week-1-in-notion",
-          "date": "2025-01-30"
-        }
+        {"kind": "gallery", "url": "https://reallygoodemails.com/emails/week-1-in-notion", "date": "2025-01-30"}
       ]
     },
     {
@@ -96,7 +91,8 @@
           "url": "https://reallygoodemails.com/emails/meet-the-new-notion-projects",
           "date": "2023-06-05"
         }
-      ]
+      ],
+      "style": {"buttonBackground": "#4898c9"}
     },
     {
       "id": "developer",
@@ -132,11 +128,7 @@
       "timing": "When Notion is not open, or when the notice is not read within five minutes",
       "basis": "documented",
       "sources": [
-        {
-          "kind": "help page",
-          "url": "https://www.notion.com/help/notification-settings",
-          "date": "2026-12-27"
-        }
+        {"kind": "help page", "url": "https://www.notion.com/help/notification-settings", "date": "2026-12-27"}
       ]
     }
   ]

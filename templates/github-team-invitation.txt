@@ -1,0 +1,23 @@
+Molehill
+
+@mira-castell has invited you to join the @fernhill organization
+
+@mira-castell has invited you to join the Fernhill organization
+
+Hi Alex!
+@mira-castell (https://example.com/mira-castell) has invited you to join the @fernhill organization on Molehill. Head over to https://example.com/fernhill to see what they are working on.
+This invitation will expire in 7 days.
+Join @fernhill: https://example.com/fernhill/invitation
+
+Note: If you get a 404 page, make sure you are signed in as alexmorgan. You can also accept the invitation by visiting the organization page directly at https://example.com/fernhill. If @mira-castell is sending you too many emails, you can block them (https://example.com/block) or report abuse (https://example.com/report).
+Button not working? Paste this link into your browser:
+https://example.com/orgs/fernhill/invitation?via_email=1
+
+No more invitations from this organization (https://example.com/opt-out)
+Email settings (https://example.com/settings) • Terms (https://example.com/terms) • Privacy (https://example.com/privacy) • Sign in (https://example.com/login)
+
+You are receiving this email because @mira-castell invited you to an organization on Molehill.
+
+Molehill, Inc. • {{company_address}}
+
+Unofficial example of how GitHub builds its invitation to an organization. Not made by or sent from GitHub. The name, words and pictures are our own, not GitHub’s.

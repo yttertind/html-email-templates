@@ -1,0 +1,665 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: MIT. Full license at the end of this file. -->
+<html
+  lang="en"
+  xmlns="http://www.w3.org/1999/xhtml"
+  xmlns:v="urn:schemas-microsoft-com:vml"
+  xmlns:o="urn:schemas-microsoft-com:office:office"
+>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="x-apple-disable-message-reformatting" />
+    <meta name="format-detection" content="telephone=no,address=no,email=no,date=no,url=no" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="supported-color-schemes" content="light dark" />
+    <title>Release notes: drag a deadline and the plan follows</title>
+    <!--[if mso
+      ]><noscript
+        ><xml
+          ><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml
+        ></noscript
+      ><style>
+        * {
+          font-family: Arial, sans-serif !important;
+        }
+      </style><!
+    [endif]-->
+    <!--[if !mso]><!-->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <!--<![endif]-->
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        -webkit-text-size-adjust: 100%;
+      }
+      table {
+        border-collapse: separate;
+        mso-table-lspace: 0;
+        mso-table-rspace: 0;
+      }
+      a {
+        color: inherit;
+      }
+      @media screen and (max-width: 620px) {
+        .pad {
+          padding-left: 24px !important;
+          padding-right: 24px !important;
+        }
+        .stack {
+          display: block !important;
+          width: 100% !important;
+          box-sizing: border-box;
+        }
+        .gap {
+          height: 28px !important;
+        }
+        .full {
+          max-width: 100% !important;
+          width: 100% !important;
+        }
+        .hide {
+          display: none !important;
+        }
+        .h {
+          font-size: 27px !important;
+          line-height: 32px !important;
+        }
+        .edge {
+          padding: 0 !important;
+        }
+      }
+
+      @media (prefers-color-scheme: dark) {
+        .on-000000 {
+          background-color: #000000 !important;
+        }
+        .ink-fdfdfd {
+          color: #fdfdfd !important;
+        }
+        .on-4a4a4a {
+          background-color: #4a4a4a !important;
+        }
+        .ink-a5a5a5 {
+          color: #a5a5a5 !important;
+        }
+        .lt {
+          display: none !important;
+        }
+        .dk {
+          display: block !important;
+        }
+      }
+    </style>
+  </head>
+  <body class="on-000000 ink-fdfdfd" style="margin: 0; padding: 0; background-color: #ffffff; color: #000000">
+    <div style="display: none; max-height: 0; overflow: hidden; opacity: 0; mso-hide: all" aria-hidden="true">
+      Plus tables, comments that close themselves and a calmer
+      inbox.&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;
+    </div>
+    <table
+      role="presentation"
+      class="on-000000 ink-fdfdfd page"
+      width="100%"
+      border="0"
+      cellpadding="0"
+      cellspacing="0"
+      bgcolor="#ffffff"
+      style="
+        background-color: #ffffff;
+        font-family: Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        color: #000000;
+      "
+    >
+      <tr>
+        <td align="center" style="padding: 0">
+          <!--[if mso]><table role="presentation" width="652" border="0" cellpadding="0" cellspacing="0"><tr><td><![endif]-->
+          <table
+            role="presentation"
+            width="100%"
+            border="0"
+            cellpadding="0"
+            cellspacing="0"
+            style="width: 100%; max-width: 652px; margin: 0 auto"
+          >
+            <tr>
+              <td class="edge" style="padding: 24px 0">
+                <table
+                  role="presentation"
+                  width="100%"
+                  border="0"
+                  cellpadding="0"
+                  cellspacing="0"
+                  style="border: 1px solid #e2e2e2; border-radius: 24px; overflow: hidden"
+                >
+                  <tr>
+                    <td style="padding: 0">
+                      <img
+                        class="full"
+                        src="https://cdn.jsdelivr.net/gh/yttertind/html-email-templates@2.0.0/images/pl-head.png"
+                        width="650"
+                        height="280"
+                        alt="Plotwork release notes"
+                        style="display: block; width: 100%; max-width: 650px; height: auto; border: 0"
+                      />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="pad" style="padding: 34px 63px 0">
+                      <p
+                        class="ink-fdfdfd"
+                        style="margin: 0 0 16px; font-size: 16px; line-height: 22px; color: #000000"
+                      >
+                        Hi there,
+                      </p>
+                      <p class="ink-fdfdfd" style="margin: 0; font-size: 16px; line-height: 22px; color: #000000">
+                        April was a big month for us. You can now move one deadline and see the whole plan move with it,
+                        build a table inside a board, and close a comment by doing what it asks. There is also
+                        <a
+                          class="ink-fdfdfd"
+                          href="https://example.com/live"
+                          style="color: #000000; font-weight: 700; text-decoration: underline"
+                          >a live show on Thursday</a
+                        >
+                        where the people who made it answer questions.
+                      </p>
+                      <div style="height: 32px; line-height: 32px; font-size: 1px">&nbsp;</div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="pad" style="padding: 0 24px">
+                      <a href="https://example.com/timeline"
+                        ><img
+                          class="full"
+                          src="https://cdn.jsdelivr.net/gh/yttertind/html-email-templates@2.0.0/images/pl-main.png"
+                          width="600"
+                          height="319"
+                          alt="A plan where one task is pulled two days longer and the next one moves along"
+                          style="
+                            display: block;
+                            width: 100%;
+                            max-width: 600px;
+                            height: auto;
+                            border: 0;
+                            border-radius: 12px;
+                          "
+                      /></a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="pad" style="padding: 26px 63px 0">
+                      <h2
+                        class="ink-fdfdfd h"
+                        style="
+                          margin: 0 0 12px;
+                          font-size: 32px;
+                          line-height: 38px;
+                          color: #000000;
+                          font-weight: 600;
+                          letter-spacing: -0.8px;
+                        "
+                      >
+                        Move one deadline. The rest follow.
+                      </h2>
+                      <p
+                        class="ink-fdfdfd"
+                        style="margin: 0 0 16px; font-size: 16px; line-height: 22px; color: #000000"
+                      >
+                        Pull the end of a task and everything that waits for it moves too. Before you let go, you see
+                        who gets a new date, and Plotwork asks them before it changes anything.
+                      </p>
+                      <p class="ink-fdfdfd" style="margin: 0; font-size: 16px; line-height: 22px; color: #000000">
+                        <a
+                          class="ink-fdfdfd"
+                          href="https://example.com/timeline"
+                          style="color: #4d49fc; font-weight: 700; text-decoration: underline"
+                          >Try it on your plan &#8594;</a
+                        >
+                      </p>
+                      <div style="height: 44px; line-height: 44px; font-size: 1px">&nbsp;</div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="pad" style="padding: 0 24px 52px">
+                      <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0">
+                        <tr>
+                          <td
+                            class="stack"
+                            width="289"
+                            valign="top"
+                            style="padding: 0; width: 289px; vertical-align: top"
+                          >
+                            <img
+                              class="full"
+                              src="https://cdn.jsdelivr.net/gh/yttertind/html-email-templates@2.0.0/images/pl-note.png"
+                              width="289"
+                              height="193"
+                              alt="A comment that is settled by an answer"
+                              style="
+                                display: block;
+                                width: 100%;
+                                max-width: 289px;
+                                height: auto;
+                                border: 0;
+                                border-radius: 8px;
+                              "
+                            />
+                            <div style="height: 16px; line-height: 16px; font-size: 1px">&nbsp;</div>
+                            <h3
+                              class="ink-fdfdfd"
+                              style="
+                                margin: 0 0 6px;
+                                font-size: 22px;
+                                line-height: 28px;
+                                color: #000000;
+                                font-weight: 600;
+                                letter-spacing: -0.3px;
+                              "
+                            >
+                              Comments that close themselves
+                            </h3>
+                            <p
+                              class="ink-fdfdfd"
+                              style="margin: 0 0 12px; font-size: 16px; line-height: 22px; color: #000000"
+                            >
+                              Do what the comment asks, and it closes with a note of what changed.
+                            </p>
+                            <p class="ink-fdfdfd" style="margin: 0; font-size: 16px; line-height: 22px; color: #000000">
+                              <a
+                                class="ink-fdfdfd"
+                                href="https://example.com/comments"
+                                style="color: #4d49fc; font-weight: 700; text-decoration: underline"
+                                >Learn more &#8594;</a
+                              >
+                            </p>
+                          </td>
+                          <td
+                            class="stack gap"
+                            width="22"
+                            style="padding: 0; width: 22px; font-size: 1px; line-height: 1px"
+                          >
+                            &nbsp;
+                          </td>
+                          <td
+                            class="stack"
+                            width="289"
+                            valign="top"
+                            style="padding: 0; width: 289px; vertical-align: top"
+                          >
+                            <img
+                              class="full"
+                              src="https://cdn.jsdelivr.net/gh/yttertind/html-email-templates@2.0.0/images/pl-start.png"
+                              width="289"
+                              height="193"
+                              alt="Three templates on top of each other"
+                              style="
+                                display: block;
+                                width: 100%;
+                                max-width: 289px;
+                                height: auto;
+                                border: 0;
+                                border-radius: 8px;
+                              "
+                            />
+                            <div style="height: 16px; line-height: 16px; font-size: 1px">&nbsp;</div>
+                            <h3
+                              class="ink-fdfdfd"
+                              style="
+                                margin: 0 0 6px;
+                                font-size: 22px;
+                                line-height: 28px;
+                                color: #000000;
+                                font-weight: 600;
+                                letter-spacing: -0.3px;
+                              "
+                            >
+                              Start from last time
+                            </h3>
+                            <p
+                              class="ink-fdfdfd"
+                              style="margin: 0 0 12px; font-size: 16px; line-height: 22px; color: #000000"
+                            >
+                              Turn any finished plan into a template. The dates count from the day you begin.
+                            </p>
+                            <p class="ink-fdfdfd" style="margin: 0; font-size: 16px; line-height: 22px; color: #000000">
+                              <a
+                                class="ink-fdfdfd"
+                                href="https://example.com/templates"
+                                style="color: #4d49fc; font-weight: 700; text-decoration: underline"
+                                >Learn more &#8594;</a
+                              >
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="pad" style="padding: 0 24px 16px">
+                      <h2
+                        class="ink-fdfdfd h"
+                        style="
+                          margin: 0 0 12px;
+                          font-size: 32px;
+                          line-height: 38px;
+                          color: #000000;
+                          font-weight: 600;
+                          letter-spacing: -0.8px;
+                        "
+                      >
+                        ...and there is more
+                      </h2>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="pad" style="padding: 0 24px 26px">
+                      <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0">
+                        <tr>
+                          <td width="80" valign="top" style="padding: 0; width: 80px">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/yttertind/html-email-templates@2.0.0/images/pl-i1.png"
+                              width="80"
+                              height="80"
+                              alt=""
+                              style="display: block; border: 0"
+                            />
+                          </td>
+                          <td valign="top" style="padding: 0 0 0 22px">
+                            <h3
+                              class="ink-fdfdfd"
+                              style="
+                                margin: 0 0 6px;
+                                font-size: 22px;
+                                line-height: 28px;
+                                color: #000000;
+                                font-weight: 600;
+                                letter-spacing: -0.3px;
+                              "
+                            >
+                              See the critical path
+                            </h3>
+                            <p class="ink-fdfdfd" style="margin: 0; font-size: 16px; line-height: 22px; color: #000000">
+                              One switch shows which tasks can’t slip without moving the launch.
+                              <a
+                                class="ink-fdfdfd"
+                                href="https://example.com/path"
+                                style="color: #4d49fc; font-weight: 700; text-decoration: underline"
+                                >Learn more</a
+                              >
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="pad" style="padding: 0 24px 26px">
+                      <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0">
+                        <tr>
+                          <td width="80" valign="top" style="padding: 0; width: 80px">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/yttertind/html-email-templates@2.0.0/images/pl-i2.png"
+                              width="80"
+                              height="80"
+                              alt=""
+                              style="display: block; border: 0"
+                            />
+                          </td>
+                          <td valign="top" style="padding: 0 0 0 22px">
+                            <h3
+                              class="ink-fdfdfd"
+                              style="
+                                margin: 0 0 6px;
+                                font-size: 22px;
+                                line-height: 28px;
+                                color: #000000;
+                                font-weight: 600;
+                                letter-spacing: -0.3px;
+                              "
+                            >
+                              Tables on the board
+                            </h3>
+                            <p class="ink-fdfdfd" style="margin: 0; font-size: 16px; line-height: 22px; color: #000000">
+                              Budgets, guest lists, packing lists. They sum up, and tasks can point at a cell.
+                              <a
+                                class="ink-fdfdfd"
+                                href="https://example.com/tables"
+                                style="color: #4d49fc; font-weight: 700; text-decoration: underline"
+                                >Learn more</a
+                              >
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="pad" style="padding: 0 24px 26px">
+                      <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0">
+                        <tr>
+                          <td width="80" valign="top" style="padding: 0; width: 80px">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/yttertind/html-email-templates@2.0.0/images/pl-i3.png"
+                              width="80"
+                              height="80"
+                              alt=""
+                              style="display: block; border: 0"
+                            />
+                          </td>
+                          <td valign="top" style="padding: 0 0 0 22px">
+                            <h3
+                              class="ink-fdfdfd"
+                              style="
+                                margin: 0 0 6px;
+                                font-size: 22px;
+                                line-height: 28px;
+                                color: #000000;
+                                font-weight: 600;
+                                letter-spacing: -0.3px;
+                              "
+                            >
+                              Yes, in one key
+                            </h3>
+                            <p class="ink-fdfdfd" style="margin: 0; font-size: 16px; line-height: 22px; color: #000000">
+                              Press Y to agree with a comment, and N to say why not.
+                              <a
+                                class="ink-fdfdfd"
+                                href="https://example.com/keys"
+                                style="color: #4d49fc; font-weight: 700; text-decoration: underline"
+                                >Learn more</a
+                              >
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="pad" style="padding: 0 24px 26px">
+                      <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0">
+                        <tr>
+                          <td width="80" valign="top" style="padding: 0; width: 80px">
+                            <img
+                              src="https://cdn.jsdelivr.net/gh/yttertind/html-email-templates@2.0.0/images/pl-i4.png"
+                              width="80"
+                              height="80"
+                              alt=""
+                              style="display: block; border: 0"
+                            />
+                          </td>
+                          <td valign="top" style="padding: 0 0 0 22px">
+                            <h3
+                              class="ink-fdfdfd"
+                              style="
+                                margin: 0 0 6px;
+                                font-size: 22px;
+                                line-height: 28px;
+                                color: #000000;
+                                font-weight: 600;
+                                letter-spacing: -0.3px;
+                              "
+                            >
+                              A calmer inbox
+                            </h3>
+                            <p class="ink-fdfdfd" style="margin: 0; font-size: 16px; line-height: 22px; color: #000000">
+                              You get one summary at the time you choose, instead of forty small ones.
+                              <a
+                                class="ink-fdfdfd"
+                                href="https://example.com/inbox"
+                                style="color: #4d49fc; font-weight: 700; text-decoration: underline"
+                                >Learn more</a
+                              >
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="pad" align="center" style="padding: 0 40px 44px">
+                      <div style="height: 14px; line-height: 14px; font-size: 1px">&nbsp;</div>
+                      <table role="presentation" width="100%" border="0" cellpadding="0" cellspacing="0">
+                        <tr>
+                          <td
+                            class="on-4a4a4a"
+                            style="padding: 0; height: 1px; font-size: 1px; line-height: 1px; background-color: #e2e2e2"
+                          >
+                            &nbsp;
+                          </td>
+                        </tr>
+                      </table>
+                      <div style="height: 30px; line-height: 30px; font-size: 1px">&nbsp;</div>
+                      <p
+                        class="ink-a5a5a5"
+                        style="margin: 0 0 24px; font-size: 14px; line-height: 20px; color: #737373"
+                      >
+                        Did a friend send you this? You can get your own on the first Tuesday of every month.
+                      </p>
+                      <table
+                        role="presentation"
+                        width="auto"
+                        border="0"
+                        cellpadding="0"
+                        cellspacing="0"
+                        align="center"
+                        style="margin: 0 auto"
+                      >
+                        <tr>
+                          <td style="padding: 0 10px">
+                            <a href="https://example.com/facebook"
+                              ><img
+                                class="lt"
+                                src="https://cdn.jsdelivr.net/gh/yttertind/html-email-templates@2.0.0/images/ic-share-k.png"
+                                width="30"
+                                height="30"
+                                alt="Facebook"
+                                style="display: block; border: 0" /><!--[if !mso
+                              ]><!--><img
+                                class="dk"
+                                src="https://cdn.jsdelivr.net/gh/yttertind/html-email-templates@2.0.0/images/ic-share-w.png"
+                                width="30"
+                                height="30"
+                                alt="Facebook"
+                                style="display: none; border: 0" /><!--<!
+                            [endif]--></a>
+                          </td>
+                          <td style="padding: 0 10px">
+                            <a href="https://example.com/instagram"
+                              ><img
+                                class="lt"
+                                src="https://cdn.jsdelivr.net/gh/yttertind/html-email-templates@2.0.0/images/ic-photo-k.png"
+                                width="30"
+                                height="30"
+                                alt="Instagram"
+                                style="display: block; border: 0" /><!--[if !mso
+                              ]><!--><img
+                                class="dk"
+                                src="https://cdn.jsdelivr.net/gh/yttertind/html-email-templates@2.0.0/images/ic-photo-w.png"
+                                width="30"
+                                height="30"
+                                alt="Instagram"
+                                style="display: none; border: 0" /><!--<!
+                            [endif]--></a>
+                          </td>
+                          <td style="padding: 0 10px">
+                            <a href="https://example.com/youtube"
+                              ><img
+                                class="lt"
+                                src="https://cdn.jsdelivr.net/gh/yttertind/html-email-templates@2.0.0/images/ic-play-k.png"
+                                width="30"
+                                height="30"
+                                alt="YouTube"
+                                style="display: block; border: 0" /><!--[if !mso
+                              ]><!--><img
+                                class="dk"
+                                src="https://cdn.jsdelivr.net/gh/yttertind/html-email-templates@2.0.0/images/ic-play-w.png"
+                                width="30"
+                                height="30"
+                                alt="YouTube"
+                                style="display: none; border: 0" /><!--<!
+                            [endif]--></a>
+                          </td>
+                        </tr>
+                      </table>
+                      <div style="height: 26px; line-height: 26px; font-size: 1px">&nbsp;</div>
+                      <p class="ink-a5a5a5" style="margin: 0 0 8px; font-size: 12px; line-height: 17px; color: #737373">
+                        Plotwork, {{company_address}}
+                      </p>
+                      <p
+                        class="ink-a5a5a5"
+                        style="margin: 0 0 18px; font-size: 12px; line-height: 17px; color: #737373"
+                      >
+                        <a
+                          href="{{unsubscribe_url}}"
+                          style="color: inherit; font-weight: inherit; text-decoration: underline"
+                          >Unsubscribe</a
+                        >
+                        &nbsp;·&nbsp;
+                        <a
+                          href="https://example.com/web"
+                          style="color: inherit; font-weight: inherit; text-decoration: underline"
+                          >Read in the browser</a
+                        >
+                      </p>
+                      <p class="ink-a5a5a5" style="margin: 0; font-size: 12px; line-height: 18px; color: #737373">
+                        Unofficial example of how Figma builds its release notes. Not made by or sent from Figma. The
+                        name, words and pictures are our own, not Figma’s.
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+          <!--[if mso]></td></tr></table><![endif]-->
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
+<!-- MIT License
+
+Copyright (c) 2026 HTML Viewer Cat
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE. -->

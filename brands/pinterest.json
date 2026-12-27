@@ -51,13 +51,13 @@
       "basis": "inferred",
       "subject": "Here are creators you might like",
       "layout": [
-        {"block": "section", "background": "#111111"},
         {"block": "logo", "align": "center"},
         {"block": "heading", "align": "center"},
         {"block": "grid", "columns": 3, "rows": 3, "note": "portraits with a follow button"},
+        {"block": "button", "align": "center"},
         {"block": "footer"}
       ],
-      "style": {"page": "#111111", "surface": "#111111", "text": "#ffffff"},
+      "style": {"text": "#111111", "buttonBackground": "#e60023"},
       "sources": [
         {
           "kind": "gallery",

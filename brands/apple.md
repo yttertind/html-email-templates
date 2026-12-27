@@ -2,7 +2,7 @@
 
 Devices, apps and subscriptions. 8 emails described. The same facts for code: [`apple.json`](apple.json).
 
-<table><tr><td valign="top" width="170"><a href="#new-watch"><img src="sketches/apple/watch-launch.svg" width="150" alt="Sketch: New watch"></a><br>New watch</td><td valign="top" width="170"><a href="#what-we-announced"><img src="sketches/apple/event-recap.svg" width="150" alt="Sketch: What we announced"></a><br>What we announced</td><td valign="top" width="170"><a href="#get-ready-to-order"><img src="sketches/apple/pre-order.svg" width="150" alt="Sketch: Get ready to order"></a><br>Get ready to order</td><td valign="top" width="170"><a href="#new-in-your-plan"><img src="sketches/apple/new-in-plan.svg" width="150" alt="Sketch: New in your plan"></a><br>New in your plan</td><td valign="top" width="170"><a href="#welcome-to-an-app"><img src="sketches/apple/news-welcome.svg" width="150" alt="Sketch: Welcome to an app"></a><br>Welcome to an app</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#new-watch"><img src="../pictures/apple-product-launch.webp" width="150" alt="Picture: New watch"></a><br>New watch</td><td valign="top" width="170"><a href="#what-we-announced"><img src="sketches/apple/event-recap.svg" width="150" alt="Picture: What we announced"></a><br>What we announced</td><td valign="top" width="170"><a href="#get-ready-to-order"><img src="sketches/apple/pre-order.svg" width="150" alt="Picture: Get ready to order"></a><br>Get ready to order</td><td valign="top" width="170"><a href="#new-in-your-plan"><img src="sketches/apple/new-in-plan.svg" width="150" alt="Picture: New in your plan"></a><br>New in your plan</td><td valign="top" width="170"><a href="#welcome-to-an-app"><img src="sketches/apple/news-welcome.svg" width="150" alt="Picture: Welcome to an app"></a><br>Welcome to an app</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -44,7 +44,7 @@ What makes an email look like Apple:
 
 ### New watch
 
-<table><tr><td width="230" valign="top"><img src="sketches/apple/watch-launch.svg" width="210" alt="Sketch of Apple&#x27;s email: New watch"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/apple-product-launch.webp" width="210" alt="Unofficial example of Apple&#x27;s email: New watch"></td><td valign="top">
 
 **Kind:** [Product launch](by-type.md#product-launch)
 
@@ -60,7 +60,7 @@ What makes an email look like Apple:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/introducing-apple-watch-series-9-and-apple-watch-ultra-2), 17 November 2023
 
-**Start from:** [our product launch template](../templates/product-launch.html)
+**Unofficial example:** [a whole email built like this one](../templates/apple-product-launch.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
@@ -80,7 +80,7 @@ What makes an email look like Apple:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/heres-a-recap-of-everything-we-announced-at-the-apple-event), 22 September 2022
 
-**Start from:** [our product launch template](../templates/product-launch.html)
+**Start from:** [Apple product launch](../templates/apple-product-launch.html)
 
 </td></tr></table>
 
@@ -100,7 +100,7 @@ What makes an email look like Apple:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/prepare-for-apple-vision-pro-pre-order-on-january-19), 14 January 2024
 
-**Start from:** [our product launch template](../templates/product-launch.html)
+**Start from:** [Apple product launch](../templates/apple-product-launch.html)
 
 </td></tr></table>
 
@@ -120,7 +120,7 @@ What makes an email look like Apple:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/now-included-in-your-icloud-subscription-apple-invites), 20 February 2025
 
-**Start from:** [our feature announcement template](../templates/feature-announcement.html)
+**Start from:** [Figma release notes](../templates/figma-release-notes.html)
 
 </td></tr></table>
 
@@ -140,7 +140,7 @@ What makes an email look like Apple:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/apple-news-welcome-onboarding), 27 October 2026
 
-**Start from:** [our welcome & first steps template](../templates/welcome.html)
+**Start from:** [Discord welcome](../templates/discord-welcome.html)
 
 </td></tr></table>
 
@@ -160,7 +160,7 @@ What makes an email look like Apple:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/you-just-got-3-months-of-apple-arcade-for-free), 29 August 2022
 
-**Start from:** [our promotional offer template](../templates/promotional-offer.html)
+**Start from:** [DoorDash grocery offer](../templates/doordash-grocery-offer.html)
 
 </td></tr></table>
 
@@ -180,7 +180,7 @@ What makes an email look like Apple:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-apple-music-membership), 1 February 2016
 
-**Start from:** [our subscription renewal template](../templates/subscription-renewal.html)
+**Start from:** [Amazon Prime renewal notice](../templates/amazon-membership-renewal.html)
 
 </td></tr></table>
 
@@ -194,8 +194,8 @@ What makes an email look like Apple:
 
 **Source:** [the brand's help page](https://support.apple.com/en-us/109501), read 27 December 2026
 
-**Start from:** [our subscription renewal template](../templates/subscription-renewal.html)
+**Start from:** [Amazon Prime renewal notice](../templates/amazon-membership-renewal.html)
 
 ---
 
-Not connected to Apple. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Apple. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

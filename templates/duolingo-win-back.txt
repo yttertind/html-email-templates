@@ -1,0 +1,19 @@
+Pollywog
+
+...and then the frog went on with Norwegian without you.
+
+It has been 30 days. By now Ribbert knows as much as after half a term in class*, and has started to say “uff da” to the neighbors.
+
+You can still catch up. One lesson takes five minutes.
+
+Catch up now: https://example.com/lesson
+
+*Our own count (https://example.com/study) of people who took one lesson a day for a month, against the first half of a beginner’s course.
+
+{{company_address}}
+Unsubscribe ({{unsubscribe_url}})
+Facebook: https://example.com/facebook
+Instagram: https://example.com/instagram
+YouTube: https://example.com/youtube
+
+Unofficial example of how Duolingo builds its nudge to come back. Not made by or sent from Duolingo. The name, words and pictures are our own, not Duolingo’s.

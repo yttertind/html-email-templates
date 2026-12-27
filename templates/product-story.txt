@@ -1,0 +1,31 @@
+Oriel
+View in browser (https://example.com/view)
+
+For skin that has been outside
+
+Fig Leaf Cleansing Oil
+
+200 ml, €34
+A day out leaves things behind. Sun cream, salt, the fine grey dust that rises from any road. Soap takes them off, and takes the rest of you along with them.
+
+This oil does it more slowly. Massage it into a dry face for as long as a kettle takes to boil. It turns to milk when it meets water, and rinses off clean.
+
+Read about the oil: https://example.com/oil
+
+Good before a walk. Better after one.
+
+Barley Hand Balm (https://example.com/balm)
+For hands that forgot their gloves. 75 ml
+€22
+
+Night Serum (https://example.com/serum)
+Four drops, before sleep. 30 ml
+€48
+
+Refill for the Cleansing Oil (https://example.com/refill)
+Keep the bottle, and the pump. 400 ml
+€52
+
+Shops (https://example.com/shops) Write to us (https://example.com/contact) Unsubscribe ({{unsubscribe_url}})
+
+Oriel, {{company_address}}

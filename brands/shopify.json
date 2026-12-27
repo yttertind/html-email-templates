@@ -16,7 +16,7 @@
     "button": {"background": "#008060", "color": "#ffffff", "radius": 5, "height": 58, "fontSize": 16},
     "logo": "The bag with the word, centered.",
     "images": "Photos of real shop owners.",
-    "dark": "The email after a trial is black with thin letters of 44 pixels."
+    "dark": "The email after a trial ends in a black field with white words."
   },
   "signature": [
     "Green (#008060) is for the button and nothing else.",
@@ -40,11 +40,7 @@
         {"block": "footer"}
       ],
       "sources": [
-        {
-          "kind": "gallery",
-          "url": "https://reallygoodemails.com/emails/say-hello-to-your-store",
-          "date": "2022-08-30"
-        }
+        {"kind": "gallery", "url": "https://reallygoodemails.com/emails/say-hello-to-your-store", "date": "2022-08-30"}
       ]
     },
     {
@@ -56,20 +52,16 @@
       "basis": "inferred",
       "subject": "Extend your trial for just $1",
       "layout": [
-        {"block": "section", "background": "#000000"},
         {"block": "logo", "align": "center"},
         {"block": "heading", "size": 44, "align": "center"},
         {"block": "text", "count": 2, "align": "center"},
-        {"block": "button", "align": "center", "outline": true},
+        {"block": "button", "align": "center"},
+        {"block": "heading", "size": 36, "align": "center"},
+        {"block": "section", "background": "#000000"},
+        {"block": "text", "count": 1},
         {"block": "footer"}
       ],
-      "style": {
-        "page": "#000000",
-        "surface": "#000000",
-        "text": "#ffffff",
-        "buttonBackground": "#ffffff",
-        "buttonColor": "#000000"
-      },
+      "style": {"page": "#eff1f4", "text": "#000000", "buttonBackground": "#000000", "buttonColor": "#ffffff"},
       "sources": [
         {
           "kind": "gallery",

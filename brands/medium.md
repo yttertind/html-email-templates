@@ -2,7 +2,7 @@
 
 Reading and writing. 5 emails described. The same facts for code: [`medium.json`](medium.json).
 
-<table><tr><td valign="top" width="170"><a href="#sign-in-link"><img src="sketches/medium/sign-in.svg" width="150" alt="Sketch: Sign-in link"></a><br>Sign-in link</td><td valign="top" width="170"><a href="#login-code"><img src="sketches/medium/login-code.svg" width="150" alt="Sketch: Login code"></a><br>Login code</td><td valign="top" width="170"><a href="#digest"><img src="sketches/medium/digest.svg" width="150" alt="Sketch: Digest"></a><br>Digest</td><td valign="top" width="170"><a href="#how-to-find-good-stories"><img src="sketches/medium/best-stories.svg" width="150" alt="Sketch: How to find good stories"></a><br>How to find good stories</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#digest"><img src="../pictures/medium-weekly-digest.webp" width="150" alt="Picture: Digest"></a><br>Digest</td><td valign="top" width="170"><a href="#sign-in-link"><img src="sketches/medium/sign-in.svg" width="150" alt="Picture: Sign-in link"></a><br>Sign-in link</td><td valign="top" width="170"><a href="#login-code"><img src="sketches/medium/login-code.svg" width="150" alt="Picture: Login code"></a><br>Login code</td><td valign="top" width="170"><a href="#how-to-find-good-stories"><img src="sketches/medium/best-stories.svg" width="150" alt="Picture: How to find good stories"></a><br>How to find good stories</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -55,7 +55,7 @@ What makes an email look like Medium:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/sign-in-to-medium), 3 December 2015
 
-**Start from:** [our magic sign-in link template](../templates/magic-link.html)
+**Start from:** [Magic link](../templates/magic-link.html)
 
 </td></tr></table>
 
@@ -75,13 +75,13 @@ What makes an email look like Medium:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-login-code-medium), 30 June 2026
 
-**Start from:** [our one-time login code template](../templates/login-code.html)
+**Start from:** [Login code](../templates/login-code.html)
 
 </td></tr></table>
 
 ### Digest
 
-<table><tr><td width="230" valign="top"><img src="sketches/medium/digest.svg" width="210" alt="Sketch of Medium&#x27;s email: Digest"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/medium-weekly-digest.webp" width="210" alt="Unofficial example of Medium&#x27;s email: Digest"></td><td valign="top">
 
 **Kind:** [Newsletter](by-type.md#newsletter)
 
@@ -95,7 +95,7 @@ What makes an email look like Medium:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/medium-weekly-digest), 4 August 2026; [the brand's help page](https://help.medium.com/hc/en-us/articles/115004745947-Choose-which-emails-Medium-sends-you), read 27 December 2026
 
-**Start from:** [our editorial newsletter template](../templates/newsletter.html)
+**Unofficial example:** [a whole email built like this one](../templates/medium-weekly-digest.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
@@ -115,7 +115,7 @@ What makes an email look like Medium:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/are-you-reading-mediums-best-stories), 4 July 2026
 
-**Start from:** [our welcome & first steps template](../templates/welcome.html)
+**Start from:** [Discord welcome](../templates/discord-welcome.html)
 
 </td></tr></table>
 
@@ -129,6 +129,8 @@ What makes an email look like Medium:
 
 **Source:** [the brand's help page](https://help.medium.com/hc/en-us/articles/115004745947-Choose-which-emails-Medium-sends-you), read 27 December 2026
 
+**Start from:** [Comment notification](../templates/comment-notification.html)
+
 ---
 
-Not connected to Medium. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Medium. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
