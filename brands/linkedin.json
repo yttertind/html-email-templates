@@ -1,0 +1,118 @@
+{
+  "id": "linkedin",
+  "name": "LinkedIn",
+  "kind": "Work network",
+  "site": "https://www.linkedin.com",
+  "style": {
+    "width": 512,
+    "page": "#f3f2f0",
+    "surface": "#ffffff",
+    "text": "#000000",
+    "accent": "#0a66c2",
+    "font": {"brand": "System font", "fallback": "-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif"},
+    "heading": {"size": 24, "line": 30, "weight": 600, "color": "#282828", "align": "left"},
+    "body": {"size": 14, "color": "#000000"},
+    "button": {"background": "#0a66c2", "color": "#ffffff", "radius": 24, "height": 46, "fontSize": 16},
+    "logo": "At the top left, with the picture of the reader at the top right.",
+    "images": "Round portraits and square company logos of 48 to 56 pixels."
+  },
+  "signature": [
+    "The reader’s own face is in the corner, which shows that the email is real.",
+    "Rows of people or jobs: small picture, bold name, one gray line.",
+    "Only 512 pixels wide on a warm gray ground (#f3f2f0)."
+  ],
+  "emails": [
+    {
+      "id": "message",
+      "name": "New message",
+      "type": "message",
+      "trigger": "Someone writes",
+      "timing": "At once",
+      "basis": "observed",
+      "subject": "{person} just messaged you",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "avatar"},
+        {"block": "text", "count": 2, "note": "who they are"},
+        {"block": "button", "align": "left"},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "messages-digest",
+      "name": "Unread messages",
+      "type": "activity-digest",
+      "trigger": "Several messages wait",
+      "timing": "Later the same day",
+      "basis": "observed",
+      "subject": "{person} and {person} sent new messages",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "list", "count": 3, "note": "people"},
+        {"block": "button", "align": "left"},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "post-numbers",
+      "name": "How your posts did",
+      "type": "weekly-summary",
+      "trigger": "The reader has posted",
+      "timing": "Weekly, on Tuesdays",
+      "basis": "observed",
+      "subject": "Last week your posts got {n} views",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "stats", "count": 4, "note": "in boxes"},
+        {"block": "button", "align": "left", "outline": true},
+        {"block": "footer"}
+      ],
+      "style": {"buttonBackground": "#01754f"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/last-week-your-posts-got-60175-views",
+          "date": "2026-01-14"
+        },
+        {"kind": "received", "date": "2026"}
+      ]
+    },
+    {
+      "id": "jobs",
+      "name": "New jobs",
+      "type": "recommendations",
+      "trigger": "A saved job search has new hits",
+      "timing": "As often as the reader chooses",
+      "basis": "inferred",
+      "subject": "{n} new jobs for {role}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 24},
+        {"block": "list", "count": 6, "note": "company logo, title, place"},
+        {"block": "button", "align": "left"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/9-new-jobs-for-customer-success-manager",
+          "date": "2022-03-17"
+        }
+      ]
+    },
+    {
+      "id": "comment",
+      "name": "Comment on a post",
+      "type": "comment-notification",
+      "trigger": "Someone comments on a post",
+      "timing": "At once",
+      "basis": "observed",
+      "sources": [{"kind": "received", "date": "2026"}]
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "id": "uber",
+  "name": "Uber",
+  "kind": "Rides and food delivery",
+  "site": "https://www.uber.com",
+  "style": {
+    "width": 700,
+    "page": "#d6d6d5",
+    "surface": "#ffffff",
+    "text": "#000000",
+    "muted": "#9d9da3",
+    "accent": "#000000",
+    "font": {"brand": "Uber Move", "fallback": "Helvetica Neue, Helvetica, Arial, sans-serif"},
+    "heading": {"size": 44, "line": 48, "weight": 500, "color": "#000000", "align": "left"},
+    "body": {"size": 16, "line": 28, "color": "#000000"},
+    "button": {"background": "#000000", "color": "#ffffff", "radius": 0, "height": 48, "fontSize": 16},
+    "logo": "The word Uber at the top left, 69 by 24. The total and the date stand small at the top right.",
+    "images": "Flat drawings, 144 by 144 in receipts and 700 by 200 to 350 in campaigns."
+  },
+  "signature": [
+    "Every corner is square.",
+    "A receipt opens with the total twice: small at the top right, then at 44 pixels beside the word Total.",
+    "The colored field behind the greeting tells products apart, cream (#fff2d9) for food.",
+    "The footer is black."
+  ],
+  "emails": [
+    {
+      "id": "trip-receipt",
+      "name": "Trip receipt",
+      "type": "trip-receipt",
+      "trigger": "A ride ends",
+      "timing": "Within minutes after the ride",
+      "basis": "observed",
+      "subject": "Your {weekday} {part of the day} trip with Uber",
+      "layout": [
+        {"block": "logo"},
+        {"block": "text", "count": 1, "align": "right", "note": "total, date"},
+        {"block": "heading", "note": "thanks"},
+        {"block": "image", "height": 144, "inset": true, "note": "drawing"},
+        {"block": "total"},
+        {"block": "rows", "count": 4, "note": "fare, tolls, waiting"},
+        {"block": "divider"},
+        {"block": "rows", "count": 1, "note": "card"},
+        {"block": "list", "count": 1, "note": "driver and car"},
+        {"block": "button", "align": "left"},
+        {"block": "footer", "background": "#000000"}
+      ],
+      "style": {"buttonBackground": "#276ef1"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/personal-your-tuesday-afternoon-trip-with-uber",
+          "date": "2023-09-28"
+        },
+        {"kind": "received", "date": "2026"}
+      ]
+    },
+    {
+      "id": "eats-receipt",
+      "name": "Food order receipt",
+      "type": "food-order",
+      "trigger": "A food order is placed or delivered",
+      "timing": "The same hour",
+      "basis": "inferred",
+      "subject": "Your {weekday} {part of the day} order with Uber Eats",
+      "layout": [
+        {"block": "section", "background": "#fff2d9"},
+        {"block": "logo"},
+        {"block": "text", "count": 1, "align": "right"},
+        {"block": "heading", "note": "thanks"},
+        {"block": "image", "height": 144, "inset": true},
+        {"block": "section", "background": "#ffffff"},
+        {"block": "total"},
+        {"block": "rows", "count": 5},
+        {"block": "buttons", "count": 2, "note": "rate, tip"},
+        {"block": "list", "count": 2},
+        {"block": "footer", "background": "#000000"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/personal-your-saturday-morning-order-with-uber-eats",
+          "date": "2023-09-21"
+        }
+      ]
+    },
+    {
+      "id": "eats-cancelled",
+      "name": "Food order cancelled",
+      "type": "food-order",
+      "trigger": "An order is stopped",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "The receipt subject with the word canceled",
+      "layout": [
+        {"block": "logo"},
+        {"block": "text", "count": 1, "align": "right"},
+        {"block": "heading"},
+        {"block": "total"},
+        {"block": "rows", "count": 3},
+        {"block": "footer", "background": "#000000"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/personal-your-saturday-morning-order-with-uber-eats-canceled",
+          "date": "2023-09-23"
+        }
+      ]
+    },
+    {
+      "id": "login-code",
+      "name": "Login code",
+      "type": "login-code",
+      "trigger": "Someone signs in with an email address",
+      "timing": "At once",
+      "basis": "observed",
+      "subject": "{code} and nothing else",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 2, "note": "never share the code"},
+        {"block": "code"},
+        {"block": "text", "count": 1, "note": "what to do if it was not you"},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "new-device",
+      "name": "Used on a new device",
+      "type": "new-sign-in",
+      "trigger": "The account opens on a new device",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Your account was used on a new device",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 28},
+        {"block": "text", "count": 2},
+        {"block": "rows", "count": 3},
+        {"block": "text", "count": 3},
+        {"block": "footer"}
+      ],
+      "style": {"width": 600},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-uber-account-was-used-on-a-new-device",
+          "date": "2018-10-28"
+        }
+      ]
+    },
+    {
+      "id": "membership",
+      "name": "Membership payment",
+      "type": "payment-receipt",
+      "trigger": "Uber One is paid",
+      "timing": "Each time it renews",
+      "basis": "inferred",
+      "subject": "Uber One payment confirmation",
+      "layout": [
+        {"block": "logo"},
+        {"block": "image", "height": 300},
+        {"block": "total"},
+        {"block": "button", "align": "left"},
+        {"block": "list", "count": 5, "note": "what is included"},
+        {"block": "text", "count": 3},
+        {"block": "footer", "background": "#000000"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/uber-one-payment-confirmation",
+          "date": "2023-10-09"
+        }
+      ]
+    },
+    {
+      "id": "recap",
+      "name": "Your recent rides",
+      "type": "monthly-recap",
+      "trigger": "A month has passed",
+      "timing": "Monthly",
+      "basis": "stated",
+      "subject": "Your recent rides with Uber",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 28},
+        {"block": "text", "count": 1},
+        {"block": "stats", "count": 3},
+        {"block": "list", "count": 2},
+        {"block": "image", "height": 338, "inset": true, "note": "drawing"},
+        {"block": "heading", "size": 30},
+        {"block": "text", "count": 1},
+        {"block": "button", "align": "left"},
+        {"block": "footer"}
+      ],
+      "style": {"width": 700},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/rider-recap-your-recent-rides-with-uber",
+          "date": "2018-01-06"
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "name": "Welcome",
+      "type": "welcome",
+      "trigger": "Someone makes an account",
+      "timing": "Right after signing up",
+      "basis": "inferred",
+      "subject": "Welcome to Uber, {first name}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 28, "align": "center"},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "image", "height": 350},
+        {"block": "text", "count": 1},
+        {"block": "button", "align": "left"},
+        {"block": "list", "count": 3},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/welcome-to-uber-smiles-davis-2",
+          "date": "2018-03-28"
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "name": "Account closes",
+      "type": "inactive-account",
+      "trigger": "The account has not been used for a long time",
+      "timing": "30 days before it closes",
+      "basis": "stated",
+      "subject": "Your account closes in 30 days unless you log in",
+      "layout": [
+        {"block": "logo"},
+        {"block": "image", "height": 201},
+        {"block": "heading", "size": 28},
+        {"block": "text", "count": 4},
+        {"block": "button", "align": "left"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-uber-account-closes-in-30-days-unless-you-login",
+          "date": "2022-10-27"
+        }
+      ]
+    },
+    {
+      "id": "gift",
+      "name": "Gift from a friend",
+      "type": "gift-card",
+      "trigger": "Someone sends you a gift card",
+      "timing": "At once, or on the day the sender picks",
+      "basis": "inferred",
+      "subject": "{first name} has sent you an Uber gift",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 36, "align": "center"},
+        {"block": "image", "height": 206, "inset": true, "note": "the card"},
+        {"block": "heading", "size": 36, "align": "center", "note": "amount"},
+        {"block": "code"},
+        {"block": "button", "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "grid", "columns": 2, "rows": 1},
+        {"block": "footer", "background": "#000000"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/smiles-has-sent-you-an-uber-gift",
+          "date": "2025-12-03"
+        }
+      ]
+    },
+    {
+      "id": "eats-promo",
+      "name": "Food offer",
+      "type": "promotional-offer",
+      "trigger": "The reader has an unused discount",
+      "timing": "Not known",
+      "basis": "inferred",
+      "subject": "Unlock your Uber Eats promo",
+      "layout": [
+        {"block": "logo"},
+        {"block": "image", "height": 240},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "heading", "size": 28, "align": "center", "note": "code"},
+        {"block": "button", "align": "center"},
+        {"block": "image", "height": 320, "inset": true},
+        {"block": "heading", "size": 28},
+        {"block": "text", "count": 3},
+        {"block": "footer", "background": "#000000"}
+      ],
+      "style": {"buttonBackground": "#276ef1"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/unlock-your-uber-eats-promo",
+          "date": "2022-07-20"
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "name": "Privacy notice",
+      "type": "policy-update",
+      "trigger": "The privacy rules change",
+      "timing": "Once for each change",
+      "basis": "observed",
+      "subject": "We have updated our privacy notices",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 5},
+        {"block": "button", "align": "left"},
+        {"block": "footer", "background": "#000000"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "starbucks",
+  "name": "Starbucks",
+  "kind": "Coffee shops",
+  "site": "https://www.starbucks.com",
+  "style": {
+    "width": 640,
+    "page": "#ffffff",
+    "surface": "#006240",
+    "text": "#ffffff",
+    "muted": "#707070",
+    "accent": "#006240",
+    "font": {"brand": "SoDo Sans", "fallback": "Avenir, Roboto, Arial, sans-serif"},
+    "heading": {"size": 60, "line": 66, "weight": 900, "color": "#ffffff", "align": "center"},
+    "body": {"size": 20, "color": "#ffffff"},
+    "logo": "The round mark, centered.",
+    "images": "Drinks and drawings that fill the width."
+  },
+  "signature": [
+    "White letters of 60 pixels, extra heavy, on the green of the brand.",
+    "Rewards are a ladder: 25, 100, 200 stars, and what each one buys."
+  ],
+  "emails": [
+    {
+      "id": "stars",
+      "name": "How the stars work",
+      "type": "reward",
+      "trigger": "Someone joins the club",
+      "timing": "In the first days",
+      "basis": "inferred",
+      "subject": "Names the stars",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "steps", "count": 5, "note": "number of stars and what they buy"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/starbucks-rewards-stars",
+          "date": "2026-08-14"
+        }
+      ]
+    },
+    {
+      "id": "game",
+      "name": "Summer game",
+      "type": "reward",
+      "trigger": "The yearly game starts",
+      "timing": "On the first day",
+      "basis": "inferred",
+      "subject": "The summer game is back",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "image", "height": 400},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/starbucks-summer-game-is-back",
+          "date": "2021-03-29"
+        }
+      ]
+    }
+  ]
+}

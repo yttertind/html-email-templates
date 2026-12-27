@@ -1,0 +1,71 @@
+{
+  "id": "linear",
+  "name": "Linear",
+  "kind": "Issue tracker",
+  "site": "https://linear.app",
+  "style": {
+    "width": 620,
+    "page": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#3c4149",
+    "accent": "#5e6ad2",
+    "font": {"brand": "SF Pro Display", "fallback": "-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif"},
+    "heading": {"size": 22, "line": 31, "weight": 500, "color": "#282a30", "align": "left"},
+    "body": {"size": 15, "line": 21, "color": "#3c4149"},
+    "button": {"background": "#5e6ad2", "color": "#ffffff", "radius": 4, "height": 41, "fontSize": 15},
+    "logo": "The round mark at 42 pixels, top left.",
+    "images": "None."
+  },
+  "signature": [
+    "Small words, medium weight and much air. Nothing is bold.",
+    "One violet button of 133 by 41.",
+    "Many notices become one email, and it is not sent if they are read in the app first."
+  ],
+  "emails": [
+    {
+      "id": "welcome",
+      "name": "Welcome",
+      "type": "welcome",
+      "trigger": "Someone makes a workspace",
+      "timing": "Right after signing up",
+      "basis": "inferred",
+      "subject": "Welcome to Linear",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 4},
+        {"block": "button", "align": "left"},
+        {"block": "text", "count": 3},
+        {"block": "divider"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/welcome-to-linear",
+          "date": "2023-01-10"
+        }
+      ]
+    },
+    {
+      "id": "digest",
+      "name": "Unread notifications",
+      "type": "activity-digest",
+      "trigger": "There are notifications you have not read",
+      "timing": "In the morning, and later when new ones wait. The wait depends on how urgent they are",
+      "basis": "documented",
+      "subject": "{n} unread notifications on {workspace}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "list", "count": 5, "note": "issue number, title, who did what"},
+        {"block": "button", "align": "left"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {"kind": "received", "date": "2026"},
+        {"kind": "help page", "url": "https://linear.app/docs/notifications", "date": "2026-12-27"}
+      ]
+    }
+  ]
+}

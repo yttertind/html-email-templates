@@ -1,0 +1,123 @@
+{
+  "id": "eventbrite",
+  "name": "Eventbrite",
+  "kind": "Event tickets",
+  "site": "https://www.eventbrite.com",
+  "style": {
+    "width": 600,
+    "page": "#ffffff",
+    "surface": "#f5f5f0",
+    "text": "#1e0a3c",
+    "muted": "#221d19",
+    "accent": "#1e0a3c",
+    "font": {"brand": "Benton Sans", "fallback": "Helvetica, Arial, sans-serif"},
+    "heading": {"size": 28, "line": 34, "weight": 700, "color": "#1e0a3c", "align": "center"},
+    "body": {"size": 20, "line": 30, "color": "#1e0a3c"},
+    "logo": "The word, centered.",
+    "images": "The picture of the event is the whole top. The reminder looks like a paper ticket, 570 by 682."
+  },
+  "signature": [
+    "Title, day and place come together in the first lines.",
+    "A reminder shows the event as a ticket that could be torn off."
+  ],
+  "emails": [
+    {
+      "id": "verify",
+      "name": "Verify your address",
+      "type": "verify-email",
+      "trigger": "Someone makes an account",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Verify your email address",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "style": {"buttonBackground": "#7ad108"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/verify-your-email-address-with-eventbrite",
+          "date": "2016-08-17"
+        }
+      ]
+    },
+    {
+      "id": "tickets",
+      "name": "Your tickets",
+      "type": "event-ticket",
+      "trigger": "Someone orders tickets",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Your tickets for {event}",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "size": 24},
+        {"block": "text", "count": 1},
+        {"block": "button", "align": "left"},
+        {"block": "image", "height": 240},
+        {"block": "rows", "count": 3, "note": "date, place, number of tickets"},
+        {"block": "rows", "count": 3, "note": "order"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-tickets-for-con-con-a-content-conference-for-startups",
+          "date": "2017-11-17"
+        }
+      ]
+    },
+    {
+      "id": "coming-up",
+      "name": "Get your tickets",
+      "type": "event-invitation",
+      "trigger": "The reader looked at an event and it is coming up",
+      "timing": "Days before",
+      "basis": "inferred",
+      "subject": "Get your tickets for {event}",
+      "layout": [
+        {"block": "heading", "align": "center"},
+        {"block": "image", "height": 682, "inset": true, "note": "a ticket with picture, title and time"},
+        {"block": "button", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "grid", "columns": 3, "rows": 1, "note": "similar events"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/get-your-tickets-for-dwell-open-house-los-angeles",
+          "date": "2025-10-24"
+        }
+      ]
+    },
+    {
+      "id": "rate",
+      "name": "How was it",
+      "type": "review-request",
+      "trigger": "The event is over",
+      "timing": "In the days after",
+      "basis": "inferred",
+      "subject": "How was it? Rate {event}",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "image", "height": 300, "inset": true},
+        {"block": "stars"},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/how-was-it-rate-dwell-open-house-los-angeles",
+          "date": "2025-11-04"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "id": "amazon",
+  "name": "Amazon",
+  "kind": "Online shop",
+  "site": "https://www.amazon.com",
+  "style": {
+    "width": 600,
+    "page": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#333333",
+    "muted": "#868686",
+    "accent": "#ffd814",
+    "font": {"brand": "Amazon Ember", "fallback": "Arial, sans-serif"},
+    "heading": {"size": 18, "weight": 400, "color": "#333333", "align": "left"},
+    "body": {"size": 14, "color": "#333333"},
+    "button": {"background": "#ffd814", "color": "#0f1111", "radius": 24, "height": 33, "fontSize": 13},
+    "logo": "At the top left, with the title of the email at the right on the same line.",
+    "images": "Small product photos. Gift emails show the card at 500 by 309.",
+    "dark": "The Prime notice is dark (#181a1a) with a yellow pill."
+  },
+  "signature": [
+    "Small words and much information in little space.",
+    "The order number and the delivery date come before anything else.",
+    "Yellow buttons with black words, pills in newer emails and square in older ones."
+  ],
+  "emails": [
+    {
+      "id": "order",
+      "name": "Order confirmation",
+      "type": "order-confirmation",
+      "trigger": "An order is placed",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Your Amazon.com order #{number}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "text", "count": 1, "align": "right", "note": "order number"},
+        {"block": "heading"},
+        {"block": "text", "count": 1},
+        {"block": "panel", "count": 3, "background": "#efefef", "note": "arrival, address"},
+        {"block": "button", "align": "left"},
+        {"block": "rows", "count": 5, "note": "total"},
+        {"block": "text", "count": 2},
+        {"block": "footer"}
+      ],
+      "style": {"width": 514},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-amazoncom-order-111-7438081-0136219",
+          "date": "2021-02-18"
+        }
+      ]
+    },
+    {
+      "id": "gift-card",
+      "name": "Gift card",
+      "type": "gift-card",
+      "trigger": "Someone sends a gift card",
+      "timing": "On the day the sender picks",
+      "basis": "inferred",
+      "subject": "{person} sent you an Amazon gift card",
+      "layout": [
+        {"block": "section", "background": "#e1e1e1"},
+        {"block": "image", "height": 309, "inset": true, "note": "the card"},
+        {"block": "heading", "size": 28, "align": "center", "note": "amount"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "rows", "count": 2},
+        {"block": "footer"}
+      ],
+      "style": {"page": "#ffffff", "surface": "#e1e1e1", "buttonBackground": "#f1c241"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/smiles-davis-sent-you-an-amazon-gift-card",
+          "date": "2023-07-12"
+        }
+      ]
+    },
+    {
+      "id": "gift-delivered",
+      "name": "Your gift was opened or delivered",
+      "type": "delivered",
+      "trigger": "A gift you sent arrives",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "A gift from {person} was delivered",
+      "layout": [
+        {"block": "section", "background": "#36c2b4"},
+        {"block": "heading", "size": 32, "align": "center"},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "style": {"surface": "#36c2b4", "buttonBackground": "#fad000"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/a-gift-from-smiles-davis-was-delivered",
+          "date": "2020-09-24"
+        }
+      ]
+    },
+    {
+      "id": "prime-renews",
+      "name": "Prime renews soon",
+      "type": "subscription-renewal",
+      "trigger": "The membership is about to renew",
+      "timing": "Some days before, with the date",
+      "basis": "stated",
+      "subject": "Your Prime membership renews soon",
+      "layout": [
+        {"block": "section", "background": "#181a1a"},
+        {"block": "logo"},
+        {"block": "heading", "size": 28},
+        {"block": "text", "count": 2, "note": "date and price"},
+        {"block": "button", "align": "left"},
+        {"block": "list", "count": 3},
+        {"block": "footer"}
+      ],
+      "style": {"page": "#181a1a", "surface": "#181a1a", "text": "#ffffff"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/smiles-davis-your-prime-membership-renews-soon",
+          "date": "2024-07-11"
+        }
+      ]
+    }
+  ]
+}

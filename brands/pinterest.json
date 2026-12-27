@@ -1,0 +1,70 @@
+{
+  "id": "pinterest",
+  "name": "Pinterest",
+  "kind": "Pictures and ideas",
+  "site": "https://www.pinterest.com",
+  "style": {
+    "width": 580,
+    "page": "#f7f7f7",
+    "surface": "#ffffff",
+    "text": "#444444",
+    "muted": "#a7a7a7",
+    "accent": "#bd081c",
+    "font": {"brand": "Helvetica Neue", "fallback": "Helvetica, Arial, sans-serif"},
+    "heading": {"size": 32, "line": 36, "weight": 700, "color": "#444444", "align": "left"},
+    "body": {"size": 16, "color": "#444444"},
+    "button": {"background": "#bd081c", "color": "#ffffff", "radius": 4, "height": 50, "fontSize": 18},
+    "logo": "The red circle, centered.",
+    "images": "Pictures at 250 pixels, two across, each with its own height."
+  },
+  "signature": ["The email looks like the product: a wall of pictures with uneven heights."],
+  "emails": [
+    {
+      "id": "new-pins",
+      "name": "New pictures for a board",
+      "type": "recommendations",
+      "trigger": "The reader has a board",
+      "timing": "Weekly",
+      "basis": "inferred",
+      "subject": "10 new Pins for your {board} board",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "grid", "columns": 2, "rows": 5, "note": "pictures with uneven heights"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/10-new-pins-for-your-inspired-homes",
+          "date": "2016-06-22"
+        }
+      ]
+    },
+    {
+      "id": "creators",
+      "name": "People to follow",
+      "type": "recommendations",
+      "trigger": "The reader follows few people",
+      "timing": "Not known",
+      "basis": "inferred",
+      "subject": "Here are creators you might like",
+      "layout": [
+        {"block": "section", "background": "#111111"},
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "grid", "columns": 3, "rows": 3, "note": "portraits with a follow button"},
+        {"block": "footer"}
+      ],
+      "style": {"page": "#111111", "surface": "#111111", "text": "#ffffff"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/here-are-creators-you-might-like",
+          "date": "2022-01-03"
+        }
+      ]
+    }
+  ]
+}

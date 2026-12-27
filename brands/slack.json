@@ -1,0 +1,167 @@
+{
+  "id": "slack",
+  "name": "Slack",
+  "kind": "Chat for teams",
+  "site": "https://slack.com",
+  "style": {
+    "width": 600,
+    "page": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#434245",
+    "muted": "#696969",
+    "accent": "#611f69",
+    "font": {"brand": "Lato (before), Slack Circular", "fallback": "Helvetica Neue, Helvetica, Arial, sans-serif"},
+    "heading": {"size": 32, "line": 38, "weight": 800, "color": "#1d1c1d", "align": "left"},
+    "body": {"size": 18, "line": 28, "color": "#434245"},
+    "button": {"background": "#611f69", "color": "#ffffff", "radius": 4, "height": 52, "fontSize": 16},
+    "logo": "The mark with the word, about 110 to 150 wide, at the top left.",
+    "images": "Few. One picture of the product in emails about plans."
+  },
+  "signature": [
+    "A code stands alone in a pale box (#f5f4f5) at 30 pixels.",
+    "The subject carries the code, so many readers never open the email.",
+    "Buttons are aubergine (#611f69), 52 high, with a 4 pixel corner."
+  ],
+  "emails": [
+    {
+      "id": "code",
+      "name": "Confirmation code",
+      "type": "login-code",
+      "trigger": "Someone signs in or signs up",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Slack confirmation code: {code}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 36},
+        {"block": "text", "count": 2},
+        {"block": "code"},
+        {"block": "text", "count": 2},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/slack-confirmation-code",
+          "date": "2025-09-11"
+        }
+      ]
+    },
+    {
+      "id": "invite",
+      "name": "Invitation to a workspace",
+      "type": "team-invitation",
+      "trigger": "A member invites someone",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "{person} has invited you to join a Slack workspace",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 30},
+        {"block": "text", "count": 2},
+        {"block": "button", "align": "center"},
+        {"block": "text", "count": 2},
+        {"block": "footer"}
+      ],
+      "style": {"buttonBackground": "#2ea664"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/smiles-davis-has-invited-you-to-join-a-slack-workspace",
+          "date": "2018-05-23"
+        }
+      ]
+    },
+    {
+      "id": "missed",
+      "name": "Messages you missed",
+      "type": "message",
+      "trigger": "Someone mentions you, writes to you or answers in a thread while you are away",
+      "timing": "Gathered every 15 minutes or once an hour, as the reader chooses",
+      "basis": "documented",
+      "sources": [
+        {
+          "kind": "help page",
+          "url": "https://slack.com/intl/en-ca/help/articles/360042339754-Guide-to-email-notifications",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "trial-ends",
+      "name": "Trial ends",
+      "type": "trial-ending",
+      "trigger": "A free trial of a paid plan runs out",
+      "timing": "7 days before",
+      "basis": "stated",
+      "subject": "{workspace}: the free trial ends in 7 days",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 36},
+        {"block": "text", "count": 3},
+        {"block": "image", "height": 294, "inset": true},
+        {"block": "heading", "size": 24, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "list", "count": 2, "note": "what you lose"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/rges-free-trial-of-slack-pro-ends-in-7-days",
+          "date": "2026-01-08"
+        }
+      ]
+    },
+    {
+      "id": "messages-deleted",
+      "name": "Old messages go",
+      "type": "promotional-offer",
+      "trigger": "A free workspace reaches the limit for old messages",
+      "timing": "Before the messages go",
+      "basis": "stated",
+      "subject": "Your messages will be deleted soon. Upgrade with 50% off",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 36, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "text", "count": 3},
+        {"block": "heading", "size": 24, "align": "center"},
+        {"block": "list", "count": 4},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-messages-will-be-deleted-soon-upgrade-with-50-off-slack-pro",
+          "date": "2025-01-30"
+        }
+      ]
+    },
+    {
+      "id": "come-back",
+      "name": "We miss you",
+      "type": "win-back",
+      "trigger": "A workspace has gone quiet",
+      "timing": "Not known",
+      "basis": "inferred",
+      "subject": "Your workspace misses you, {first name}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 32},
+        {"block": "text", "count": 1},
+        {"block": "image", "height": 367},
+        {"block": "button", "align": "center"},
+        {"block": "list", "count": 3},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-slack-workspace-misses-you-smiles-davis",
+          "date": "2025-02-25"
+        }
+      ]
+    }
+  ]
+}

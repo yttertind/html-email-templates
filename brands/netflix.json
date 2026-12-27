@@ -1,0 +1,336 @@
+{
+  "id": "netflix",
+  "name": "Netflix",
+  "kind": "Film and series streaming",
+  "site": "https://www.netflix.com",
+  "style": {
+    "width": 500,
+    "page": "#eaeaea",
+    "surface": "#ffffff",
+    "text": "#221f1f",
+    "muted": "#a4a4a4",
+    "accent": "#e50914",
+    "font": {"brand": "Netflix Sans", "fallback": "Helvetica, Roboto, sans-serif"},
+    "heading": {"size": 36, "line": 42, "weight": 700, "color": "#221f1f", "align": "left"},
+    "body": {"size": 16, "line": 21, "color": "#221f1f"},
+    "button": {"background": "#e50914", "color": "#ffffff", "radius": 4, "height": 45, "fontSize": 16},
+    "logo": "A 24 by 44 pixel N at the top left, and once more in the footer.",
+    "images": "None in account emails. Key art and posters fill suggestion emails: 500 by 704 to 781 for one title, 149 by 209 three across.",
+    "dark": "Account emails are white. Emails about films are black (#000000 or #191a1b) with gray buttons (#414141)."
+  },
+  "signature": [
+    "One short bold line at 36 pixels says the whole message.",
+    "Account emails hold no picture and at most one red button.",
+    "A security email answers three readers in turn: it was me, it was not me, I do not know."
+  ],
+  "emails": [
+    {
+      "id": "new-device",
+      "name": "New device signed in",
+      "type": "new-sign-in",
+      "trigger": "Someone signs in from a device the account has not used",
+      "timing": "At once, also when it is a new person in the household",
+      "basis": "documented",
+      "subject": "A new device is using your account",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 1},
+        {"block": "rows", "count": 3, "note": "device, place, time"},
+        {"block": "text", "count": 2, "note": "it was me"},
+        {"block": "text", "count": 2, "note": "it was not me"},
+        {"block": "text", "count": 2, "note": "I do not know"},
+        {"block": "button", "full": true, "outline": true, "note": "change the password"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/a-new-device-is-using-your-account",
+          "date": "2022-07-14"
+        },
+        {"kind": "help page", "url": "https://help.netflix.com/en/node/100775", "date": "2026-12-27"}
+      ]
+    },
+    {
+      "id": "password-changed",
+      "name": "Password changed",
+      "type": "account-change",
+      "trigger": "The password was changed",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Your password has been changed",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 3},
+        {"block": "text", "count": 3, "note": "what to do if it was not you"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-password-has-been-changed",
+          "date": "2023-02-25"
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "name": "Welcome",
+      "type": "welcome",
+      "trigger": "Someone starts a membership",
+      "timing": "Right after signing up",
+      "basis": "inferred",
+      "subject": "Welcome to Netflix, {first name}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 2},
+        {"block": "button", "align": "left"},
+        {"block": "divider"},
+        {"block": "rows", "count": 6, "note": "account details"},
+        {"block": "list", "count": 1, "note": "help"},
+        {"block": "footer"}
+      ],
+      "style": {"width": 600},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/welcome-to-netflix-smiles-davis",
+          "date": "2017-06-16"
+        }
+      ]
+    },
+    {
+      "id": "price-change",
+      "name": "Price change",
+      "type": "price-change",
+      "trigger": "The price of the plan goes up",
+      "timing": "One month before the first bill with the new price",
+      "basis": "documented",
+      "subject": "Confirmation of changes to your membership",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 2},
+        {"block": "rows", "count": 3, "note": "old price, new price, date"},
+        {"block": "text", "count": 4},
+        {"block": "footer"}
+      ],
+      "style": {"width": 600},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/confirmation-of-changes-to-your-membership",
+          "date": "2018-03-21"
+        },
+        {"kind": "help page", "url": "https://help.netflix.com/en/node/62990", "date": "2026-12-27"}
+      ]
+    },
+    {
+      "id": "cancelled",
+      "name": "Membership cancelled",
+      "type": "cancellation",
+      "trigger": "A member cancels",
+      "timing": "Right after cancelling",
+      "basis": "inferred",
+      "subject": "We are sorry to say goodbye",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 3, "note": "last day with access"},
+        {"block": "button", "align": "left", "note": "restart"},
+        {"block": "text", "count": 2},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/were-sorry-to-say-goodbye",
+          "date": "2023-06-29"
+        }
+      ]
+    },
+    {
+      "id": "come-back",
+      "name": "Come back",
+      "type": "win-back",
+      "trigger": "A former member has been away for a while",
+      "timing": "Not known",
+      "basis": "inferred",
+      "subject": "{weekday} greeting that asks the reader to come back",
+      "layout": [
+        {"block": "section", "background": "#000000"},
+        {"block": "grid", "columns": 3, "rows": 4, "note": "wall of posters around the logo"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center", "note": "rejoin"},
+        {"block": "footer", "background": "#000000"}
+      ],
+      "style": {"page": "#000000", "surface": "#000000", "text": "#ffffff"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/happy-friday-smiles-davis-time-to-come-back-to-netflix",
+          "date": "2020-05-20"
+        }
+      ]
+    },
+    {
+      "id": "finish-watching",
+      "name": "Finish what you started",
+      "type": "recommendations",
+      "trigger": "A series was started and then left",
+      "timing": "Not known",
+      "basis": "inferred",
+      "subject": "Names the series and asks the reader to finish it",
+      "layout": [
+        {"block": "section", "background": "#000000"},
+        {"block": "image", "height": 380, "note": "key art"},
+        {"block": "heading"},
+        {"block": "buttons", "count": 2},
+        {"block": "list", "count": 4, "note": "episodes, the current one in red"},
+        {"block": "heading", "size": 18},
+        {"block": "grid", "columns": 3, "rows": 2, "note": "posters"},
+        {"block": "footer"}
+      ],
+      "style": {"page": "#222222", "surface": "#000000", "text": "#ffffff"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/dont-forget-to-finish-altered-carbon",
+          "date": "2021-01-25"
+        }
+      ]
+    },
+    {
+      "id": "because-you-watched",
+      "name": "Because you watched",
+      "type": "recommendations",
+      "trigger": "The reader finishes a title and something similar exists",
+      "timing": "Not known",
+      "basis": "inferred",
+      "subject": "New suggestion because you watched {title}",
+      "layout": [
+        {"block": "section", "background": "#191a1b"},
+        {"block": "logo"},
+        {"block": "text", "count": 1},
+        {"block": "image", "height": 360, "note": "key art"},
+        {"block": "rows", "count": 1, "note": "match, year, age limit"},
+        {"block": "text", "count": 3},
+        {"block": "grid", "columns": 2, "rows": 1, "note": "trailers"},
+        {"block": "footer"}
+      ],
+      "style": {"page": "#333333", "surface": "#191a1b", "text": "#ffffff"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/-new-suggestion-because-you-watched-project-power",
+          "date": "2021-01-26"
+        }
+      ]
+    },
+    {
+      "id": "coming-soon",
+      "name": "New season coming",
+      "type": "recommendations",
+      "trigger": "A title the reader may like gets a release date",
+      "timing": "Weeks before the release",
+      "basis": "inferred",
+      "subject": "Names the day and the series",
+      "layout": [
+        {"block": "section", "background": "#000000"},
+        {"block": "image", "height": 390, "note": "key art"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center", "outline": true, "note": "remind me"},
+        {"block": "heading", "size": 24},
+        {"block": "grid", "columns": 3, "rows": 3, "note": "posters"},
+        {"block": "footer"}
+      ],
+      "style": {"page": "#222222", "surface": "#000000", "text": "#ffffff"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/coming-friday-july-31st-the-umbrella-academy-season-2",
+          "date": "2021-09-03"
+        }
+      ]
+    },
+    {
+      "id": "rate-title",
+      "name": "What did you think",
+      "type": "review-request",
+      "trigger": "The reader has watched a film",
+      "timing": "Not known",
+      "basis": "inferred",
+      "subject": "What did you think of {title}?",
+      "layout": [
+        {"block": "image", "height": 319, "inset": true, "note": "poster"},
+        {"block": "heading", "size": 24, "align": "center"},
+        {"block": "grid", "columns": 2, "rows": 1, "note": "thumbs up, thumbs down"},
+        {"block": "heading", "size": 24, "align": "center"},
+        {"block": "grid", "columns": 3, "rows": 3, "note": "posters"},
+        {"block": "footer"}
+      ],
+      "style": {"page": "#222222", "surface": "#000000", "text": "#ffffff"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/what-did-you-think-of-mile-22",
+          "date": "2021-03-08"
+        }
+      ]
+    },
+    {
+      "id": "kids-recap",
+      "name": "What the children watched",
+      "type": "weekly-summary",
+      "trigger": "A children's profile is in use",
+      "timing": "Weekly",
+      "basis": "stated",
+      "subject": "Weekly recap for {profile}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "text", "count": 2},
+        {"block": "image", "height": 259},
+        {"block": "heading", "size": 24, "align": "center"},
+        {"block": "list", "count": 3, "note": "themes as bars"},
+        {"block": "grid", "columns": 2, "rows": 1},
+        {"block": "image", "height": 200, "inset": true},
+        {"block": "button", "align": "left"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/kids-update-weekly-recap-for-kids",
+          "date": "2021-05-04"
+        }
+      ]
+    },
+    {
+      "id": "new-feature",
+      "name": "New feature",
+      "type": "feature-announcement",
+      "trigger": "Something new works for all members",
+      "timing": "Once, at the launch",
+      "basis": "inferred",
+      "subject": "New: introducing {feature}",
+      "layout": [
+        {"block": "image", "height": 264, "note": "drawing"},
+        {"block": "heading"},
+        {"block": "text", "count": 6},
+        {"block": "button", "align": "left"},
+        {"block": "text", "count": 3},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/new-introducing-profile-transfer",
+          "date": "2022-10-26"
+        }
+      ]
+    }
+  ]
+}

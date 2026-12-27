@@ -1,0 +1,143 @@
+{
+  "id": "notion",
+  "name": "Notion",
+  "kind": "Notes and documents",
+  "site": "https://www.notion.com",
+  "style": {
+    "width": 600,
+    "page": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#000000",
+    "accent": "#0984cf",
+    "font": {"brand": "System font", "fallback": "-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif"},
+    "heading": {"size": 24, "line": 30, "weight": 700, "color": "#000000", "align": "left"},
+    "body": {"size": 16, "line": 24, "color": "#000000"},
+    "button": {"background": "#0984cf", "color": "#ffffff", "radius": 6, "height": 38, "fontSize": 16},
+    "logo": "The cube, small, at the top left.",
+    "images": "Screenshots with a thin gray border and rounded corners.",
+    "dark": "Newer launch emails are dark (#1e1e1e)."
+  },
+  "signature": [
+    "The email looks like a page in the product: black words on white, small icons, no decoration.",
+    "Launches are written as a letter with screenshots between the paragraphs."
+  ],
+  "emails": [
+    {
+      "id": "week-one",
+      "name": "Your first week",
+      "type": "onboarding",
+      "trigger": "A week has passed since sign-up",
+      "timing": "After 7 days",
+      "basis": "stated",
+      "subject": "Week 1 in Notion",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 1},
+        {"block": "list", "count": 5, "note": "what you have done, with ticks"},
+        {"block": "button", "align": "left"},
+        {"block": "text", "count": 2},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/week-1-in-notion",
+          "date": "2025-01-30"
+        }
+      ]
+    },
+    {
+      "id": "invite",
+      "name": "Invited to a page",
+      "type": "team-invitation",
+      "trigger": "Someone shares a page",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "{person} has invited you to {page}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 32},
+        {"block": "text", "count": 1},
+        {"block": "button", "align": "left"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/really-good-emails-has-invited-you-to-website-overview",
+          "date": "2017-01-22"
+        }
+      ]
+    },
+    {
+      "id": "launch",
+      "name": "New product",
+      "type": "feature-announcement",
+      "trigger": "A big new feature",
+      "timing": "Once, on launch day",
+      "basis": "inferred",
+      "subject": "Meet the new {feature}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 3},
+        {"block": "image", "height": 340},
+        {"block": "text", "count": 2},
+        {"block": "image", "height": 340},
+        {"block": "text", "count": 2},
+        {"block": "image", "height": 340},
+        {"block": "button", "align": "left"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/meet-the-new-notion-projects",
+          "date": "2023-06-05"
+        }
+      ]
+    },
+    {
+      "id": "developer",
+      "name": "For developers",
+      "type": "feature-announcement",
+      "trigger": "Something new to build with",
+      "timing": "Once",
+      "basis": "inferred",
+      "subject": "Names the platform",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 2},
+        {"block": "button", "align": "left"},
+        {"block": "image", "height": 340},
+        {"block": "list", "count": 3},
+        {"block": "footer"}
+      ],
+      "style": {"buttonBackground": "#1313ba"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/notion-developer-platform",
+          "date": "2026-06-10"
+        }
+      ]
+    },
+    {
+      "id": "mentions",
+      "name": "Mentions and comments",
+      "type": "comment-notification",
+      "trigger": "Someone names the reader or comments",
+      "timing": "When Notion is not open, or when the notice is not read within five minutes",
+      "basis": "documented",
+      "sources": [
+        {
+          "kind": "help page",
+          "url": "https://www.notion.com/help/notification-settings",
+          "date": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}

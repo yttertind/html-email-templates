@@ -1,0 +1,110 @@
+{
+  "id": "etsy",
+  "name": "Etsy",
+  "kind": "Handmade things",
+  "site": "https://www.etsy.com",
+  "style": {
+    "width": 600,
+    "page": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#222222",
+    "muted": "#757575",
+    "accent": "#222222",
+    "font": {"brand": "System font", "fallback": "Roboto, Arial, sans-serif for text and Georgia, serif for headings"},
+    "heading": {"size": 44, "line": 48, "weight": 400, "color": "#222222", "align": "center"},
+    "body": {"size": 16, "color": "#222222"},
+    "button": {
+      "background": "#ffffff",
+      "color": "#000000",
+      "radius": 24,
+      "height": 50,
+      "fontSize": 16,
+      "border": "#000000"
+    },
+    "logo": "The word in orange, centered.",
+    "images": "Photos from the sellers, two across at 256 pixels.",
+    "dark": "Theme collections can be dark (#1c181f)."
+  },
+  "signature": [
+    "A light serif at 44 to 48 pixels.",
+    "The shop has the word: the offer comes from a person, not from Etsy."
+  ],
+  "emails": [
+    {
+      "id": "coupon",
+      "name": "Coupon from a shop",
+      "type": "promotional-offer",
+      "trigger": "The reader looked at a shop or saved a thing",
+      "timing": "Again before the code ends",
+      "basis": "inferred",
+      "subject": "Coupon reminder: {shop} sent you {n}% off",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "code"},
+        {"block": "button", "align": "center", "outline": true},
+        {"block": "grid", "columns": 2, "rows": 2, "note": "things from the shop"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/coupon-reminder-cactusarchive-sent-you-20-off",
+          "date": "2022-08-11"
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "name": "Review what you bought",
+      "type": "review-request",
+      "trigger": "Something bought has arrived",
+      "timing": "After delivery",
+      "basis": "inferred",
+      "subject": "{first name}, you have new items to review",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "size": 28, "align": "center"},
+        {"block": "stars", "note": "five, 45 pixels wide each"},
+        {"block": "image", "height": 254, "inset": true, "note": "the thing"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/smiles-davis-you-have-new-items-to-review",
+          "date": "2021-12-30"
+        }
+      ]
+    },
+    {
+      "id": "collection",
+      "name": "Theme collection",
+      "type": "newsletter",
+      "trigger": "Something that many talk about",
+      "timing": "When it is current",
+      "basis": "inferred",
+      "subject": "Names the collection",
+      "layout": [
+        {"block": "section", "background": "#1c181f"},
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "size": 48, "align": "center"},
+        {"block": "image", "height": 400},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "grid", "columns": 2, "rows": 3},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "style": {"page": "#1c181f", "surface": "#1c181f", "text": "#ffffff"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/etsy-olivia-rodrigo-festival-collection",
+          "date": "2026-08-18"
+        }
+      ]
+    }
+  ]
+}

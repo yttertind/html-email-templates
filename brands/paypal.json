@@ -1,0 +1,113 @@
+{
+  "id": "paypal",
+  "name": "PayPal",
+  "kind": "Payments",
+  "site": "https://www.paypal.com",
+  "style": {
+    "width": 640,
+    "page": "#faf8f5",
+    "surface": "#ffffff",
+    "text": "#001435",
+    "accent": "#142c8e",
+    "font": {"brand": "PayPal Open", "fallback": "Helvetica Neue, Helvetica, Arial, sans-serif"},
+    "heading": {"size": 32, "line": 38, "weight": 500, "color": "#001c64", "align": "left"},
+    "body": {"size": 14, "color": "#001435"},
+    "button": {"background": "#142c8e", "color": "#ffffff", "radius": 50, "height": 50, "fontSize": 18},
+    "logo": "The mark, small, top left.",
+    "images": "Few. A field of color (#ffd140) takes their place."
+  },
+  "signature": [
+    "Navy headings (#001c64) in place of black.",
+    "Pills of 250 by 50.",
+    "A payment is told three times: in the heading, in a table of facts and in the total."
+  ],
+  "emails": [
+    {
+      "id": "receipt",
+      "name": "Receipt for a payment",
+      "type": "payment-receipt",
+      "trigger": "A payment goes through",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Receipt for your payment to {shop}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 1},
+        {"block": "grid", "columns": 2, "rows": 2, "note": "number, date, shop, address"},
+        {"block": "divider"},
+        {"block": "rows", "count": 4},
+        {"block": "total"},
+        {"block": "text", "count": 2},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/receipt-for-your-payment-to-ebay-inc-shipping",
+          "date": "2022-10-30"
+        }
+      ]
+    },
+    {
+      "id": "money-waiting",
+      "name": "Money in your account",
+      "type": "payout",
+      "trigger": "There is unused money in the account",
+      "timing": "Not known",
+      "basis": "inferred",
+      "subject": "There is money in your account",
+      "layout": [
+        {"block": "section", "background": "#ffd140"},
+        {"block": "logo"},
+        {"block": "heading", "size": 56},
+        {"block": "text", "count": 2},
+        {"block": "button", "align": "left"},
+        {"block": "section", "background": "#ffffff"},
+        {"block": "list", "count": 3},
+        {"block": "footer"}
+      ],
+      "style": {"page": "#ffd140", "surface": "#ffd140"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/theres-money-in-your-account-with-paypal",
+          "date": "2023-02-17"
+        }
+      ]
+    },
+    {
+      "id": "statement",
+      "name": "Monthly statement",
+      "type": "monthly-recap",
+      "trigger": "A month is over",
+      "timing": "Monthly",
+      "basis": "stated",
+      "subject": "Your {month} account statement is available",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 30},
+        {"block": "text", "count": 2},
+        {"block": "button", "align": "left"},
+        {"block": "footer"}
+      ],
+      "style": {"width": 700},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/smiles-davis-your-june-account-statement-is-available",
+          "date": "2017-08-18"
+        }
+      ]
+    },
+    {
+      "id": "policy",
+      "name": "Policy update",
+      "type": "policy-update",
+      "trigger": "The terms change",
+      "timing": "Before the change",
+      "basis": "observed",
+      "sources": [{"kind": "received", "date": "2026"}]
+    }
+  ]
+}

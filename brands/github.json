@@ -1,0 +1,301 @@
+{
+  "id": "github",
+  "name": "GitHub",
+  "kind": "Code hosting",
+  "site": "https://github.com",
+  "style": {
+    "width": 544,
+    "page": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#24292e",
+    "muted": "#6a737d",
+    "accent": "#2ea44f",
+    "font": {"brand": "System font", "fallback": "-apple-system, Segoe UI, Helvetica, Arial, sans-serif"},
+    "heading": {"size": 24, "line": 30, "weight": 400, "color": "#24292e", "align": "center"},
+    "body": {"size": 14, "line": 21, "color": "#24292e"},
+    "button": {"background": "#2ea44f", "color": "#ffffff", "radius": 6, "height": 40, "fontSize": 14},
+    "logo": "The cat at 32 pixels, centered above the heading.",
+    "images": "None in service emails. Drawings of 3D shapes for the Universe conference.",
+    "dark": "Event emails are black. Service emails are white."
+  },
+  "signature": [
+    "A centered logo and heading, then one box with a thin border and a 6 pixel corner that holds the text, left aligned.",
+    "Under the box, a gray line says why the reader got the email.",
+    "The most routine notices are plain text with no design at all.",
+    "Every subject starts with [GitHub] or the name of the repository, so filters are easy to make."
+  ],
+  "emails": [
+    {
+      "id": "passkey-added",
+      "name": "Passkey added",
+      "type": "account-change",
+      "trigger": "A passkey is added to the account",
+      "timing": "At once",
+      "basis": "observed",
+      "subject": "[GitHub] A passkey was added to your account",
+      "layout": [
+        {"block": "avatar", "note": "logo"},
+        {"block": "heading"},
+        {"block": "box"},
+        {"block": "text", "count": 5, "note": "what was added, recovery codes, how to undo it"},
+        {"block": "endbox"},
+        {"block": "text", "count": 1, "align": "center", "note": "why you got this"},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "address-added",
+      "name": "Address added",
+      "type": "account-change",
+      "trigger": "An email address is added to the account",
+      "timing": "At once",
+      "basis": "observed",
+      "subject": "[GitHub] An email address was added to your account.",
+      "layout": [{"block": "plain"}, {"block": "text", "count": 5}],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "app-authorized",
+      "name": "App got access",
+      "type": "account-change",
+      "trigger": "Someone lets another app read the account",
+      "timing": "At once",
+      "basis": "observed",
+      "subject": "[GitHub] A third-party OAuth application has been added to your account",
+      "layout": [{"block": "plain"}, {"block": "text", "count": 5}],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "app-permissions",
+      "name": "App asks for more",
+      "type": "security-alert",
+      "trigger": "An installed app wants wider access",
+      "timing": "At once, and again when the app changes its request",
+      "basis": "observed",
+      "subject": "[GitHub] {app} is requesting updated permissions",
+      "layout": [
+        {"block": "avatar", "note": "logo"},
+        {"block": "heading"},
+        {"block": "box"},
+        {"block": "text", "count": 4},
+        {"block": "button", "align": "center"},
+        {"block": "endbox"},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "org-invite",
+      "name": "Invitation to an organization",
+      "type": "team-invitation",
+      "trigger": "An owner invites someone",
+      "timing": "At once",
+      "basis": "observed",
+      "subject": "[GitHub] @{person} has invited you to join the @{organization} organization",
+      "layout": [
+        {"block": "avatar", "note": "logo"},
+        {"block": "heading"},
+        {"block": "box"},
+        {"block": "text", "count": 3},
+        {"block": "button", "align": "center"},
+        {"block": "text", "count": 2},
+        {"block": "endbox"},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "org-removed",
+      "name": "Removed from an organization",
+      "type": "account-change",
+      "trigger": "An owner removes a member",
+      "timing": "At once",
+      "basis": "observed",
+      "subject": "[GitHub] You have been removed from the \"{organization}\" organization",
+      "layout": [
+        {"block": "avatar", "note": "logo"},
+        {"block": "heading"},
+        {"block": "box"},
+        {"block": "text", "count": 2},
+        {"block": "endbox"},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "org-deleted",
+      "name": "Organization deleted",
+      "type": "account-change",
+      "trigger": "An owner deletes an organization",
+      "timing": "At once",
+      "basis": "observed",
+      "subject": "[GitHub] Organization deletion",
+      "layout": [
+        {"block": "avatar", "note": "logo"},
+        {"block": "heading"},
+        {"block": "box"},
+        {"block": "text", "count": 4},
+        {"block": "endbox"},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "repo-moved",
+      "name": "Repository moved",
+      "type": "account-change",
+      "trigger": "A repository gets a new owner",
+      "timing": "At once",
+      "basis": "observed",
+      "subject": "[GitHub] Repository transfer from @{person} ({owner}/{repository})",
+      "layout": [{"block": "plain"}, {"block": "text", "count": 3}],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "member-request",
+      "name": "A member asks for a paid product",
+      "type": "comment-notification",
+      "trigger": "A member asks the owner to buy something",
+      "timing": "At once, gathered for each product",
+      "basis": "observed",
+      "subject": "[{organization}] New requests from members for {product}",
+      "layout": [
+        {"block": "avatar", "note": "logo"},
+        {"block": "heading"},
+        {"block": "box"},
+        {"block": "rows", "count": 2},
+        {"block": "text", "count": 2},
+        {"block": "button", "align": "center"},
+        {"block": "endbox"},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "conversation",
+      "name": "Issue or pull request",
+      "type": "comment-notification",
+      "trigger": "You are mentioned, assigned, asked for a review, or watch the repository",
+      "timing": "At once. One thread for each issue, and an answer to the email becomes a comment",
+      "basis": "documented",
+      "subject": "[{owner}/{repository}] {title} (#{number})",
+      "layout": [
+        {"block": "plain"},
+        {"block": "text", "count": 4, "note": "the comment"},
+        {"block": "text", "count": 1, "note": "reply to this email or view it on GitHub"}
+      ],
+      "sources": [
+        {
+          "kind": "help page",
+          "url": "https://docs.github.com/en/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/configuring-notifications",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "dependabot",
+      "name": "Vulnerable package",
+      "type": "security-alert",
+      "trigger": "A package in one of your repositories has a known hole",
+      "timing": "At once for high and critical ones, or a digest once a day or week for up to 10 repositories",
+      "basis": "documented",
+      "sources": [
+        {
+          "kind": "help page",
+          "url": "https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/manage-your-dependency-security/configure-dependabot-notifications",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "universe",
+      "name": "Conference tickets",
+      "type": "event-invitation",
+      "trigger": "The yearly conference opens for sign-up",
+      "timing": "Three months before",
+      "basis": "stated",
+      "subject": "Registration for GitHub Universe is live",
+      "layout": [
+        {"block": "section", "background": "#000000"},
+        {"block": "logo", "align": "center"},
+        {"block": "image", "height": 250},
+        {"block": "heading", "size": 32, "align": "center"},
+        {"block": "text", "count": 3, "align": "center", "note": "date, place"},
+        {"block": "button", "align": "center"},
+        {"block": "text", "count": 3, "align": "center"},
+        {"block": "grid", "columns": 3, "rows": 1},
+        {"block": "footer"}
+      ],
+      "style": {
+        "page": "#000000",
+        "surface": "#000000",
+        "text": "#ffffff",
+        "buttonBackground": "#ffffff",
+        "buttonColor": "#000000",
+        "width": 612
+      },
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/registration-for-github-universe-23-is-live",
+          "date": "2023-08-17"
+        }
+      ]
+    },
+    {
+      "id": "universe-offer",
+      "name": "Conference discount",
+      "type": "promotional-offer",
+      "trigger": "Tickets are still for sale",
+      "timing": "Two weeks before",
+      "basis": "stated",
+      "subject": "20% off GitHub Universe tickets",
+      "layout": [
+        {"block": "image", "height": 284},
+        {"block": "heading", "size": 28},
+        {"block": "text", "count": 1},
+        {"block": "button", "align": "left"},
+        {"block": "text", "count": 4},
+        {"block": "footer"}
+      ],
+      "style": {"page": "#e3e3e3", "width": 660, "buttonBackground": "#1f883d"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/heads-up-20-off-github-universe-tickets",
+          "date": "2024-10-16"
+        }
+      ]
+    },
+    {
+      "id": "enterprise-news",
+      "name": "Newsletter for companies",
+      "type": "newsletter",
+      "trigger": "The reader works at a company that uses GitHub",
+      "timing": "Monthly",
+      "basis": "stated",
+      "subject": "GitHub Enterprise Newsletter, {month}",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "image", "height": 250},
+        {"block": "heading", "size": 25, "align": "center"},
+        {"block": "text", "count": 3},
+        {"block": "button", "align": "left"},
+        {"block": "heading", "size": 20, "align": "center"},
+        {"block": "text", "count": 3},
+        {"block": "button", "align": "left"},
+        {"block": "footer"}
+      ],
+      "style": {"width": 600, "buttonBackground": "#2188ff", "page": "#eff1f4"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/github-enterprise-newsletter-november",
+          "date": "2022-11-07"
+        }
+      ]
+    }
+  ]
+}

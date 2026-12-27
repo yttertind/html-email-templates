@@ -1,0 +1,334 @@
+{
+  "id": "stripe",
+  "name": "Stripe",
+  "kind": "Payments for businesses",
+  "site": "https://stripe.com",
+  "style": {
+    "width": 600,
+    "page": "#f6f9fc",
+    "surface": "#ffffff",
+    "text": "#525f7f",
+    "muted": "#8898aa",
+    "accent": "#666ee8",
+    "font": {"brand": "System font", "fallback": "-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif"},
+    "heading": {"size": 24, "line": 32, "weight": 400, "color": "#32325d", "align": "left"},
+    "body": {"size": 16, "line": 24, "color": "#525f7f"},
+    "button": {"background": "#666ee8", "color": "#ffffff", "radius": 5, "height": 38, "fontSize": 16},
+    "logo": "The word in the brand color at the top left inside the card.",
+    "images": "None in account emails.",
+    "dark": "The developer digest is navy (#0a2540) with 62 pixel headings."
+  },
+  "signature": [
+    "One white card on pale blue gray (#f6f9fc).",
+    "The button fills the width of the text.",
+    "A payment receipt takes its color and logo from the shop, not from Stripe."
+  ],
+  "emails": [
+    {
+      "id": "verify",
+      "name": "Verify your address",
+      "type": "verify-email",
+      "trigger": "A business signs up",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Verify your email to start using Stripe",
+      "layout": [
+        {"block": "logo"},
+        {"block": "text", "count": 2},
+        {"block": "button", "full": true},
+        {"block": "text", "count": 3},
+        {"block": "divider"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/verify-your-email-to-start-using-stripe",
+          "date": "2020-06-02"
+        }
+      ]
+    },
+    {
+      "id": "reset",
+      "name": "Reset your password",
+      "type": "password-reset",
+      "trigger": "Someone asks for a new password",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Reset your Stripe password",
+      "layout": [
+        {"block": "logo"},
+        {"block": "text", "count": 3},
+        {"block": "button", "full": true},
+        {"block": "text", "count": 3},
+        {"block": "divider"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/reset-your-stripe-password",
+          "date": "2020-06-25"
+        }
+      ]
+    },
+    {
+      "id": "confirm-login",
+      "name": "Confirm your login",
+      "type": "login-code",
+      "trigger": "A login looks unusual",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Confirm your login",
+      "layout": [
+        {"block": "logo"},
+        {"block": "text", "count": 3},
+        {"block": "rows", "count": 3},
+        {"block": "button", "full": true},
+        {"block": "text", "count": 3},
+        {"block": "divider"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/confirm-your-login",
+          "date": "2020-03-14"
+        }
+      ]
+    },
+    {
+      "id": "new-device",
+      "name": "Unknown device",
+      "type": "new-sign-in",
+      "trigger": "The account opens on a new device",
+      "timing": "At once",
+      "basis": "observed",
+      "subject": "Unrecognized device signed in to your Stripe account",
+      "layout": [
+        {"block": "logo"},
+        {"block": "text", "count": 2},
+        {"block": "rows", "count": 3, "note": "platform, place, time"},
+        {"block": "button", "full": true},
+        {"block": "text", "count": 2},
+        {"block": "divider"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/unrecognized-device-signed-in-to-your-stripe-account",
+          "date": "2020-06-25"
+        },
+        {"kind": "received", "date": "2026"}
+      ]
+    },
+    {
+      "id": "email-changed",
+      "name": "Address changed",
+      "type": "account-change",
+      "trigger": "The email address of the account is changed",
+      "timing": "At once, to the old address",
+      "basis": "observed",
+      "subject": "Your Stripe email address has changed",
+      "layout": [{"block": "logo"}, {"block": "text", "count": 3}, {"block": "divider"}, {"block": "footer"}],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "continue-setup",
+      "name": "Finish setting up",
+      "type": "onboarding",
+      "trigger": "An account was opened but cannot take payments yet",
+      "timing": "Days after signing up",
+      "basis": "observed",
+      "subject": "Continue setting up your Stripe account",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 2},
+        {"block": "button", "full": true},
+        {"block": "divider"},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "blocked-payment",
+      "name": "Payment blocked",
+      "type": "security-alert",
+      "trigger": "Stripe stops a payment with high risk",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Stripe blocked a high risk payment on your account",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 2},
+        {"block": "button", "full": true},
+        {"block": "text", "count": 3},
+        {"block": "divider"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/stripe-blocked-a-high-risk-payment-on-your-account",
+          "date": "2020-10-05"
+        }
+      ]
+    },
+    {
+      "id": "payout",
+      "name": "Payout on its way",
+      "type": "payout",
+      "trigger": "Money is sent to the bank",
+      "timing": "On each payout, with the day it should arrive",
+      "basis": "observed",
+      "subject": "Your {amount} payout for {business} is on the way",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "note": "the amount"},
+        {"block": "rows", "count": 4, "note": "amount, arrival, bank account, payout number"},
+        {"block": "button", "full": true},
+        {"block": "text", "count": 4, "note": "what to do if the money does not arrive"},
+        {"block": "divider"},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "tax-invoice",
+      "name": "Tax invoice ready",
+      "type": "invoice",
+      "trigger": "A month is over and Stripe has taken fees",
+      "timing": "Between the 3rd and the 6th of the next month",
+      "basis": "observed",
+      "subject": "A new {business} tax invoice is available",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 1},
+        {"block": "button", "full": true},
+        {"block": "divider"},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "digest",
+      "name": "Developer digest",
+      "type": "newsletter",
+      "trigger": "The reader builds with Stripe",
+      "timing": "Monthly",
+      "basis": "inferred",
+      "subject": "Stripe Developer Digest: {main news}",
+      "layout": [
+        {"block": "section", "background": "#0a2540"},
+        {"block": "logo"},
+        {"block": "heading", "size": 62},
+        {"block": "text", "count": 1},
+        {"block": "heading", "size": 36},
+        {"block": "image", "height": 372},
+        {"block": "text", "count": 4},
+        {"block": "button", "align": "left"},
+        {"block": "list", "count": 2},
+        {"block": "footer", "background": "#0a2540"}
+      ],
+      "style": {"page": "#0a2540", "surface": "#0a2540", "text": "#c4ccd8"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/stripe-developer-digest-workbench-is-now-available-to-everyone",
+          "date": "2024-11-06"
+        }
+      ]
+    },
+    {
+      "id": "customer-receipt",
+      "name": "Receipt to a customer",
+      "type": "payment-receipt",
+      "trigger": "A payment to a shop succeeds and the shop has turned receipts on",
+      "timing": "When the payment succeeds, never when it fails",
+      "basis": "documented",
+      "subject": "Your receipt from {business} #{number}",
+      "layout": [
+        {"block": "avatar", "note": "logo of the shop"},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "total", "note": "amount and paid date"},
+        {"block": "rows", "count": 3},
+        {"block": "buttons", "count": 2, "note": "invoice, receipt"},
+        {"block": "panel", "count": 4, "background": "#f6f9fc"},
+        {"block": "footer"}
+      ],
+      "style": {"width": 480},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-receipt-from-airdna-2617-7838",
+          "date": "2021-05-05"
+        },
+        {"kind": "help page", "url": "https://docs.stripe.com/receipts", "date": "2026-12-27"}
+      ]
+    },
+    {
+      "id": "customer-failed",
+      "name": "Payment failed, to a customer",
+      "type": "failed-payment",
+      "trigger": "A subscription payment fails",
+      "timing": "After every failed attempt",
+      "basis": "documented",
+      "sources": [
+        {
+          "kind": "help page",
+          "url": "https://docs.stripe.com/billing/revenue-recovery/customer-emails",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "customer-trial",
+      "name": "Trial ends, to a customer",
+      "type": "trial-ending",
+      "trigger": "A free trial is about to end",
+      "timing": "7 days before",
+      "basis": "documented",
+      "sources": [
+        {
+          "kind": "help page",
+          "url": "https://docs.stripe.com/billing/revenue-recovery/customer-emails",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "customer-card",
+      "name": "Card expires, to a customer",
+      "type": "card-expiring",
+      "trigger": "The saved card is about to expire",
+      "timing": "One month before",
+      "basis": "documented",
+      "sources": [
+        {
+          "kind": "help page",
+          "url": "https://docs.stripe.com/billing/revenue-recovery/customer-emails",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "customer-renewal",
+      "name": "Renewal, to a customer",
+      "type": "subscription-renewal",
+      "trigger": "A subscription will renew",
+      "timing": "As many days before as the shop chooses",
+      "basis": "documented",
+      "sources": [
+        {
+          "kind": "help page",
+          "url": "https://docs.stripe.com/billing/revenue-recovery/customer-emails",
+          "date": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}

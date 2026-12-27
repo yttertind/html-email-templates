@@ -1,0 +1,259 @@
+{
+  "id": "duolingo",
+  "name": "Duolingo",
+  "kind": "Language learning",
+  "site": "https://www.duolingo.com",
+  "style": {
+    "width": 600,
+    "page": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#777777",
+    "muted": "#a7a7a7",
+    "accent": "#1cb0f6",
+    "font": {"brand": "Arial", "fallback": "Helvetica, sans-serif"},
+    "heading": {"size": 28, "line": 38, "weight": 700, "color": "#4b4b4b", "align": "center"},
+    "body": {"size": 16, "line": 26, "color": "#777777"},
+    "button": {"background": "#1cb0f6", "color": "#ffffff", "radius": 9, "height": 43, "fontSize": 16},
+    "logo": "The word, 100 by 23, centered at the top.",
+    "images": "A drawn character, 170 to 260 pixels, right under the logo. It carries the feeling of the email.",
+    "dark": "The weekly report is nearly black (#1c1c1e). Emails about the paid plan are deep navy (#000437)."
+  },
+  "signature": [
+    "One character, one short line, one button, all centered.",
+    "Buttons are blue (#1cb0f6), 215 to 240 wide, with bold capitals at 16 pixels.",
+    "Numbers that celebrate grow to 47 to 62 pixels.",
+    "The words show feelings: proud, sad, a little guilty."
+  ],
+  "emails": [
+    {
+      "id": "welcome",
+      "name": "Welcome with a tip",
+      "type": "welcome",
+      "trigger": "Someone starts to learn",
+      "timing": "In the first days",
+      "basis": "inferred",
+      "subject": "Our top tip to get you started",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "image", "height": 220, "inset": true, "note": "character"},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/welcome-to-duolingo-our-top-tip-to-get-you-started",
+          "date": "2022-05-29"
+        }
+      ]
+    },
+    {
+      "id": "super-welcome",
+      "name": "Welcome to the paid plan",
+      "type": "welcome",
+      "trigger": "Someone starts Super Duolingo",
+      "timing": "Right after paying",
+      "basis": "inferred",
+      "subject": "Welcome to Super Duolingo",
+      "layout": [
+        {"block": "section", "background": "#000437"},
+        {"block": "logo", "align": "center"},
+        {"block": "image", "height": 220, "inset": true},
+        {"block": "heading", "align": "center"},
+        {"block": "list", "count": 4, "note": "what is included"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "style": {"page": "#000437", "surface": "#000437", "text": "#ffffff", "buttonBackground": "#3c4dff"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/welcome-to-super-duolingo",
+          "date": "2022-08-29"
+        }
+      ]
+    },
+    {
+      "id": "weekly-report",
+      "name": "Weekly report",
+      "type": "weekly-summary",
+      "trigger": "The reader practised during the week",
+      "timing": "Weekly",
+      "basis": "stated",
+      "subject": "Good job this week, {first name}! Your stats",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "image", "height": 200, "inset": true},
+        {"block": "heading", "size": 28, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "rows", "count": 1, "note": "days active"},
+        {"block": "stats", "count": 3},
+        {"block": "footer"}
+      ],
+      "style": {"page": "#1c1c1e", "surface": "#1c1c1e", "text": "#ffffff"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/good-job-this-week-smiles-davis-your-stats",
+          "date": "2023-01-10"
+        }
+      ]
+    },
+    {
+      "id": "reminders-stop",
+      "name": "Reminders stop",
+      "type": "win-back",
+      "trigger": "The reader ignores the reminders",
+      "timing": "After days without practice",
+      "basis": "inferred",
+      "subject": "These reminders do not seem to work",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "image", "height": 220, "inset": true},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "progress", "note": "the streak"},
+        {"block": "footer"}
+      ],
+      "style": {"buttonBackground": "#ff9600"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/these-reminders-dont-seem-to-be-working",
+          "date": "2024-01-22"
+        }
+      ]
+    },
+    {
+      "id": "sad-owl",
+      "name": "You made the owl sad",
+      "type": "win-back",
+      "trigger": "The reader has been away for a long time",
+      "timing": "After about a month away",
+      "basis": "inferred",
+      "subject": "You made Duo sad",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "size": 34, "align": "center"},
+        {"block": "image", "height": 260, "inset": true, "note": "character in tears"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/you-made-duo-sad",
+          "date": "2023-10-09"
+        }
+      ]
+    },
+    {
+      "id": "dont-give-up",
+      "name": "Do not give up",
+      "type": "win-back",
+      "trigger": "A course was started and then left",
+      "timing": "Not known",
+      "basis": "inferred",
+      "subject": "Do not give up on learning {language}",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "image", "height": 220, "inset": true},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/dont-give-up-on-learning-italian",
+          "date": "2025-01-30"
+        }
+      ]
+    },
+    {
+      "id": "anniversary",
+      "name": "Anniversary",
+      "type": "milestone",
+      "trigger": "It is a year since the reader joined",
+      "timing": "Yearly",
+      "basis": "inferred",
+      "subject": "A play on the word anniversary",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "image", "height": 220, "inset": true},
+        {"block": "heading", "size": 47, "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/its-your-duoversary",
+          "date": "2024-05-13"
+        }
+      ]
+    },
+    {
+      "id": "year-in-review",
+      "name": "Year in review",
+      "type": "year-in-review",
+      "trigger": "The year is ending",
+      "timing": "Early December",
+      "basis": "stated",
+      "subject": "Your Year in Review is ready",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "image", "height": 386, "note": "the results as a picture"},
+        {"block": "heading", "size": 25, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-year-in-review-is-ready",
+          "date": "2025-12-10"
+        }
+      ]
+    },
+    {
+      "id": "new-follower",
+      "name": "New follower",
+      "type": "new-follower",
+      "trigger": "Someone follows the reader",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "{person} is now following you",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "avatar"},
+        {"block": "heading", "align": "center"},
+        {"block": "stats", "count": 2},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/smiles-davis-is-now-following-you",
+          "date": "2022-08-29"
+        }
+      ]
+    },
+    {
+      "id": "leaked-password",
+      "name": "Password found elsewhere",
+      "type": "security-alert",
+      "trigger": "A password shows up in a leak from another site",
+      "timing": "When the leak is found",
+      "basis": "observed",
+      "sources": [{"kind": "received", "date": "2026"}]
+    }
+  ]
+}

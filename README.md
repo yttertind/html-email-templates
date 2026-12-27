@@ -1,8 +1,19 @@
-# HTML email templates
+# HTML email templates, and what emails brands send
 
-24 free HTML email templates for sign-in codes, receipts, orders, newsletters and launches. Each one is a single HTML file with a plain text version beside it. There is no build step, no framework and no picture to host.
+- **[24 free HTML email templates](#use-one)** for sign-in codes, receipts, orders, newsletters and launches. Each one is a single HTML file with a plain text version beside it. There is no build step, no framework and no picture to host. [See them in the browser](https://htmlviewercat.dev/email-templates).
+- **[221 emails from 37 brands](brands/README.md)**, described as facts: which emails Netflix, Airbnb, Uber, Apple, GitHub and others send, when they send them, and how they look.
 
-[See all of them in the browser](https://htmlviewercat.dev/email-templates)
+Using a coding agent? Point it at [`AGENTS.md`](AGENTS.md).
+
+## What brands send
+
+<table><tr><td valign="top" width="170"><a href="brands/netflix.md"><img src="brands/sketches/netflix/new-device.svg" width="150" alt="Sketch: Netflix"></a><br>Netflix</td><td valign="top" width="170"><a href="brands/airbnb.md"><img src="brands/sketches/airbnb/welcome.svg" width="150" alt="Sketch: Airbnb"></a><br>Airbnb</td><td valign="top" width="170"><a href="brands/uber.md"><img src="brands/sketches/uber/trip-receipt.svg" width="150" alt="Sketch: Uber"></a><br>Uber</td><td valign="top" width="170"><a href="brands/github.md"><img src="brands/sketches/github/passkey-added.svg" width="150" alt="Sketch: GitHub"></a><br>GitHub</td><td valign="top" width="170"><a href="brands/spotify.md"><img src="brands/sketches/spotify/playlists.svg" width="150" alt="Sketch: Spotify"></a><br>Spotify</td></tr></table>
+
+These are sketches in the brands' own colors and measures, without their logos, pictures or words. Each brand has a page and a JSON file with the trigger, the timing, the subject, the order of the parts, and the colors, type and buttons.
+
+- [By kind of email](brands/by-type.md): 49 kinds, with who sends them and when
+- [By brand](brands/README.md): [Airbnb](brands/airbnb.md), [Amazon](brands/amazon.md), [Apple](brands/apple.md), [Asana](brands/asana.md), [Booking.com](brands/booking-com.md), [Delta Air Lines](brands/delta.md), [Discord](brands/discord.md), [DoorDash](brands/doordash.md), [Dropbox](brands/dropbox.md), [Duolingo](brands/duolingo.md), [Etsy](brands/etsy.md), [Eventbrite](brands/eventbrite.md), [Figma](brands/figma.md), [GitHub](brands/github.md), [Google](brands/google.md), [Headspace](brands/headspace.md), [Instacart](brands/instacart.md), [Linear](brands/linear.md), [LinkedIn](brands/linkedin.md), [Loom](brands/loom.md), [Lyft](brands/lyft.md), [Medium](brands/medium.md), [Netflix](brands/netflix.md), [Nike](brands/nike.md), [Notion](brands/notion.md), [PayPal](brands/paypal.md), [Pinterest](brands/pinterest.md), [Shopify](brands/shopify.md), [Slack](brands/slack.md), [Spotify](brands/spotify.md), [Starbucks](brands/starbucks.md), [Strava](brands/strava.md), [Stripe](brands/stripe.md), [Substack](brands/substack.md), [Uber](brands/uber.md), [Venmo](brands/venmo.md), [Vercel](brands/vercel.md)
+- [For code](brands/index.json): every email on one line
 
 ## Use one
 
@@ -71,6 +82,6 @@
 
 ## License
 
-[MIT](LICENSE). Use them in your own and your customers' work. Keep the license text that stands at the end of each HTML file.
+[MIT](LICENSE). We are not connected to any of the brands in the catalogue. Use them in your own and your customers' work. Keep the license text that stands at the end of each HTML file.
 
 Made by [HTML Viewer Cat](https://htmlviewercat.dev), a [free HTML viewer](https://github.com/yttertind/html-viewer-cat) that opens any page or email you paste.

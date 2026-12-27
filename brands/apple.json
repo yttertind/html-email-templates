@@ -1,0 +1,227 @@
+{
+  "id": "apple",
+  "name": "Apple",
+  "kind": "Devices, apps and subscriptions",
+  "site": "https://www.apple.com",
+  "style": {
+    "width": 660,
+    "page": "#f5f5f7",
+    "surface": "#ffffff",
+    "text": "#1d1d1f",
+    "muted": "#6e6e73",
+    "accent": "#0066cc",
+    "font": {"brand": "SF Pro", "fallback": "-apple-system, system-ui, Helvetica, Arial, sans-serif"},
+    "heading": {"size": 48, "line": 52, "weight": 600, "color": "#1d1d1f", "align": "center"},
+    "body": {"size": 18, "color": "#1d1d1f"},
+    "button": {"background": "#0066cc", "color": "#ffffff", "radius": 980},
+    "logo": "The name of the product as a picture, 130 to 150 wide, centered or at the top left with the app icon at the right.",
+    "images": "One very large picture for each message, up to 736 by 480.",
+    "dark": "Launches of watches and headsets are black with white words."
+  },
+  "signature": [
+    "One product fills the first screen, and the headline has three to six words.",
+    "Everything is centered and headlines sit tight, 48 to 56 pixels at weight 600.",
+    "Links are blue words with a small arrow, or a blue pill.",
+    "Small print at 12 pixels in gray (#6e6e73) takes up a third of the email."
+  ],
+  "emails": [
+    {
+      "id": "watch-launch",
+      "name": "New watch",
+      "type": "product-launch",
+      "trigger": "A new product can be bought",
+      "timing": "Launch day",
+      "basis": "inferred",
+      "subject": "Introducing {product}",
+      "layout": [
+        {"block": "section", "background": "#000000"},
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "image", "height": 454, "note": "the product"},
+        {"block": "list", "count": 3},
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "image", "height": 380},
+        {"block": "footer"}
+      ],
+      "style": {"page": "#000000", "surface": "#000000", "text": "#f5f5f7", "buttonBackground": "#0071e3"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/introducing-apple-watch-series-9-and-apple-watch-ultra-2",
+          "date": "2023-11-17"
+        }
+      ]
+    },
+    {
+      "id": "event-recap",
+      "name": "What we announced",
+      "type": "product-launch",
+      "trigger": "An Apple event is over",
+      "timing": "The day after",
+      "basis": "inferred",
+      "subject": "A recap of everything we announced at the Apple Event",
+      "layout": [
+        {"block": "image", "height": 483},
+        {"block": "heading", "size": 28, "align": "center"},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "section", "background": "#f5f5f7"},
+        {"block": "image", "height": 405, "note": "first product"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "image", "height": 405, "note": "second product"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/heres-a-recap-of-everything-we-announced-at-the-apple-event",
+          "date": "2022-09-22"
+        }
+      ]
+    },
+    {
+      "id": "pre-order",
+      "name": "Get ready to order",
+      "type": "product-launch",
+      "trigger": "An order window opens soon",
+      "timing": "Five days before",
+      "basis": "stated",
+      "subject": "Prepare for {product}, pre-order on {date}",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "size": 56, "align": "center"},
+        {"block": "image", "height": 384},
+        {"block": "heading", "size": 21, "align": "center"},
+        {"block": "list", "count": 3, "note": "three steps, each with an icon"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/prepare-for-apple-vision-pro-pre-order-on-january-19",
+          "date": "2024-01-14"
+        }
+      ]
+    },
+    {
+      "id": "new-in-plan",
+      "name": "New in your plan",
+      "type": "feature-announcement",
+      "trigger": "Something new is part of a plan the reader pays for",
+      "timing": "Once",
+      "basis": "inferred",
+      "subject": "Now included in your subscription: {app}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "image", "height": 414},
+        {"block": "avatar", "note": "app icon"},
+        {"block": "heading", "size": 36, "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "heading", "size": 28, "align": "center"},
+        {"block": "grid", "columns": 2, "rows": 2},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/now-included-in-your-icloud-subscription-apple-invites",
+          "date": "2025-02-20"
+        }
+      ]
+    },
+    {
+      "id": "news-welcome",
+      "name": "Welcome to an app",
+      "type": "onboarding",
+      "trigger": "Someone starts to use Apple News",
+      "timing": "In the first days",
+      "basis": "inferred",
+      "subject": "Welcome to {app}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "image", "height": 414},
+        {"block": "heading", "size": 40, "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "image", "height": 336, "inset": true},
+        {"block": "heading", "size": 20, "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "image", "height": 336, "inset": true},
+        {"block": "heading", "size": 20, "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/apple-news-welcome-onboarding",
+          "date": "2026-10-27"
+        }
+      ]
+    },
+    {
+      "id": "arcade-trial",
+      "name": "Free months",
+      "type": "promotional-offer",
+      "trigger": "Someone buys a device that comes with a trial",
+      "timing": "After the purchase",
+      "basis": "inferred",
+      "subject": "You just got 3 months of {service} for free",
+      "layout": [
+        {"block": "logo"},
+        {"block": "image", "height": 480},
+        {"block": "heading", "size": 40, "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "text", "count": 3, "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/you-just-got-3-months-of-apple-arcade-for-free",
+          "date": "2022-08-29"
+        }
+      ]
+    },
+    {
+      "id": "membership-ends",
+      "name": "Subscription ends",
+      "type": "subscription-renewal",
+      "trigger": "A plan will not renew",
+      "timing": "Before the last day",
+      "basis": "inferred",
+      "subject": "Your {service} membership",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "size": 20, "align": "center"},
+        {"block": "text", "count": 4, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-apple-music-membership",
+          "date": "2016-02-01"
+        }
+      ]
+    },
+    {
+      "id": "price-change",
+      "name": "Price goes up",
+      "type": "price-change",
+      "trigger": "The price of an app subscription rises",
+      "timing": "Before the new price starts, together with a push message. Larger rises need a yes",
+      "basis": "documented",
+      "sources": [{"kind": "help page", "url": "https://support.apple.com/en-us/109501", "date": "2026-12-27"}]
+    }
+  ]
+}

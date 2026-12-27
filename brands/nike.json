@@ -1,0 +1,155 @@
+{
+  "id": "nike",
+  "name": "Nike",
+  "kind": "Sports clothes",
+  "site": "https://www.nike.com",
+  "style": {
+    "width": 648,
+    "page": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#111111",
+    "muted": "#6d6d6d",
+    "accent": "#111111",
+    "font": {"brand": "Nike TG", "fallback": "Helvetica, Arial, sans-serif"},
+    "heading": {"size": 28, "line": 34, "weight": 700, "color": "#111111", "align": "center"},
+    "body": {"size": 14, "line": 26, "color": "#6d6d6d"},
+    "button": {"background": "#111111", "color": "#ffffff", "radius": 500, "height": 43},
+    "logo": "The mark, centered or left, in black.",
+    "images": "The product alone on light gray, 280 pixels square."
+  },
+  "signature": [
+    "Black on white with one black pill of 130 by 43.",
+    "Order emails show the shoe large, because it is what the reader waits for.",
+    "A bar with steps at the very top says where the parcel is.",
+    "Campaigns use heavy capitals at 60 pixels."
+  ],
+  "emails": [
+    {
+      "id": "dispatched",
+      "name": "Order sent",
+      "type": "shipping-notification",
+      "trigger": "The parcel leaves",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Order dispatched",
+      "layout": [
+        {"block": "progress", "note": "where the parcel is"},
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "text", "count": 3, "note": "address"},
+        {"block": "image", "height": 280, "inset": true, "note": "the shoe"},
+        {"block": "rows", "count": 3},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/order-dispatched-nikecom-rge00506500",
+          "date": "2020-05-19"
+        }
+      ]
+    },
+    {
+      "id": "arrived",
+      "name": "Order arrived",
+      "type": "delivered",
+      "trigger": "The parcel is delivered",
+      "timing": "The same day",
+      "basis": "inferred",
+      "subject": "Your order has arrived",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "image", "height": 280, "inset": true},
+        {"block": "heading", "size": 20, "align": "center"},
+        {"block": "grid", "columns": 2, "rows": 2, "note": "things that go with it"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-order-has-arrived-c00573166942",
+          "date": "2021-05-18"
+        }
+      ]
+    },
+    {
+      "id": "delivery-survey",
+      "name": "How was the delivery",
+      "type": "review-request",
+      "trigger": "The parcel is delivered",
+      "timing": "Soon after",
+      "basis": "inferred",
+      "subject": "Delivery confirmed",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 24},
+        {"block": "text", "count": 2},
+        {"block": "button", "align": "left"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/delivery-confirmed",
+          "date": "2023-11-13"
+        }
+      ]
+    },
+    {
+      "id": "cart",
+      "name": "Left in the cart",
+      "type": "abandoned-cart",
+      "trigger": "Goods were left in the cart",
+      "timing": "Not known",
+      "basis": "inferred",
+      "subject": "Good stuff is in your cart",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "size": 24, "align": "center"},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "grid", "columns": 2, "rows": 1, "note": "photo, name, price"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/good-stuff-is-in-your-cart",
+          "date": "2021-04-29"
+        }
+      ]
+    },
+    {
+      "id": "birthday",
+      "name": "Birthday month",
+      "type": "reward",
+      "trigger": "The reader has a birthday this month",
+      "timing": "The first of the month",
+      "basis": "inferred",
+      "subject": "It is your birthday month",
+      "layout": [
+        {"block": "section", "background": "#e9f0d1"},
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "size": 60, "align": "center"},
+        {"block": "image", "height": 400},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "code"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "style": {"page": "#e9f0d1", "surface": "#e9f0d1", "text": "#ed6b2d"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/lucky-you-its-your-birthday-month",
+          "date": "2018-01-16"
+        }
+      ]
+    }
+  ]
+}
