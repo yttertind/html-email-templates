@@ -2,6 +2,8 @@
 
 Music streaming. 12 emails described. The same facts for code: [`spotify.json`](spotify.json).
 
+<table><tr><td valign="top" width="170"><a href="#confirm-your-account"><img src="sketches/spotify/confirm.svg" width="150" alt="Sketch: Confirm your account"></a><br>Confirm your account</td><td valign="top" width="170"><a href="#log-in-without-a-password"><img src="sketches/spotify/login-link.svg" width="150" alt="Sketch: Log in without a password"></a><br>Log in without a password</td><td valign="top" width="170"><a href="#login-code"><img src="sketches/spotify/login-code.svg" width="150" alt="Sketch: Login code"></a><br>Login code</td><td valign="top" width="170"><a href="#new-login"><img src="sketches/spotify/new-login.svg" width="150" alt="Sketch: New login"></a><br>New login</td><td valign="top" width="170"><a href="#order-confirmation"><img src="sketches/spotify/order.svg" width="150" alt="Sketch: Order confirmation"></a><br>Order confirmation</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Confirm your account](#confirm-your-account) | Someone signs up with an email address | At once | Our guess |

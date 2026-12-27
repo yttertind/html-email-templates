@@ -2,6 +2,8 @@
 
 Online shops for businesses. 8 emails described. The same facts for code: [`shopify.json`](shopify.json).
 
+<table><tr><td valign="top" width="170"><a href="#your-shop-is-ready"><img src="sketches/shopify/trial-start.svg" width="150" alt="Sketch: Your shop is ready"></a><br>Your shop is ready</td><td valign="top" width="170"><a href="#trial-is-over"><img src="sketches/shopify/trial-extend.svg" width="150" alt="Sketch: Trial is over"></a><br>Trial is over</td><td valign="top" width="170"><a href="#after-you-open"><img src="sketches/shopify/after-launch.svg" width="150" alt="Sketch: After you open"></a><br>After you open</td><td valign="top" width="170"><a href="#start-your-business"><img src="sketches/shopify/build-business.svg" width="150" alt="Sketch: Start your business"></a><br>Start your business</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Your shop is ready](#your-shop-is-ready) | Someone starts a trial | Right after signing up | Our guess |

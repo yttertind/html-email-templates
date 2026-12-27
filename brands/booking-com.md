@@ -2,6 +2,8 @@
 
 Hotels and travel. 3 emails described. The same facts for code: [`booking-com.json`](booking-com.json).
 
+<table><tr><td valign="top" width="170"><a href="#last-chance-of-a-sale"><img src="sketches/booking-com/sale.svg" width="150" alt="Sketch: Last chance of a sale"></a><br>Last chance of a sale</td><td valign="top" width="170"><a href="#your-next-trip"><img src="sketches/booking-com/next-trip.svg" width="150" alt="Sketch: Your next trip"></a><br>Your next trip</td><td valign="top" width="170"><a href="#city-guides"><img src="sketches/booking-com/city-guides.svg" width="150" alt="Sketch: City guides"></a><br>City guides</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Last chance of a sale](#last-chance-of-a-sale) | A sale is about to end | On the last days | The email says so |

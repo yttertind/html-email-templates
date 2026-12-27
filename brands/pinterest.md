@@ -2,6 +2,8 @@
 
 Pictures and ideas. 2 emails described. The same facts for code: [`pinterest.json`](pinterest.json).
 
+<table><tr><td valign="top" width="170"><a href="#new-pictures-for-a-board"><img src="sketches/pinterest/new-pins.svg" width="150" alt="Sketch: New pictures for a board"></a><br>New pictures for a board</td><td valign="top" width="170"><a href="#people-to-follow"><img src="sketches/pinterest/creators.svg" width="150" alt="Sketch: People to follow"></a><br>People to follow</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [New pictures for a board](#new-pictures-for-a-board) | The reader has a board | Weekly | Our guess |

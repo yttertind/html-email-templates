@@ -2,6 +2,8 @@
 
 Notes and documents. 5 emails described. The same facts for code: [`notion.json`](notion.json).
 
+<table><tr><td valign="top" width="170"><a href="#your-first-week"><img src="sketches/notion/week-one.svg" width="150" alt="Sketch: Your first week"></a><br>Your first week</td><td valign="top" width="170"><a href="#invited-to-a-page"><img src="sketches/notion/invite.svg" width="150" alt="Sketch: Invited to a page"></a><br>Invited to a page</td><td valign="top" width="170"><a href="#new-product"><img src="sketches/notion/launch.svg" width="150" alt="Sketch: New product"></a><br>New product</td><td valign="top" width="170"><a href="#for-developers"><img src="sketches/notion/developer.svg" width="150" alt="Sketch: For developers"></a><br>For developers</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Your first week](#your-first-week) | A week has passed since sign-up | After 7 days | The email says so |

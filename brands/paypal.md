@@ -2,6 +2,8 @@
 
 Payments. 4 emails described. The same facts for code: [`paypal.json`](paypal.json).
 
+<table><tr><td valign="top" width="170"><a href="#receipt-for-a-payment"><img src="sketches/paypal/receipt.svg" width="150" alt="Sketch: Receipt for a payment"></a><br>Receipt for a payment</td><td valign="top" width="170"><a href="#money-in-your-account"><img src="sketches/paypal/money-waiting.svg" width="150" alt="Sketch: Money in your account"></a><br>Money in your account</td><td valign="top" width="170"><a href="#monthly-statement"><img src="sketches/paypal/statement.svg" width="150" alt="Sketch: Monthly statement"></a><br>Monthly statement</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Receipt for a payment](#receipt-for-a-payment) | A payment goes through | At once | Our guess |

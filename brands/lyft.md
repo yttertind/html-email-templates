@@ -2,6 +2,8 @@
 
 Rides. 5 emails described. The same facts for code: [`lyft.json`](lyft.json).
 
+<table><tr><td valign="top" width="170"><a href="#ride-receipts-of-the-day"><img src="sketches/lyft/receipt.svg" width="150" alt="Sketch: Ride receipts of the day"></a><br>Ride receipts of the day</td><td valign="top" width="170"><a href="#ride-pass-bought"><img src="sketches/lyft/pass.svg" width="150" alt="Sketch: Ride pass bought"></a><br>Ride pass bought</td><td valign="top" width="170"><a href="#card-about-to-expire"><img src="sketches/lyft/card-expires.svg" width="150" alt="Sketch: Card about to expire"></a><br>Card about to expire</td><td valign="top" width="170"><a href="#your-month"><img src="sketches/lyft/monthly.svg" width="150" alt="Sketch: Your month"></a><br>Your month</td><td valign="top" width="170"><a href="#confirm-work-address"><img src="sketches/lyft/work-email.svg" width="150" alt="Sketch: Confirm work address"></a><br>Confirm work address</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Ride receipts of the day](#ride-receipts-of-the-day) | The rides of the day are over | Once, with all rides of the day | The email says so |

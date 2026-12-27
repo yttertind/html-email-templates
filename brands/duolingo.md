@@ -2,6 +2,8 @@
 
 Language learning. 10 emails described. The same facts for code: [`duolingo.json`](duolingo.json).
 
+<table><tr><td valign="top" width="170"><a href="#welcome-with-a-tip"><img src="sketches/duolingo/welcome.svg" width="150" alt="Sketch: Welcome with a tip"></a><br>Welcome with a tip</td><td valign="top" width="170"><a href="#welcome-to-the-paid-plan"><img src="sketches/duolingo/super-welcome.svg" width="150" alt="Sketch: Welcome to the paid plan"></a><br>Welcome to the paid plan</td><td valign="top" width="170"><a href="#weekly-report"><img src="sketches/duolingo/weekly-report.svg" width="150" alt="Sketch: Weekly report"></a><br>Weekly report</td><td valign="top" width="170"><a href="#reminders-stop"><img src="sketches/duolingo/reminders-stop.svg" width="150" alt="Sketch: Reminders stop"></a><br>Reminders stop</td><td valign="top" width="170"><a href="#you-made-the-owl-sad"><img src="sketches/duolingo/sad-owl.svg" width="150" alt="Sketch: You made the owl sad"></a><br>You made the owl sad</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Welcome with a tip](#welcome-with-a-tip) | Someone starts to learn | In the first days | Our guess |

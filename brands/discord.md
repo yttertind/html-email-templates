@@ -2,6 +2,8 @@
 
 Chat for communities. 2 emails described. The same facts for code: [`discord.json`](discord.json).
 
+<table><tr><td valign="top" width="170"><a href="#welcome"><img src="sketches/discord/welcome.svg" width="150" alt="Sketch: Welcome"></a><br>Welcome</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Welcome](#welcome) | Someone makes an account | Right after signing up | Our guess |

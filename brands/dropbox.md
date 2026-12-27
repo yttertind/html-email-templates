@@ -2,6 +2,8 @@
 
 File storage. 5 emails described. The same facts for code: [`dropbox.json`](dropbox.json).
 
+<table><tr><td valign="top" width="170"><a href="#payment-received"><img src="sketches/dropbox/payment.svg" width="150" alt="Sketch: Payment received"></a><br>Payment received</td><td valign="top" width="170"><a href="#comments-on-a-file"><img src="sketches/dropbox/comment.svg" width="150" alt="Sketch: Comments on a file"></a><br>Comments on a file</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Payment received](#payment-received) | A plan is paid | Right after paying | Our guess |

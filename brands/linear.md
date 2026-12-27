@@ -2,6 +2,8 @@
 
 Issue tracker. 2 emails described. The same facts for code: [`linear.json`](linear.json).
 
+<table><tr><td valign="top" width="170"><a href="#welcome"><img src="sketches/linear/welcome.svg" width="150" alt="Sketch: Welcome"></a><br>Welcome</td><td valign="top" width="170"><a href="#unread-notifications"><img src="sketches/linear/digest.svg" width="150" alt="Sketch: Unread notifications"></a><br>Unread notifications</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Welcome](#welcome) | Someone makes a workspace | Right after signing up | Our guess |

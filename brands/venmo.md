@@ -2,6 +2,8 @@
 
 Payments between friends. 1 email described. The same facts for code: [`venmo.json`](venmo.json).
 
+<table><tr><td valign="top" width="170"><a href="#transfer-to-the-bank"><img src="sketches/venmo/bank-transfer.svg" width="150" alt="Sketch: Transfer to the bank"></a><br>Transfer to the bank</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Transfer to the bank](#transfer-to-the-bank) | Someone moves money to a bank account | At once | Our guess |

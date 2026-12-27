@@ -2,6 +2,8 @@
 
 Online shop. 4 emails described. The same facts for code: [`amazon.json`](amazon.json).
 
+<table><tr><td valign="top" width="170"><a href="#order-confirmation"><img src="sketches/amazon/order.svg" width="150" alt="Sketch: Order confirmation"></a><br>Order confirmation</td><td valign="top" width="170"><a href="#gift-card"><img src="sketches/amazon/gift-card.svg" width="150" alt="Sketch: Gift card"></a><br>Gift card</td><td valign="top" width="170"><a href="#your-gift-was-opened-or-delivered"><img src="sketches/amazon/gift-delivered.svg" width="150" alt="Sketch: Your gift was opened or delivered"></a><br>Your gift was opened or delivered</td><td valign="top" width="170"><a href="#prime-renews-soon"><img src="sketches/amazon/prime-renews.svg" width="150" alt="Sketch: Prime renews soon"></a><br>Prime renews soon</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Order confirmation](#order-confirmation) | An order is placed | At once | Our guess |

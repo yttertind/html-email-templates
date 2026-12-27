@@ -2,6 +2,8 @@
 
 Coffee shops. 2 emails described. The same facts for code: [`starbucks.json`](starbucks.json).
 
+<table><tr><td valign="top" width="170"><a href="#how-the-stars-work"><img src="sketches/starbucks/stars.svg" width="150" alt="Sketch: How the stars work"></a><br>How the stars work</td><td valign="top" width="170"><a href="#summer-game"><img src="sketches/starbucks/game.svg" width="150" alt="Sketch: Summer game"></a><br>Summer game</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [How the stars work](#how-the-stars-work) | Someone joins the club | In the first days | Our guess |

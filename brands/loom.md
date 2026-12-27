@@ -2,6 +2,8 @@
 
 Video messages. 5 emails described. The same facts for code: [`loom.json`](loom.json).
 
+<table><tr><td valign="top" width="170"><a href="#reminder-of-an-invitation"><img src="sketches/loom/invite-reminder.svg" width="150" alt="Sketch: Reminder of an invitation"></a><br>Reminder of an invitation</td><td valign="top" width="170"><a href="#your-video-was-watched"><img src="sketches/loom/first-view.svg" width="150" alt="Sketch: Your video was watched"></a><br>Your video was watched</td><td valign="top" width="170"><a href="#welcome"><img src="sketches/loom/welcome.svg" width="150" alt="Sketch: Welcome"></a><br>Welcome</td><td valign="top" width="170"><a href="#monthly-review"><img src="sketches/loom/monthly.svg" width="150" alt="Sketch: Monthly review"></a><br>Monthly review</td><td valign="top" width="170"><a href="#year-in-review"><img src="sketches/loom/year.svg" width="150" alt="Sketch: Year in review"></a><br>Year in review</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Reminder of an invitation](#reminder-of-an-invitation) | An invitation has not been answered | Days after the first | The email says so |

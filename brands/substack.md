@@ -2,6 +2,8 @@
 
 Newsletters by writers. 1 email described. The same facts for code: [`substack.json`](substack.json).
 
+<table><tr><td valign="top" width="170"><a href="#your-reading-this-summer"><img src="sketches/substack/season-review.svg" width="150" alt="Sketch: Your reading this summer"></a><br>Your reading this summer</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Your reading this summer](#your-reading-this-summer) | A season is over | September | The email says so |

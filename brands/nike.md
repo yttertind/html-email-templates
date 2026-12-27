@@ -2,6 +2,8 @@
 
 Sports clothes. 5 emails described. The same facts for code: [`nike.json`](nike.json).
 
+<table><tr><td valign="top" width="170"><a href="#order-sent"><img src="sketches/nike/dispatched.svg" width="150" alt="Sketch: Order sent"></a><br>Order sent</td><td valign="top" width="170"><a href="#order-arrived"><img src="sketches/nike/arrived.svg" width="150" alt="Sketch: Order arrived"></a><br>Order arrived</td><td valign="top" width="170"><a href="#how-was-the-delivery"><img src="sketches/nike/delivery-survey.svg" width="150" alt="Sketch: How was the delivery"></a><br>How was the delivery</td><td valign="top" width="170"><a href="#left-in-the-cart"><img src="sketches/nike/cart.svg" width="150" alt="Sketch: Left in the cart"></a><br>Left in the cart</td><td valign="top" width="170"><a href="#birthday-month"><img src="sketches/nike/birthday.svg" width="150" alt="Sketch: Birthday month"></a><br>Birthday month</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Order sent](#order-sent) | The parcel leaves | At once | Our guess |

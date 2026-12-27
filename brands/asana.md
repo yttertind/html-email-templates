@@ -2,6 +2,8 @@
 
 Work management. 2 emails described. The same facts for code: [`asana.json`](asana.json).
 
+<table><tr><td valign="top" width="170"><a href="#invited-to-a-team"><img src="sketches/asana/invite.svg" width="150" alt="Sketch: Invited to a team"></a><br>Invited to a team</td><td valign="top" width="170"><a href="#welcome-to-the-trial"><img src="sketches/asana/trial-welcome.svg" width="150" alt="Sketch: Welcome to the trial"></a><br>Welcome to the trial</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Invited to a team](#invited-to-a-team) | Someone invites a colleague | At once | Our guess |

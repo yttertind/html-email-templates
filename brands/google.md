@@ -2,6 +2,8 @@
 
 Accounts and services. 5 emails described. The same facts for code: [`google.json`](google.json).
 
+<table><tr><td valign="top" width="170"><a href="#new-sign-in"><img src="sketches/google/security-alert.svg" width="150" alt="Sketch: New sign-in"></a><br>New sign-in</td><td valign="top" width="170"><a href="#you-shared-data-with-a-site"><img src="sketches/google/data-sharing.svg" width="150" alt="Sketch: You shared data with a site"></a><br>You shared data with a site</td><td valign="top" width="170"><a href="#new-card"><img src="sketches/google/card-added.svg" width="150" alt="Sketch: New card"></a><br>New card</td><td valign="top" width="170"><a href="#year-in-review"><img src="sketches/google/one-year.svg" width="150" alt="Sketch: Year in review"></a><br>Year in review</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [New sign-in](#new-sign-in) | Someone signs in on a new device | At once, with a copy to the recovery address | Emails received |

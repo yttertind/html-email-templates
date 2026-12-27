@@ -2,6 +2,8 @@
 
 Event tickets. 4 emails described. The same facts for code: [`eventbrite.json`](eventbrite.json).
 
+<table><tr><td valign="top" width="170"><a href="#verify-your-address"><img src="sketches/eventbrite/verify.svg" width="150" alt="Sketch: Verify your address"></a><br>Verify your address</td><td valign="top" width="170"><a href="#your-tickets"><img src="sketches/eventbrite/tickets.svg" width="150" alt="Sketch: Your tickets"></a><br>Your tickets</td><td valign="top" width="170"><a href="#get-your-tickets"><img src="sketches/eventbrite/coming-up.svg" width="150" alt="Sketch: Get your tickets"></a><br>Get your tickets</td><td valign="top" width="170"><a href="#how-was-it"><img src="sketches/eventbrite/rate.svg" width="150" alt="Sketch: How was it"></a><br>How was it</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Verify your address](#verify-your-address) | Someone makes an account | At once | Our guess |

@@ -2,6 +2,8 @@
 
 Reading and writing. 5 emails described. The same facts for code: [`medium.json`](medium.json).
 
+<table><tr><td valign="top" width="170"><a href="#sign-in-link"><img src="sketches/medium/sign-in.svg" width="150" alt="Sketch: Sign-in link"></a><br>Sign-in link</td><td valign="top" width="170"><a href="#login-code"><img src="sketches/medium/login-code.svg" width="150" alt="Sketch: Login code"></a><br>Login code</td><td valign="top" width="170"><a href="#digest"><img src="sketches/medium/digest.svg" width="150" alt="Sketch: Digest"></a><br>Digest</td><td valign="top" width="170"><a href="#how-to-find-good-stories"><img src="sketches/medium/best-stories.svg" width="150" alt="Sketch: How to find good stories"></a><br>How to find good stories</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Sign-in link](#sign-in-link) | Someone asks to sign in | At once | Our guess |

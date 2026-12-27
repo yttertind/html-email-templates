@@ -2,6 +2,8 @@
 
 Devices, apps and subscriptions. 8 emails described. The same facts for code: [`apple.json`](apple.json).
 
+<table><tr><td valign="top" width="170"><a href="#new-watch"><img src="sketches/apple/watch-launch.svg" width="150" alt="Sketch: New watch"></a><br>New watch</td><td valign="top" width="170"><a href="#what-we-announced"><img src="sketches/apple/event-recap.svg" width="150" alt="Sketch: What we announced"></a><br>What we announced</td><td valign="top" width="170"><a href="#get-ready-to-order"><img src="sketches/apple/pre-order.svg" width="150" alt="Sketch: Get ready to order"></a><br>Get ready to order</td><td valign="top" width="170"><a href="#new-in-your-plan"><img src="sketches/apple/new-in-plan.svg" width="150" alt="Sketch: New in your plan"></a><br>New in your plan</td><td valign="top" width="170"><a href="#welcome-to-an-app"><img src="sketches/apple/news-welcome.svg" width="150" alt="Sketch: Welcome to an app"></a><br>Welcome to an app</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [New watch](#new-watch) | A new product can be bought | Launch day | Our guess |

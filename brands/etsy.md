@@ -2,6 +2,8 @@
 
 Handmade things. 3 emails described. The same facts for code: [`etsy.json`](etsy.json).
 
+<table><tr><td valign="top" width="170"><a href="#coupon-from-a-shop"><img src="sketches/etsy/coupon.svg" width="150" alt="Sketch: Coupon from a shop"></a><br>Coupon from a shop</td><td valign="top" width="170"><a href="#review-what-you-bought"><img src="sketches/etsy/review.svg" width="150" alt="Sketch: Review what you bought"></a><br>Review what you bought</td><td valign="top" width="170"><a href="#theme-collection"><img src="sketches/etsy/collection.svg" width="150" alt="Sketch: Theme collection"></a><br>Theme collection</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Coupon from a shop](#coupon-from-a-shop) | The reader looked at a shop or saved a thing | Again before the code ends | Our guess |

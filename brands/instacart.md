@@ -2,6 +2,8 @@
 
 Groceries delivered. 2 emails described. The same facts for code: [`instacart.json`](instacart.json).
 
+<table><tr><td valign="top" width="170"><a href="#order-confirmed"><img src="sketches/instacart/confirmed.svg" width="150" alt="Sketch: Order confirmed"></a><br>Order confirmed</td><td valign="top" width="170"><a href="#receipt-after-delivery"><img src="sketches/instacart/receipt.svg" width="150" alt="Sketch: Receipt after delivery"></a><br>Receipt after delivery</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Order confirmed](#order-confirmed) | An order is placed | At once | Our guess |

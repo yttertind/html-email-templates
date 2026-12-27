@@ -2,6 +2,8 @@
 
 Training diary. 11 emails described. The same facts for code: [`strava.json`](strava.json).
 
+<table><tr><td valign="top" width="170"><a href="#welcome"><img src="sketches/strava/welcome.svg" width="150" alt="Sketch: Welcome"></a><br>Welcome</td><td valign="top" width="170"><a href="#new-follower"><img src="sketches/strava/new-follower.svg" width="150" alt="Sketch: New follower"></a><br>New follower</td><td valign="top" width="170"><a href="#a-friend-joined"><img src="sketches/strava/friend-joined.svg" width="150" alt="Sketch: A friend joined"></a><br>A friend joined</td><td valign="top" width="170"><a href="#new-comment"><img src="sketches/strava/comment.svg" width="150" alt="Sketch: New comment"></a><br>New comment</td><td valign="top" width="170"><a href="#monthly-numbers"><img src="sketches/strava/monthly-recap.svg" width="150" alt="Sketch: Monthly numbers"></a><br>Monthly numbers</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Welcome](#welcome) | Someone makes an account | Right after signing up | Our guess |

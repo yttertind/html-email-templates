@@ -2,6 +2,8 @@
 
 Rides and food delivery. 12 emails described. The same facts for code: [`uber.json`](uber.json).
 
+<table><tr><td valign="top" width="170"><a href="#trip-receipt"><img src="sketches/uber/trip-receipt.svg" width="150" alt="Sketch: Trip receipt"></a><br>Trip receipt</td><td valign="top" width="170"><a href="#food-order-receipt"><img src="sketches/uber/eats-receipt.svg" width="150" alt="Sketch: Food order receipt"></a><br>Food order receipt</td><td valign="top" width="170"><a href="#food-order-cancelled"><img src="sketches/uber/eats-cancelled.svg" width="150" alt="Sketch: Food order cancelled"></a><br>Food order cancelled</td><td valign="top" width="170"><a href="#login-code"><img src="sketches/uber/login-code.svg" width="150" alt="Sketch: Login code"></a><br>Login code</td><td valign="top" width="170"><a href="#used-on-a-new-device"><img src="sketches/uber/new-device.svg" width="150" alt="Sketch: Used on a new device"></a><br>Used on a new device</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Trip receipt](#trip-receipt) | A ride ends | Within minutes after the ride | Emails received |

@@ -2,6 +2,8 @@
 
 Film and series streaming. 12 emails described. The same facts for code: [`netflix.json`](netflix.json).
 
+<table><tr><td valign="top" width="170"><a href="#new-device-signed-in"><img src="sketches/netflix/new-device.svg" width="150" alt="Sketch: New device signed in"></a><br>New device signed in</td><td valign="top" width="170"><a href="#password-changed"><img src="sketches/netflix/password-changed.svg" width="150" alt="Sketch: Password changed"></a><br>Password changed</td><td valign="top" width="170"><a href="#welcome"><img src="sketches/netflix/welcome.svg" width="150" alt="Sketch: Welcome"></a><br>Welcome</td><td valign="top" width="170"><a href="#price-change"><img src="sketches/netflix/price-change.svg" width="150" alt="Sketch: Price change"></a><br>Price change</td><td valign="top" width="170"><a href="#membership-cancelled"><img src="sketches/netflix/cancelled.svg" width="150" alt="Sketch: Membership cancelled"></a><br>Membership cancelled</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [New device signed in](#new-device-signed-in) | Someone signs in from a device the account has not used | At once, also when it is a new person in the household | Brand's help pages |
@@ -14,7 +16,7 @@ Film and series streaming. 12 emails described. The same facts for code: [`netfl
 | [Because you watched](#because-you-watched) | The reader finishes a title and something similar exists | Not known | Our guess |
 | [New season coming](#new-season-coming) | A title the reader may like gets a release date | Weeks before the release | Our guess |
 | [What did you think](#what-did-you-think) | The reader has watched a film | Not known | Our guess |
-| [What the children watched](#what-the-children-watched) | There is a children profile in use | Weekly | The email says so |
+| [What the children watched](#what-the-children-watched) | A children's profile is in use | Weekly | The email says so |
 | [New feature](#new-feature) | Something new works for all members | Once, at the launch | Our guess |
 
 ## How they look
@@ -253,7 +255,7 @@ What makes an email look like Netflix:
 
 **Kind:** [Weekly summary](by-type.md#weekly-summary)
 
-**Sent when:** There is a children profile in use
+**Sent when:** A children's profile is in use
 
 **Timing:** Weekly<br><sub>The email itself says so</sub>
 

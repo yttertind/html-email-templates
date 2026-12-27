@@ -2,6 +2,8 @@
 
 Flights. 5 emails described. The same facts for code: [`delta.json`](delta.json).
 
+<table><tr><td valign="top" width="170"><a href="#flight-booked"><img src="sketches/delta/confirmation.svg" width="150" alt="Sketch: Flight booked"></a><br>Flight booked</td><td valign="top" width="170"><a href="#your-trip"><img src="sketches/delta/trip-details.svg" width="150" alt="Sketch: Your trip"></a><br>Your trip</td><td valign="top" width="170"><a href="#what-waits-on-board"><img src="sketches/delta/on-board.svg" width="150" alt="Sketch: What waits on board"></a><br>What waits on board</td><td valign="top" width="170"><a href="#miles-statement"><img src="sketches/delta/miles.svg" width="150" alt="Sketch: Miles statement"></a><br>Miles statement</td><td valign="top" width="170"><a href="#halfway-to-your-status"><img src="sketches/delta/status.svg" width="150" alt="Sketch: Halfway to your status"></a><br>Halfway to your status</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Flight booked](#flight-booked) | A flight is paid | At once | Our guess |

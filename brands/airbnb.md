@@ -2,6 +2,8 @@
 
 Places to stay. 13 emails described. The same facts for code: [`airbnb.json`](airbnb.json).
 
+<table><tr><td valign="top" width="170"><a href="#welcome"><img src="sketches/airbnb/welcome.svg" width="150" alt="Sketch: Welcome"></a><br>Welcome</td><td valign="top" width="170"><a href="#code-or-new-sign-in"><img src="sketches/airbnb/login-code.svg" width="150" alt="Sketch: Code or new sign-in"></a><br>Code or new sign-in</td><td valign="top" width="170"><a href="#booking-request-sent"><img src="sketches/airbnb/request-sent.svg" width="150" alt="Sketch: Booking request sent"></a><br>Booking request sent</td><td valign="top" width="170"><a href="#booking-confirmed-with-receipt"><img src="sketches/airbnb/confirmed.svg" width="150" alt="Sketch: Booking confirmed with receipt"></a><br>Booking confirmed with receipt</td><td valign="top" width="170"><a href="#pack-your-bags"><img src="sketches/airbnb/reminder.svg" width="150" alt="Sketch: Pack your bags"></a><br>Pack your bags</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Welcome](#welcome) | Someone makes an account | Right after signing up | Our guess |

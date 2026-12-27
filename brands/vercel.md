@@ -2,6 +2,8 @@
 
 Web hosting. 9 emails described. The same facts for code: [`vercel.json`](vercel.json).
 
+<table><tr><td valign="top" width="170"><a href="#get-started"><img src="sketches/vercel/activation.svg" width="150" alt="Sketch: Get started"></a><br>Get started</td><td valign="top" width="170"><a href="#weekly-usage"><img src="sketches/vercel/weekly-usage.svg" width="150" alt="Sketch: Weekly usage"></a><br>Weekly usage</td><td valign="top" width="170"><a href="#year-in-review"><img src="sketches/vercel/year.svg" width="150" alt="Sketch: Year in review"></a><br>Year in review</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Get started](#get-started) | Someone makes a free account | Right after signing up | Our guess |

@@ -2,6 +2,8 @@
 
 Design tool. 6 emails described. The same facts for code: [`figma.json`](figma.json).
 
+<table><tr><td valign="top" width="170"><a href="#welcome"><img src="sketches/figma/welcome.svg" width="150" alt="Sketch: Welcome"></a><br>Welcome</td><td valign="top" width="170"><a href="#you-joined-a-team"><img src="sketches/figma/joined-team.svg" width="150" alt="Sketch: You joined a team"></a><br>You joined a team</td><td valign="top" width="170"><a href="#release-notes"><img src="sketches/figma/release-notes.svg" width="150" alt="Sketch: Release notes"></a><br>Release notes</td><td valign="top" width="170"><a href="#conference"><img src="sketches/figma/config.svg" width="150" alt="Sketch: Conference"></a><br>Conference</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Welcome](#welcome) | Someone makes an account | Right after signing up | Our guess |

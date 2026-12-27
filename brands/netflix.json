@@ -285,7 +285,7 @@
       "id": "kids-recap",
       "name": "What the children watched",
       "type": "weekly-summary",
-      "trigger": "There is a children profile in use",
+      "trigger": "A children's profile is in use",
       "timing": "Weekly",
       "basis": "stated",
       "subject": "Weekly recap for {profile}",

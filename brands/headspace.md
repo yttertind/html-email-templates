@@ -2,6 +2,8 @@
 
 Meditation. 2 emails described. The same facts for code: [`headspace.json`](headspace.json).
 
+<table><tr><td valign="top" width="170"><a href="#welcome-to-the-paid-plan"><img src="sketches/headspace/plus-welcome.svg" width="150" alt="Sketch: Welcome to the paid plan"></a><br>Welcome to the paid plan</td><td valign="top" width="170"><a href="#fits-into-any-day"><img src="sketches/headspace/any-day.svg" width="150" alt="Sketch: Fits into any day"></a><br>Fits into any day</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Welcome to the paid plan](#welcome-to-the-paid-plan) | Someone starts a subscription | Right after paying | Our guess |

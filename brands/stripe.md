@@ -2,6 +2,8 @@
 
 Payments for businesses. 15 emails described. The same facts for code: [`stripe.json`](stripe.json).
 
+<table><tr><td valign="top" width="170"><a href="#verify-your-address"><img src="sketches/stripe/verify.svg" width="150" alt="Sketch: Verify your address"></a><br>Verify your address</td><td valign="top" width="170"><a href="#reset-your-password"><img src="sketches/stripe/reset.svg" width="150" alt="Sketch: Reset your password"></a><br>Reset your password</td><td valign="top" width="170"><a href="#confirm-your-login"><img src="sketches/stripe/confirm-login.svg" width="150" alt="Sketch: Confirm your login"></a><br>Confirm your login</td><td valign="top" width="170"><a href="#unknown-device"><img src="sketches/stripe/new-device.svg" width="150" alt="Sketch: Unknown device"></a><br>Unknown device</td><td valign="top" width="170"><a href="#address-changed"><img src="sketches/stripe/email-changed.svg" width="150" alt="Sketch: Address changed"></a><br>Address changed</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Verify your address](#verify-your-address) | A business signs up | At once | Our guess |

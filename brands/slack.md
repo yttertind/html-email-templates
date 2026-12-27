@@ -2,6 +2,8 @@
 
 Chat for teams. 6 emails described. The same facts for code: [`slack.json`](slack.json).
 
+<table><tr><td valign="top" width="170"><a href="#confirmation-code"><img src="sketches/slack/code.svg" width="150" alt="Sketch: Confirmation code"></a><br>Confirmation code</td><td valign="top" width="170"><a href="#invitation-to-a-workspace"><img src="sketches/slack/invite.svg" width="150" alt="Sketch: Invitation to a workspace"></a><br>Invitation to a workspace</td><td valign="top" width="170"><a href="#trial-ends"><img src="sketches/slack/trial-ends.svg" width="150" alt="Sketch: Trial ends"></a><br>Trial ends</td><td valign="top" width="170"><a href="#old-messages-go"><img src="sketches/slack/messages-deleted.svg" width="150" alt="Sketch: Old messages go"></a><br>Old messages go</td><td valign="top" width="170"><a href="#we-miss-you"><img src="sketches/slack/come-back.svg" width="150" alt="Sketch: We miss you"></a><br>We miss you</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Confirmation code](#confirmation-code) | Someone signs in or signs up | At once | Our guess |

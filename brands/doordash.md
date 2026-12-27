@@ -2,6 +2,8 @@
 
 Food delivery. 6 emails described. The same facts for code: [`doordash.json`](doordash.json).
 
+<table><tr><td valign="top" width="170"><a href="#order-confirmed"><img src="sketches/doordash/order-confirmed.svg" width="150" alt="Sketch: Order confirmed"></a><br>Order confirmed</td><td valign="top" width="170"><a href="#final-receipt"><img src="sketches/doordash/final-receipt.svg" width="150" alt="Sketch: Final receipt"></a><br>Final receipt</td><td valign="top" width="170"><a href="#ready-for-pickup"><img src="sketches/doordash/pickup-ready.svg" width="150" alt="Sketch: Ready for pickup"></a><br>Ready for pickup</td><td valign="top" width="170"><a href="#new-login"><img src="sketches/doordash/new-login.svg" width="150" alt="Sketch: New login"></a><br>New login</td><td valign="top" width="170"><a href="#first-order-offer"><img src="sketches/doordash/welcome-offer.svg" width="150" alt="Sketch: First order offer"></a><br>First order offer</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Order confirmed](#order-confirmed) | An order is placed | At once | Our guess |

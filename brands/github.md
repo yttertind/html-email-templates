@@ -2,6 +2,8 @@
 
 Code hosting. 14 emails described. The same facts for code: [`github.json`](github.json).
 
+<table><tr><td valign="top" width="170"><a href="#passkey-added"><img src="sketches/github/passkey-added.svg" width="150" alt="Sketch: Passkey added"></a><br>Passkey added</td><td valign="top" width="170"><a href="#app-asks-for-more"><img src="sketches/github/app-permissions.svg" width="150" alt="Sketch: App asks for more"></a><br>App asks for more</td><td valign="top" width="170"><a href="#invitation-to-an-organization"><img src="sketches/github/org-invite.svg" width="150" alt="Sketch: Invitation to an organization"></a><br>Invitation to an organization</td><td valign="top" width="170"><a href="#removed-from-an-organization"><img src="sketches/github/org-removed.svg" width="150" alt="Sketch: Removed from an organization"></a><br>Removed from an organization</td><td valign="top" width="170"><a href="#organization-deleted"><img src="sketches/github/org-deleted.svg" width="150" alt="Sketch: Organization deleted"></a><br>Organization deleted</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [Passkey added](#passkey-added) | A passkey is added to the account | At once | Emails received |

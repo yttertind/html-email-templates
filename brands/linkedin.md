@@ -2,6 +2,8 @@
 
 Work network. 5 emails described. The same facts for code: [`linkedin.json`](linkedin.json).
 
+<table><tr><td valign="top" width="170"><a href="#new-message"><img src="sketches/linkedin/message.svg" width="150" alt="Sketch: New message"></a><br>New message</td><td valign="top" width="170"><a href="#unread-messages"><img src="sketches/linkedin/messages-digest.svg" width="150" alt="Sketch: Unread messages"></a><br>Unread messages</td><td valign="top" width="170"><a href="#how-your-posts-did"><img src="sketches/linkedin/post-numbers.svg" width="150" alt="Sketch: How your posts did"></a><br>How your posts did</td><td valign="top" width="170"><a href="#new-jobs"><img src="sketches/linkedin/jobs.svg" width="150" alt="Sketch: New jobs"></a><br>New jobs</td></tr></table>
+
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
 | [New message](#new-message) | Someone writes | At once | Emails received |

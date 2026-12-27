@@ -420,7 +420,7 @@ Shows what the reader did or used this week.
 |---|---|---|---|
 | [Duolingo](duolingo.md#weekly-report) | The reader practised during the week | Weekly | Good job this week, {first name}! Your stats |
 | [LinkedIn](linkedin.md#how-your-posts-did) | The reader has posted | Weekly, on Tuesdays | Last week your posts got {n} views |
-| [Netflix](netflix.md#what-the-children-watched) | There is a children profile in use | Weekly | Weekly recap for {profile} |
+| [Netflix](netflix.md#what-the-children-watched) | A children's profile is in use | Weekly | Weekly recap for {profile} |
 | [Vercel](vercel.md#weekly-usage) | A week of use | Weekly, on the same weekday | Weekly usage summary for {team} |
 
 ## Monthly recap
