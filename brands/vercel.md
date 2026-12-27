@@ -2,7 +2,7 @@
 
 Web hosting. 9 emails described. The same facts for code: [`vercel.json`](vercel.json).
 
-<table><tr><td valign="top" width="170"><a href="#get-started"><img src="sketches/vercel/activation.svg" width="150" alt="Sketch: Get started"></a><br>Get started</td><td valign="top" width="170"><a href="#weekly-usage"><img src="sketches/vercel/weekly-usage.svg" width="150" alt="Sketch: Weekly usage"></a><br>Weekly usage</td><td valign="top" width="170"><a href="#year-in-review"><img src="sketches/vercel/year.svg" width="150" alt="Sketch: Year in review"></a><br>Year in review</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#weekly-usage"><img src="../pictures/vercel-weekly-usage.webp" width="150" alt="Picture: Weekly usage"></a><br>Weekly usage</td><td valign="top" width="170"><a href="#get-started"><img src="sketches/vercel/activation.svg" width="150" alt="Picture: Get started"></a><br>Get started</td><td valign="top" width="170"><a href="#year-in-review"><img src="sketches/vercel/year.svg" width="150" alt="Picture: Year in review"></a><br>Year in review</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -32,7 +32,7 @@ Web hosting. 9 emails described. The same facts for code: [`vercel.json`](vercel
 | **Button** | `#000000` with `#ffffff` words, 51 px high, pill shaped, 16 px words |
 | **Logo** | The black triangle, centered. |
 | **Pictures** | None in account emails. |
-| **Dark** | The email after sign-up is nearly black (#0a0a0a) with a white button. |
+| **Dark** | The email after sign-up has its own version for dark mode (#0a0a0a) with a white button. |
 
 What makes an email look like Vercel:
 
@@ -54,19 +54,19 @@ What makes an email look like Vercel:
 
 **Subject:** Start with {plan}
 
-**Differs from the brand's usual look:** behind the email `#0a0a0a`, the email `#0a0a0a`, text `#ededed`, button `#ffffff`, words on the button `#0a0a0a`
+**Differs from the brand's usual look:** text `#666666`, heading `#000000`
 
 **From top to bottom:** logo, heading of 32 px, 2 paragraphs, button, tinted box (a command to copy), 2 paragraphs, footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/vercel-hobby-account-activation), 5 November 2026
 
-**Start from:** [our welcome & first steps template](../templates/welcome.html)
+**Start from:** [Discord welcome](../templates/discord-welcome.html)
 
 </td></tr></table>
 
 ### Weekly usage
 
-<table><tr><td width="230" valign="top"><img src="sketches/vercel/weekly-usage.svg" width="210" alt="Sketch of Vercel&#x27;s email: Weekly usage"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/vercel-weekly-usage.webp" width="210" alt="Unofficial example of Vercel&#x27;s email: Weekly usage"></td><td valign="top">
 
 **Kind:** [Weekly summary](by-type.md#weekly-summary)
 
@@ -79,6 +79,8 @@ What makes an email look like Vercel:
 **From top to bottom:** logo, heading, 1 paragraph, 8 fact rows (name of the resource, number), button, footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/weekly-usage-summary-for-rge), 2 January 2026; an email we received, 2026
+
+**Unofficial example:** [a whole email built like this one](../templates/vercel-weekly-usage.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
@@ -98,6 +100,8 @@ What makes an email look like Vercel:
 
 **Source:** an email we received, 2026
 
+**Start from:** [Strava monthly recap](../templates/strava-monthly-recap.html)
+
 </td></tr></table>
 
 ### New sign-in
@@ -110,6 +114,8 @@ What makes an email look like Vercel:
 
 **Source:** an email we received, 2026
 
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
+
 ### Domain needs setup
 
 **Kind:** [Account change](by-type.md#account-change)
@@ -119,6 +125,8 @@ What makes an email look like Vercel:
 **Timing:** Gathered in one email<br><sub>Seen in emails we received</sub>
 
 **Source:** an email we received, 2026
+
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
 
 ### Deployment failed
 
@@ -130,6 +138,8 @@ What makes an email look like Vercel:
 
 **Source:** [the brand's help page](https://vercel.com/docs/notifications), read 27 December 2026
 
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
+
 ### Domain renews
 
 **Kind:** [Renewal notice](by-type.md#renewal-notice)
@@ -140,7 +150,7 @@ What makes an email look like Vercel:
 
 **Source:** [the brand's help page](https://vercel.com/docs/notifications), read 27 December 2026
 
-**Start from:** [our subscription renewal template](../templates/subscription-renewal.html)
+**Start from:** [Amazon Prime renewal notice](../templates/amazon-membership-renewal.html)
 
 ### Close to a limit
 
@@ -152,6 +162,8 @@ What makes an email look like Vercel:
 
 **Source:** [the brand's help page](https://vercel.com/docs/notifications), read 27 December 2026
 
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
+
 ### Payment failed
 
 **Kind:** [Failed payment](by-type.md#failed-payment)
@@ -162,8 +174,8 @@ What makes an email look like Vercel:
 
 **Source:** [the brand's help page](https://vercel.com/docs/notifications), read 27 December 2026
 
-**Start from:** [our failed payment template](../templates/failed-payment.html)
+**Start from:** [Failed payment](../templates/failed-payment.html)
 
 ---
 
-Not connected to Vercel. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Vercel. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

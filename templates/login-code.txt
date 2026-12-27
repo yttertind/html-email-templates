@@ -1,11 +1,18 @@
-Enter this code in the window where you are signing in to Northstar.
+Vantry
+
+Your sign-in code
+
+Type it in the window where you started. It works for ten minutes.
 
 482 913
 
-This code expires in 10 minutes. Do not share it with anyone.
+Asked for: 4 September, 09:14 UTC
+From: Oslo, Norway
+With: Firefox on Linux
 
-If you did not request this code, you can ignore this email.
+Never tell this code to anybody. We will not ask for it, on the phone or anywhere else.
+Was it not you? Lock your account (https://example.com/lock)
 
----
-Northstar
-Help: https://example.com/help
+Status (https://example.com/status) Help (https://example.com/help)
+
+Vantry, {{company_address}}

@@ -1,0 +1,37 @@
+Tixwell
+
+Alex, you’re going up
+
+Your 2 tickets for Balloon Morning (https://example.com/balloon) are ready. Meet at the gate on Saturday 19 September at 06:30, before the wind wakes up.
+
+It is at Ekebergsletta, Oslo (https://example.com/map). Take warm clothes, and shoes that can get wet.
+
+See the tickets: https://example.com/tickets
+
+No phone with you? Say your name at the gate, and show something with your picture on it.
+
+Can’t come after all? You can get your money back (https://example.com/refund) until Thursday, or give a ticket away (https://example.com/transfer) until the last minute.
+
+The lights stay on until midnight
+The autumn fair opens the night before. Your ticket for the balloons also gets you one free ride on the swings.
+
+Read about the fair (https://example.com/fair)
+
+More to do that week
+
+Throw your first bowl Sun 20 Sep Throw your first bowl: https://example.com/clay
+Night at the fair Fri 18 Sep Night at the fair: https://example.com/fair
+Fire over the fjord Sat 26 Sep Fire over the fjord: https://example.com/fire
+
+Facebook: https://example.com/facebook
+Instagram: https://example.com/instagram
+YouTube: https://example.com/youtube
+
+Get it for iPhone: https://example.com/iphone
+Get it for Android: https://example.com/android
+
+This email was sent to the person who bought the tickets. Balloon Morning is held by Morning Air, who also answers questions about the day.
+Write to Morning Air (https://example.com/organizer) · Help (https://example.com/help) · Privacy (https://example.com/privacy)
+Tixwell, {{company_address}}
+
+Unofficial example of how Eventbrite builds its ticket confirmation. Not made by or sent from Eventbrite. The name, words and pictures are our own, not Eventbrite’s.

@@ -1,0 +1,69 @@
+Slipway
+
+Weekly Usage Summary for Fernhill
+
+This is what Fernhill has used beyond the plan so far. The billing month ends in 14 days, on 30 September 2026.
+
+Billing month: 52%
+
+Used so far this month Quantity Cost
+
+Image Resizing −28%
+$0.05 per 1,000 images
+Last month at this point
+412K
+574K
+$20.60
+$28.70
+Page Requests −17%
+$0.20 per 1M requests
+Last month at this point
+61.4M
+74M
+$12.28
+$14.80
+Function Time +12%
+$0.18 per 1 GB hour
+Last month at this point
+54.2
+48.3
+$9.76
+$8.69
+Data Out −15%
+$0.06 per 1 GB
+Last month at this point
+148.6 GB
+175 GB
+$8.92
+$10.50
+Build Minutes −76%
+$0.014 per 1 minute
+Last month at this point
+320
+1,340
+$4.48
+$18.76
+Log Storage +4%
+$0.50 per 1 GB
+Last month at this point
+7.4 GB
+7.1 GB
+$3.70
+$3.55
+
+Subtotal: $59.74
+Included in the plan: −$20.00
+
+Total now: $39.74
+
+See the usage: https://example.com/usage
+
+Keep an eye on it
+• Read how to use less (https://example.com/use-less)
+• Get a warning, or stop at a limit, with spend limits (https://example.com/limits)
+• Look at the next invoice (https://example.com/invoice)
+
+Slipway, {{company_address}}
+Choose which emails you get (https://example.com/settings) or turn off the weekly summary ({{unsubscribe_url}})
+
+Unofficial example of how Vercel builds its weekly usage summary. Not made by or sent from Vercel. The name, words and pictures are our own, not Vercel’s.

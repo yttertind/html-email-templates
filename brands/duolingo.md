@@ -2,7 +2,7 @@
 
 Language learning. 10 emails described. The same facts for code: [`duolingo.json`](duolingo.json).
 
-<table><tr><td valign="top" width="170"><a href="#welcome-with-a-tip"><img src="sketches/duolingo/welcome.svg" width="150" alt="Sketch: Welcome with a tip"></a><br>Welcome with a tip</td><td valign="top" width="170"><a href="#welcome-to-the-paid-plan"><img src="sketches/duolingo/super-welcome.svg" width="150" alt="Sketch: Welcome to the paid plan"></a><br>Welcome to the paid plan</td><td valign="top" width="170"><a href="#weekly-report"><img src="sketches/duolingo/weekly-report.svg" width="150" alt="Sketch: Weekly report"></a><br>Weekly report</td><td valign="top" width="170"><a href="#reminders-stop"><img src="sketches/duolingo/reminders-stop.svg" width="150" alt="Sketch: Reminders stop"></a><br>Reminders stop</td><td valign="top" width="170"><a href="#you-made-the-owl-sad"><img src="sketches/duolingo/sad-owl.svg" width="150" alt="Sketch: You made the owl sad"></a><br>You made the owl sad</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#you-made-the-owl-sad"><img src="../pictures/duolingo-win-back.webp" width="150" alt="Picture: You made the owl sad"></a><br>You made the owl sad</td><td valign="top" width="170"><a href="#welcome-with-a-tip"><img src="sketches/duolingo/welcome.svg" width="150" alt="Picture: Welcome with a tip"></a><br>Welcome with a tip</td><td valign="top" width="170"><a href="#welcome-to-the-paid-plan"><img src="sketches/duolingo/super-welcome.svg" width="150" alt="Picture: Welcome to the paid plan"></a><br>Welcome to the paid plan</td><td valign="top" width="170"><a href="#weekly-report"><img src="sketches/duolingo/weekly-report.svg" width="150" alt="Picture: Weekly report"></a><br>Weekly report</td><td valign="top" width="170"><a href="#reminders-stop"><img src="sketches/duolingo/reminders-stop.svg" width="150" alt="Picture: Reminders stop"></a><br>Reminders stop</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -33,7 +33,7 @@ Language learning. 10 emails described. The same facts for code: [`duolingo.json
 | **Button** | `#1cb0f6` with `#ffffff` words, 43 px high, corners 9 px, 16 px words |
 | **Logo** | The word, 100 by 23, centered at the top. |
 | **Pictures** | A drawn character, 170 to 260 pixels, right under the logo. It carries the feeling of the email. |
-| **Dark** | The weekly report is nearly black (#1c1c1e). Emails about the paid plan are deep navy (#000437). |
+| **Dark** | Emails about the paid plan are deep navy (#000437). The weekly report has its own version for dark mode (#1c1c1e). |
 
 What makes an email look like Duolingo:
 
@@ -60,7 +60,7 @@ What makes an email look like Duolingo:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/welcome-to-duolingo-our-top-tip-to-get-you-started), 29 May 2022
 
-**Start from:** [our welcome & first steps template](../templates/welcome.html)
+**Start from:** [Discord welcome](../templates/discord-welcome.html)
 
 </td></tr></table>
 
@@ -82,7 +82,7 @@ What makes an email look like Duolingo:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/welcome-to-super-duolingo), 29 August 2022
 
-**Start from:** [our welcome & first steps template](../templates/welcome.html)
+**Start from:** [Discord welcome](../templates/discord-welcome.html)
 
 </td></tr></table>
 
@@ -98,11 +98,11 @@ What makes an email look like Duolingo:
 
 **Subject:** Good job this week, {first name}! Your stats
 
-**Differs from the brand's usual look:** behind the email `#1c1c1e`, the email `#1c1c1e`, text `#ffffff`
-
 **From top to bottom:** logo, smaller picture, 200 px high, heading of 28 px, button, 1 fact row (days active), 3 large numbers, footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/good-job-this-week-smiles-davis-your-stats), 10 January 2023
+
+**Start from:** [Weekly summary](../templates/weekly-summary.html)
 
 </td></tr></table>
 
@@ -124,13 +124,13 @@ What makes an email look like Duolingo:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/these-reminders-dont-seem-to-be-working), 22 January 2024
 
-**Start from:** [our win-back campaign template](../templates/win-back.html)
+**Start from:** [Duolingo win-back](../templates/duolingo-win-back.html)
 
 </td></tr></table>
 
 ### You made the owl sad
 
-<table><tr><td width="230" valign="top"><img src="sketches/duolingo/sad-owl.svg" width="210" alt="Sketch of Duolingo&#x27;s email: You made the owl sad"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/duolingo-win-back.webp" width="210" alt="Unofficial example of Duolingo&#x27;s email: You made the owl sad"></td><td valign="top">
 
 **Kind:** [Win-back](by-type.md#win-back)
 
@@ -144,7 +144,7 @@ What makes an email look like Duolingo:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/you-made-duo-sad), 9 October 2023
 
-**Start from:** [our win-back campaign template](../templates/win-back.html)
+**Unofficial example:** [a whole email built like this one](../templates/duolingo-win-back.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
@@ -164,7 +164,7 @@ What makes an email look like Duolingo:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/dont-give-up-on-learning-italian), 30 January 2025
 
-**Start from:** [our win-back campaign template](../templates/win-back.html)
+**Start from:** [Duolingo win-back](../templates/duolingo-win-back.html)
 
 </td></tr></table>
 
@@ -202,6 +202,8 @@ What makes an email look like Duolingo:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-year-in-review-is-ready), 10 December 2025
 
+**Start from:** [Strava monthly recap](../templates/strava-monthly-recap.html)
+
 </td></tr></table>
 
 ### New follower
@@ -232,6 +234,8 @@ What makes an email look like Duolingo:
 
 **Source:** an email we received, 2026
 
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
+
 ---
 
-Not connected to Duolingo. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Duolingo. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

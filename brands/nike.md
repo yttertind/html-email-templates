@@ -2,7 +2,7 @@
 
 Sports clothes. 5 emails described. The same facts for code: [`nike.json`](nike.json).
 
-<table><tr><td valign="top" width="170"><a href="#order-sent"><img src="sketches/nike/dispatched.svg" width="150" alt="Sketch: Order sent"></a><br>Order sent</td><td valign="top" width="170"><a href="#order-arrived"><img src="sketches/nike/arrived.svg" width="150" alt="Sketch: Order arrived"></a><br>Order arrived</td><td valign="top" width="170"><a href="#how-was-the-delivery"><img src="sketches/nike/delivery-survey.svg" width="150" alt="Sketch: How was the delivery"></a><br>How was the delivery</td><td valign="top" width="170"><a href="#left-in-the-cart"><img src="sketches/nike/cart.svg" width="150" alt="Sketch: Left in the cart"></a><br>Left in the cart</td><td valign="top" width="170"><a href="#birthday-month"><img src="sketches/nike/birthday.svg" width="150" alt="Sketch: Birthday month"></a><br>Birthday month</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#left-in-the-cart"><img src="../pictures/nike-abandoned-cart.webp" width="150" alt="Picture: Left in the cart"></a><br>Left in the cart</td><td valign="top" width="170"><a href="#order-sent"><img src="sketches/nike/dispatched.svg" width="150" alt="Picture: Order sent"></a><br>Order sent</td><td valign="top" width="170"><a href="#order-arrived"><img src="sketches/nike/arrived.svg" width="150" alt="Picture: Order arrived"></a><br>Order arrived</td><td valign="top" width="170"><a href="#how-was-the-delivery"><img src="sketches/nike/delivery-survey.svg" width="150" alt="Picture: How was the delivery"></a><br>How was the delivery</td><td valign="top" width="170"><a href="#birthday-month"><img src="sketches/nike/birthday.svg" width="150" alt="Picture: Birthday month"></a><br>Birthday month</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -54,7 +54,7 @@ What makes an email look like Nike:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/order-dispatched-nikecom-rge00506500), 19 May 2020
 
-**Start from:** [our shipping notification template](../templates/shipping-notification.html)
+**Start from:** [Shipping notification](../templates/shipping-notification.html)
 
 </td></tr></table>
 
@@ -74,7 +74,7 @@ What makes an email look like Nike:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-order-has-arrived-c00573166942), 18 May 2021
 
-**Start from:** [our shipping notification template](../templates/shipping-notification.html)
+**Start from:** [Shipping notification](../templates/shipping-notification.html)
 
 </td></tr></table>
 
@@ -94,13 +94,13 @@ What makes an email look like Nike:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/delivery-confirmed), 13 November 2023
 
-**Start from:** [our review request template](../templates/review-request.html)
+**Start from:** [Etsy review request](../templates/etsy-review-request.html)
 
 </td></tr></table>
 
 ### Left in the cart
 
-<table><tr><td width="230" valign="top"><img src="sketches/nike/cart.svg" width="210" alt="Sketch of Nike&#x27;s email: Left in the cart"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/nike-abandoned-cart.webp" width="210" alt="Unofficial example of Nike&#x27;s email: Left in the cart"></td><td valign="top">
 
 **Kind:** [Abandoned cart](by-type.md#abandoned-cart)
 
@@ -114,7 +114,7 @@ What makes an email look like Nike:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/good-stuff-is-in-your-cart), 29 April 2021
 
-**Start from:** [our abandoned cart template](../templates/abandoned-cart.html)
+**Unofficial example:** [a whole email built like this one](../templates/nike-abandoned-cart.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
@@ -136,8 +136,10 @@ What makes an email look like Nike:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/lucky-you-its-your-birthday-month), 16 January 2018
 
+**Start from:** [Starbucks rewards](../templates/starbucks-rewards.html)
+
 </td></tr></table>
 
 ---
 
-Not connected to Nike. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Nike. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

@@ -2,7 +2,7 @@
 
 File storage. 5 emails described. The same facts for code: [`dropbox.json`](dropbox.json).
 
-<table><tr><td valign="top" width="170"><a href="#payment-received"><img src="sketches/dropbox/payment.svg" width="150" alt="Sketch: Payment received"></a><br>Payment received</td><td valign="top" width="170"><a href="#comments-on-a-file"><img src="sketches/dropbox/comment.svg" width="150" alt="Sketch: Comments on a file"></a><br>Comments on a file</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#payment-received"><img src="sketches/dropbox/payment.svg" width="150" alt="Picture: Payment received"></a><br>Payment received</td><td valign="top" width="170"><a href="#comments-on-a-file"><img src="sketches/dropbox/comment.svg" width="150" alt="Picture: Comments on a file"></a><br>Comments on a file</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -51,7 +51,7 @@ What makes an email look like Dropbox:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/dropbox-payment-received-account-upgraded), 25 July 2019
 
-**Start from:** [our payment receipt template](../templates/payment-receipt.html)
+**Start from:** [Invoice](../templates/invoice.html)
 
 </td></tr></table>
 
@@ -73,6 +73,8 @@ What makes an email look like Dropbox:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/comments-on-screenshot-xxxxx-png), 19 December 2016
 
+**Start from:** [Comment notification](../templates/comment-notification.html)
+
 </td></tr></table>
 
 ### New device or place
@@ -84,6 +86,8 @@ What makes an email look like Dropbox:
 **Timing:** The first time only<br><sub>The brand's help pages say so</sub>
 
 **Source:** [the brand's help page](https://help.dropbox.com/accounts-billing/security/accessed-new-location), read 27 December 2026
+
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
 
 ### Unused account
 
@@ -107,4 +111,4 @@ What makes an email look like Dropbox:
 
 ---
 
-Not connected to Dropbox. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Dropbox. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

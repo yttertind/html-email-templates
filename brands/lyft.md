@@ -2,7 +2,7 @@
 
 Rides. 5 emails described. The same facts for code: [`lyft.json`](lyft.json).
 
-<table><tr><td valign="top" width="170"><a href="#ride-receipts-of-the-day"><img src="sketches/lyft/receipt.svg" width="150" alt="Sketch: Ride receipts of the day"></a><br>Ride receipts of the day</td><td valign="top" width="170"><a href="#ride-pass-bought"><img src="sketches/lyft/pass.svg" width="150" alt="Sketch: Ride pass bought"></a><br>Ride pass bought</td><td valign="top" width="170"><a href="#card-about-to-expire"><img src="sketches/lyft/card-expires.svg" width="150" alt="Sketch: Card about to expire"></a><br>Card about to expire</td><td valign="top" width="170"><a href="#your-month"><img src="sketches/lyft/monthly.svg" width="150" alt="Sketch: Your month"></a><br>Your month</td><td valign="top" width="170"><a href="#confirm-work-address"><img src="sketches/lyft/work-email.svg" width="150" alt="Sketch: Confirm work address"></a><br>Confirm work address</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#ride-receipts-of-the-day"><img src="sketches/lyft/receipt.svg" width="150" alt="Picture: Ride receipts of the day"></a><br>Ride receipts of the day</td><td valign="top" width="170"><a href="#ride-pass-bought"><img src="sketches/lyft/pass.svg" width="150" alt="Picture: Ride pass bought"></a><br>Ride pass bought</td><td valign="top" width="170"><a href="#card-about-to-expire"><img src="sketches/lyft/card-expires.svg" width="150" alt="Picture: Card about to expire"></a><br>Card about to expire</td><td valign="top" width="170"><a href="#your-month"><img src="sketches/lyft/monthly.svg" width="150" alt="Picture: Your month"></a><br>Your month</td><td valign="top" width="170"><a href="#confirm-work-address"><img src="sketches/lyft/work-email.svg" width="150" alt="Picture: Confirm work address"></a><br>Confirm work address</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -53,6 +53,8 @@ What makes an email look like Lyft:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-receipt-for-rides-on-april-12), 25 May 2022
 
+**Start from:** [Uber trip receipt](../templates/uber-trip-receipt.html)
+
 </td></tr></table>
 
 ### Ride pass bought
@@ -73,7 +75,7 @@ What makes an email look like Lyft:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/lyft-ride-pass-purchase-confirmed), 18 September 2019
 
-**Start from:** [our payment receipt template](../templates/payment-receipt.html)
+**Start from:** [Invoice](../templates/invoice.html)
 
 </td></tr></table>
 
@@ -95,7 +97,7 @@ What makes an email look like Lyft:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-card-is-about-to-expire), 14 March 2018
 
-**Start from:** [our failed payment template](../templates/failed-payment.html)
+**Start from:** [Failed payment](../templates/failed-payment.html)
 
 </td></tr></table>
 
@@ -115,6 +117,8 @@ What makes an email look like Lyft:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/smiles-daviss-month-with-lyft), 2018
 
+**Start from:** [Strava monthly recap](../templates/strava-monthly-recap.html)
+
 </td></tr></table>
 
 ### Confirm work address
@@ -133,10 +137,10 @@ What makes an email look like Lyft:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/confirm-your-email-address-to-start-riding-for-work), 5 September 2019
 
-**Start from:** [our email verification template](../templates/verify-email.html)
+**Start from:** [Verify email address](../templates/verify-email.html)
 
 </td></tr></table>
 
 ---
 
-Not connected to Lyft. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Lyft. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

@@ -2,7 +2,7 @@
 
 Handmade things. 3 emails described. The same facts for code: [`etsy.json`](etsy.json).
 
-<table><tr><td valign="top" width="170"><a href="#coupon-from-a-shop"><img src="sketches/etsy/coupon.svg" width="150" alt="Sketch: Coupon from a shop"></a><br>Coupon from a shop</td><td valign="top" width="170"><a href="#review-what-you-bought"><img src="sketches/etsy/review.svg" width="150" alt="Sketch: Review what you bought"></a><br>Review what you bought</td><td valign="top" width="170"><a href="#theme-collection"><img src="sketches/etsy/collection.svg" width="150" alt="Sketch: Theme collection"></a><br>Theme collection</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#review-what-you-bought"><img src="../pictures/etsy-review-request.webp" width="150" alt="Picture: Review what you bought"></a><br>Review what you bought</td><td valign="top" width="170"><a href="#theme-collection"><img src="../pictures/etsy-seasonal-collection.webp" width="150" alt="Picture: Theme collection"></a><br>Theme collection</td><td valign="top" width="170"><a href="#coupon-from-a-shop"><img src="sketches/etsy/coupon.svg" width="150" alt="Picture: Coupon from a shop"></a><br>Coupon from a shop</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -26,7 +26,7 @@ Handmade things. 3 emails described. The same facts for code: [`etsy.json`](etsy
 | **Button** | `#ffffff` with `#000000` words, `#000000` border, 50 px high, corners 24 px, 16 px words |
 | **Logo** | The word in orange, centered. |
 | **Pictures** | Photos from the sellers, two across at 256 pixels. |
-| **Dark** | Theme collections can be dark (#1c181f). |
+| **Dark** | Theme collections have their own version for dark mode (#1c181f). |
 
 What makes an email look like Etsy:
 
@@ -51,13 +51,13 @@ What makes an email look like Etsy:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/coupon-reminder-cactusarchive-sent-you-20-off), 11 August 2022
 
-**Start from:** [our promotional offer template](../templates/promotional-offer.html)
+**Start from:** [DoorDash grocery offer](../templates/doordash-grocery-offer.html)
 
 </td></tr></table>
 
 ### Review what you bought
 
-<table><tr><td width="230" valign="top"><img src="sketches/etsy/review.svg" width="210" alt="Sketch of Etsy&#x27;s email: Review what you bought"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/etsy-review-request.webp" width="210" alt="Unofficial example of Etsy&#x27;s email: Review what you bought"></td><td valign="top">
 
 **Kind:** [Review request](by-type.md#review-request)
 
@@ -71,13 +71,13 @@ What makes an email look like Etsy:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/smiles-davis-you-have-new-items-to-review), 30 December 2021
 
-**Start from:** [our review request template](../templates/review-request.html)
+**Unofficial example:** [a whole email built like this one](../templates/etsy-review-request.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
 ### Theme collection
 
-<table><tr><td width="230" valign="top"><img src="sketches/etsy/collection.svg" width="210" alt="Sketch of Etsy&#x27;s email: Theme collection"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/etsy-seasonal-collection.webp" width="210" alt="Unofficial example of Etsy&#x27;s email: Theme collection"></td><td valign="top">
 
 **Kind:** [Newsletter](by-type.md#newsletter)
 
@@ -87,16 +87,16 @@ What makes an email look like Etsy:
 
 **Subject:** Names the collection
 
-**Differs from the brand's usual look:** behind the email `#1c181f`, the email `#1c181f`, text `#ffffff`
+**Differs from the brand's usual look:** behind the email `#efecea`, the email `#faf8f5`, text `#312b36`, heading `#332f2e`, button `#332f2e`, words on the button `#faf8f5`
 
-**From top to bottom:** background turns `#1c181f`, logo, heading of 48 px, full-width picture, 400 px high, 2 paragraphs, grid of 2 by 3, button, footer
+**From top to bottom:** background turns `#faf8f5`, logo, heading of 48 px, full-width picture, 400 px high, 2 paragraphs, grid of 2 by 3, button, footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/etsy-olivia-rodrigo-festival-collection), 18 August 2026
 
-**Start from:** [our editorial newsletter template](../templates/newsletter.html)
+**Unofficial example:** [a whole email built like this one](../templates/etsy-seasonal-collection.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
 ---
 
-Not connected to Etsy. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Etsy. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

@@ -1,16 +1,16 @@
 # When brands send each kind of email
 
-49 kinds of email, with who sends them, when, and the subject line. From 221 emails by 37 brands. [By brand](README.md) · [`index.json`](index.json) has the same for code.
+52 kinds of email, with who sends them, when, and the subject line. From 225 emails by 41 brands. [By brand](README.md) · [`index.json`](index.json) has the same for code.
 
 - **Account:** [Welcome](#welcome), [Getting started](#getting-started), [Verify email address](#verify-email-address), [Login code](#login-code), [Sign-in link](#sign-in-link), [Password reset](#password-reset), [New sign-in](#new-sign-in), [Account change](#account-change), [Security alert](#security-alert), [Account about to close](#account-about-to-close), [Terms update](#terms-update), [Team invitation](#team-invitation)
 - **Billing:** [Payment receipt](#payment-receipt), [Invoice](#invoice), [Failed payment](#failed-payment), [Card about to expire](#card-about-to-expire), [Trial ending](#trial-ending), [Renewal notice](#renewal-notice), [Price change](#price-change), [Cancellation confirmed](#cancellation-confirmed), [Money moved](#money-moved)
 - **Orders:** [Order confirmation](#order-confirmation), [Order shipped](#order-shipped), [Order delivered](#order-delivered), [Food order](#food-order), [Ride receipt](#ride-receipt), [Booking confirmation](#booking-confirmation), [Trip reminder](#trip-reminder), [Event ticket](#event-ticket), [Review request](#review-request), [Gift card](#gift-card), [Abandoned cart](#abandoned-cart)
 - **Activity:** [New message](#new-message), [Comment or mention](#comment-or-mention), [New follower](#new-follower), [Activity digest](#activity-digest), [Weekly summary](#weekly-summary), [Monthly recap](#monthly-recap), [Year in review](#year-in-review), [Milestone](#milestone)
-- **Marketing:** [Recommendations](#recommendations), [Newsletter](#newsletter), [Product launch](#product-launch), [New feature](#new-feature), [Event invitation](#event-invitation), [Offer](#offer), [Invite a friend](#invite-a-friend), [Loyalty and rewards](#loyalty-and-rewards), [Win-back](#win-back)
+- **Marketing:** [Recommendations](#recommendations), [Newsletter](#newsletter), [Product launch](#product-launch), [New feature](#new-feature), [Event invitation](#event-invitation), [Event reminder](#event-reminder), [Offer](#offer), [Invite a friend](#invite-a-friend), [Loyalty and rewards](#loyalty-and-rewards), [Win-back](#win-back), [Back in stock](#back-in-stock), [Customer story](#customer-story)
 
 ## Welcome
 
-Greets a new customer and names one first step. Start from [our welcome & first steps template](../templates/welcome.html).
+Greets a new customer and names one first step. Start from [Discord welcome](../templates/discord-welcome.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -30,7 +30,7 @@ Greets a new customer and names one first step. Start from [our welcome & first 
 
 ## Getting started
 
-Teaches the product in the first days or weeks. Start from [our welcome & first steps template](../templates/welcome.html).
+Teaches the product in the first days or weeks. Start from [Discord welcome](../templates/discord-welcome.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -44,7 +44,7 @@ Teaches the product in the first days or weeks. Start from [our welcome & first 
 
 ## Verify email address
 
-Proves that the address belongs to the person who signed up. Start from [our email verification template](../templates/verify-email.html).
+Proves that the address belongs to the person who signed up. Start from [Verify email address](../templates/verify-email.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -55,7 +55,7 @@ Proves that the address belongs to the person who signed up. Start from [our ema
 
 ## Login code
 
-Carries a short code that works once. Start from [our one-time login code template](../templates/login-code.html).
+Carries a short code that works once. Start from [Login code](../templates/login-code.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -67,7 +67,7 @@ Carries a short code that works once. Start from [our one-time login code templa
 
 ## Sign-in link
 
-Signs the reader in with one press. Start from [our magic sign-in link template](../templates/magic-link.html).
+Signs the reader in with one press. Start from [Magic link](../templates/magic-link.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -76,7 +76,7 @@ Signs the reader in with one press. Start from [our magic sign-in link template]
 
 ## Password reset
 
-Lets someone who is locked out choose a new password. Start from [our password reset template](../templates/password-reset.html).
+Lets someone who is locked out choose a new password. Start from [Password reset](../templates/password-reset.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -84,7 +84,7 @@ Lets someone who is locked out choose a new password. Start from [our password r
 
 ## New sign-in
 
-Says that someone signed in from a new device or place.
+Says that someone signed in from a new device or place. Start from [New sign-in alert](../templates/new-sign-in.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -100,7 +100,7 @@ Says that someone signed in from a new device or place.
 
 ## Account change
 
-Confirms that a password, address, passkey, app or member was changed.
+Confirms that a password, address, passkey, app or member was changed. Start from [New sign-in alert](../templates/new-sign-in.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -118,7 +118,7 @@ Confirms that a password, address, passkey, app or member was changed.
 
 ## Security alert
 
-Warns about a risk and says what to do.
+Warns about a risk and says what to do. Start from [New sign-in alert](../templates/new-sign-in.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -153,7 +153,7 @@ Says that terms, prices or privacy rules change, and when.
 
 ## Team invitation
 
-Invites someone to a shared workspace. Start from [our team invitation template](../templates/team-invitation.html).
+Invites someone to a shared workspace. Start from [GitHub team invitation](../templates/github-team-invitation.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -166,7 +166,7 @@ Invites someone to a shared workspace. Start from [our team invitation template]
 
 ## Payment receipt
 
-Proves a payment. Start from [our payment receipt template](../templates/payment-receipt.html).
+Proves a payment. Start from [Invoice](../templates/invoice.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -180,7 +180,7 @@ Proves a payment. Start from [our payment receipt template](../templates/payment
 
 ## Invoice
 
-Asks for a payment, or files one for the books. Start from [our invoice & payment request template](../templates/invoice.html).
+Asks for a payment, or files one for the books. Start from [Invoice](../templates/invoice.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -188,7 +188,7 @@ Asks for a payment, or files one for the books. Start from [our invoice & paymen
 
 ## Failed payment
 
-Asks for a new card before access stops. Start from [our failed payment template](../templates/failed-payment.html).
+Asks for a new card before access stops. Start from [Failed payment](../templates/failed-payment.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -197,7 +197,7 @@ Asks for a new card before access stops. Start from [our failed payment template
 
 ## Card about to expire
 
-Asks for a new card before a payment fails. Start from [our failed payment template](../templates/failed-payment.html).
+Asks for a new card before a payment fails. Start from [Failed payment](../templates/failed-payment.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -206,7 +206,7 @@ Asks for a new card before a payment fails. Start from [our failed payment templ
 
 ## Trial ending
 
-Says when a trial ends and what happens then. Start from [our subscription renewal template](../templates/subscription-renewal.html).
+Says when a trial ends and what happens then. Start from [Slack trial ending](../templates/slack-trial-ends.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -217,7 +217,7 @@ Says when a trial ends and what happens then. Start from [our subscription renew
 
 ## Renewal notice
 
-Says when a plan renews and for how much. Start from [our subscription renewal template](../templates/subscription-renewal.html).
+Says when a plan renews and for how much. Start from [Amazon Prime renewal notice](../templates/amazon-membership-renewal.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -229,7 +229,7 @@ Says when a plan renews and for how much. Start from [our subscription renewal t
 
 ## Price change
 
-Says what the plan will cost, and from when. Start from [our subscription renewal template](../templates/subscription-renewal.html).
+Says what the plan will cost, and from when. Start from [Amazon Prime renewal notice](../templates/amazon-membership-renewal.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -238,7 +238,7 @@ Says what the plan will cost, and from when. Start from [our subscription renewa
 
 ## Cancellation confirmed
 
-Confirms the end date and leaves the door open. Start from [our win-back campaign template](../templates/win-back.html).
+Confirms the end date and leaves the door open. Start from [Duolingo win-back](../templates/duolingo-win-back.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -246,7 +246,7 @@ Confirms the end date and leaves the door open. Start from [our win-back campaig
 
 ## Money moved
 
-Says that money was sent or is on its way.
+Says that money was sent or is on its way. Start from [Uber trip receipt](../templates/uber-trip-receipt.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -256,7 +256,7 @@ Says that money was sent or is on its way.
 
 ## Order confirmation
 
-Lists what was bought and what happens next. Start from [our order confirmation template](../templates/order-confirmation.html).
+Lists what was bought and what happens next. Start from [Amazon order confirmation](../templates/amazon-order-confirmation.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -265,7 +265,7 @@ Lists what was bought and what happens next. Start from [our order confirmation 
 
 ## Order shipped
 
-Gives the tracking number and the delivery date. Start from [our shipping notification template](../templates/shipping-notification.html).
+Gives the tracking number and the delivery date. Start from [Shipping notification](../templates/shipping-notification.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -274,7 +274,7 @@ Gives the tracking number and the delivery date. Start from [our shipping notifi
 
 ## Order delivered
 
-Says that the parcel is there, and opens returns and reviews. Start from [our shipping notification template](../templates/shipping-notification.html).
+Says that the parcel is there, and opens returns and reviews. Start from [Shipping notification](../templates/shipping-notification.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -284,7 +284,7 @@ Says that the parcel is there, and opens returns and reviews. Start from [our sh
 
 ## Food order
 
-Confirms a meal and when it arrives, or gives the receipt after.
+Confirms a meal and when it arrives, or gives the receipt after. Start from [Instacart order confirmation](../templates/instacart-order-confirmation.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -298,7 +298,7 @@ Confirms a meal and when it arrives, or gives the receipt after.
 
 ## Ride receipt
 
-Proves what a ride cost, with the route.
+Proves what a ride cost, with the route. Start from [Uber trip receipt](../templates/uber-trip-receipt.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -307,7 +307,7 @@ Proves what a ride cost, with the route.
 
 ## Booking confirmation
 
-Holds everything the traveller needs: place, dates, price, address.
+Holds everything the traveller needs: place, dates, price, address. Start from [Airbnb booking confirmation](../templates/airbnb-booking-confirmed.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -317,7 +317,7 @@ Holds everything the traveller needs: place, dates, price, address.
 
 ## Trip reminder
 
-Comes shortly before a stay or a flight with the practical facts.
+Comes shortly before a stay or a flight with the practical facts. Start from [Airbnb booking confirmation](../templates/airbnb-booking-confirmed.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -328,7 +328,7 @@ Comes shortly before a stay or a flight with the practical facts.
 
 ## Event ticket
 
-Carries the ticket, the time and the place.
+Carries the ticket, the time and the place. Start from [Eventbrite ticket confirmation](../templates/eventbrite-ticket-confirmation.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -336,7 +336,7 @@ Carries the ticket, the time and the place.
 
 ## Review request
 
-Asks for a rating while the memory is fresh. Start from [our review request template](../templates/review-request.html).
+Asks for a rating while the memory is fresh. Start from [Etsy review request](../templates/etsy-review-request.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -359,7 +359,7 @@ Shows a gift, who it is from and how to use it.
 
 ## Abandoned cart
 
-Shows what was left behind. Start from [our abandoned cart template](../templates/abandoned-cart.html).
+Shows what was left behind. Start from [Nike abandoned cart](../templates/nike-abandoned-cart.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -369,7 +369,7 @@ Shows what was left behind. Start from [our abandoned cart template](../template
 
 ## New message
 
-Says that a person wrote, and links to the answer box.
+Says that a person wrote, and links to the answer box. Start from [Comment notification](../templates/comment-notification.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -379,7 +379,7 @@ Says that a person wrote, and links to the answer box.
 
 ## Comment or mention
 
-Says who wrote what, and where.
+Says who wrote what, and where. Start from [Comment notification](../templates/comment-notification.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -405,7 +405,7 @@ Shows the person who follows you.
 
 ## Activity digest
 
-Gathers unread activity in one email.
+Gathers unread activity in one email. Start from [LinkedIn post numbers](../templates/linkedin-post-numbers.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -414,7 +414,7 @@ Gathers unread activity in one email.
 
 ## Weekly summary
 
-Shows what the reader did or used this week.
+Shows what the reader did or used this week. Start from [Weekly summary](../templates/weekly-summary.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -425,7 +425,7 @@ Shows what the reader did or used this week.
 
 ## Monthly recap
 
-Turns a month of use into a few big numbers.
+Turns a month of use into a few big numbers. Start from [Strava monthly recap](../templates/strava-monthly-recap.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -438,7 +438,7 @@ Turns a month of use into a few big numbers.
 
 ## Year in review
 
-Turns a year of use into something to share.
+Turns a year of use into something to share. Start from [Strava monthly recap](../templates/strava-monthly-recap.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -461,7 +461,7 @@ Marks an anniversary, a first time or a lost record.
 
 ## Recommendations
 
-Picks things that fit the reader.
+Picks things that fit the reader. Start from [Spotify concerts near you](../templates/spotify-concerts-near-you.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -480,7 +480,7 @@ Picks things that fit the reader.
 
 ## Newsletter
 
-Comes on a fixed day with things to read. Start from [our editorial newsletter template](../templates/newsletter.html).
+Comes on a fixed day with things to read. Start from [Medium weekly digest](../templates/medium-weekly-digest.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -492,7 +492,7 @@ Comes on a fixed day with things to read. Start from [our editorial newsletter t
 
 ## Product launch
 
-Shows something new to buy or use. Start from [our product launch template](../templates/product-launch.html).
+Shows something new to buy or use. Start from [Apple product launch](../templates/apple-product-launch.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -503,7 +503,7 @@ Shows something new to buy or use. Start from [our product launch template](../t
 
 ## New feature
 
-Explains what is new in a product the reader has. Start from [our feature announcement template](../templates/feature-announcement.html).
+Explains what is new in a product the reader has. Start from [Figma release notes](../templates/figma-release-notes.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -516,17 +516,26 @@ Explains what is new in a product the reader has. Start from [our feature announ
 
 ## Event invitation
 
-Asks the reader to come, with date and place. Start from [our webinar invitation template](../templates/webinar-invitation.html).
+Asks the reader to come, with date and place. Start from [Vimeo webinar invitation](../templates/vimeo-webinar-invitation.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
 | [Eventbrite](eventbrite.md#get-your-tickets) | The reader looked at an event and it is coming up | Days before * | Get your tickets for {event} |
 | [Figma](figma.md#conference) | The yearly conference | Around the event * | Config {year} |
 | [GitHub](github.md#conference-tickets) | The yearly conference opens for sign-up | Three months before | Registration for GitHub Universe is live |
+| [Vimeo](vimeo.md#webinar-invitation) | A webinar opens for sign-up | Days or weeks before * |  |
+
+## Event reminder
+
+Brings the people who signed up back at the right time. Start from [Canva event reminder](../templates/canva-event-reminder.html).
+
+| Brand | Sent when | Timing | Subject |
+|---|---|---|---|
+| [Canva](canva.md#event-is-close) | Someone signed up for the online event | Shortly before the event * | See you at {event} |
 
 ## Offer
 
-Gives a price cut with an end date. Start from [our promotional offer template](../templates/promotional-offer.html).
+Gives a price cut with an end date. Start from [DoorDash grocery offer](../templates/doordash-grocery-offer.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -550,7 +559,7 @@ Gives the reader something to pass on.
 
 ## Loyalty and rewards
 
-Shows points, status or a birthday gift.
+Shows points, status or a birthday gift. Start from [Starbucks rewards](../templates/starbucks-rewards.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -561,7 +570,7 @@ Shows points, status or a birthday gift.
 
 ## Win-back
 
-Tries to bring back someone who left or stopped. Start from [our win-back campaign template](../templates/win-back.html).
+Tries to bring back someone who left or stopped. Start from [Duolingo win-back](../templates/duolingo-win-back.html).
 
 | Brand | Sent when | Timing | Subject |
 |---|---|---|---|
@@ -571,5 +580,21 @@ Tries to bring back someone who left or stopped. Start from [our win-back campai
 | [Netflix](netflix.md#come-back) | A former member has been away for a while | Not known * | {weekday} greeting that asks the reader to come back |
 | [Shopify](shopify.md#start-your-business) | Someone looked and did not start | Not known * | Build your dream business |
 | [Slack](slack.md#we-miss-you) | A workspace has gone quiet | Not known * | Your workspace misses you, {first name} |
+
+## Back in stock
+
+Tells people that something they missed can be bought again. Start from [AG1 back in stock](../templates/ag1-back-in-stock.html).
+
+| Brand | Sent when | Timing | Subject |
+|---|---|---|---|
+| [AG1](ag1.md#back-in-stock) | A product that was gone can be bought again | When it is back * |  |
+
+## Customer story
+
+Shows what one customer did, and how. Start from [Klaviyo customer story](../templates/klaviyo-customer-story.html).
+
+| Brand | Sent when | Timing | Subject |
+|---|---|---|---|
+| [Klaviyo](klaviyo.md#customer-story) | A new issue of the newsletter | Not known * | {shop}’s recipe for growth |
 
 \* Our guess from the words of the email. The other timings come from the brand's help pages, from emails we received, or from the email itself.

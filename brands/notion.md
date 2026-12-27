@@ -2,7 +2,7 @@
 
 Notes and documents. 5 emails described. The same facts for code: [`notion.json`](notion.json).
 
-<table><tr><td valign="top" width="170"><a href="#your-first-week"><img src="sketches/notion/week-one.svg" width="150" alt="Sketch: Your first week"></a><br>Your first week</td><td valign="top" width="170"><a href="#invited-to-a-page"><img src="sketches/notion/invite.svg" width="150" alt="Sketch: Invited to a page"></a><br>Invited to a page</td><td valign="top" width="170"><a href="#new-product"><img src="sketches/notion/launch.svg" width="150" alt="Sketch: New product"></a><br>New product</td><td valign="top" width="170"><a href="#for-developers"><img src="sketches/notion/developer.svg" width="150" alt="Sketch: For developers"></a><br>For developers</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#your-first-week"><img src="sketches/notion/week-one.svg" width="150" alt="Picture: Your first week"></a><br>Your first week</td><td valign="top" width="170"><a href="#invited-to-a-page"><img src="sketches/notion/invite.svg" width="150" alt="Picture: Invited to a page"></a><br>Invited to a page</td><td valign="top" width="170"><a href="#new-product"><img src="sketches/notion/launch.svg" width="150" alt="Picture: New product"></a><br>New product</td><td valign="top" width="170"><a href="#for-developers"><img src="sketches/notion/developer.svg" width="150" alt="Picture: For developers"></a><br>For developers</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -27,7 +27,6 @@ Notes and documents. 5 emails described. The same facts for code: [`notion.json`
 | **Button** | `#0984cf` with `#ffffff` words, 38 px high, corners 6 px, 16 px words |
 | **Logo** | The cube, small, at the top left. |
 | **Pictures** | Screenshots with a thin gray border and rounded corners. |
-| **Dark** | Newer launch emails are dark (#1e1e1e). |
 
 What makes an email look like Notion:
 
@@ -52,7 +51,7 @@ What makes an email look like Notion:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/week-1-in-notion), 30 January 2025
 
-**Start from:** [our welcome & first steps template](../templates/welcome.html)
+**Start from:** [Discord welcome](../templates/discord-welcome.html)
 
 </td></tr></table>
 
@@ -72,7 +71,7 @@ What makes an email look like Notion:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/really-good-emails-has-invited-you-to-website-overview), 22 January 2017
 
-**Start from:** [our team invitation template](../templates/team-invitation.html)
+**Start from:** [GitHub team invitation](../templates/github-team-invitation.html)
 
 </td></tr></table>
 
@@ -88,11 +87,13 @@ What makes an email look like Notion:
 
 **Subject:** Meet the new {feature}
 
+**Differs from the brand's usual look:** button `#4898c9`
+
 **From top to bottom:** logo, heading, 3 paragraphs, full-width picture, 340 px high, 2 paragraphs, full-width picture, 340 px high, 2 paragraphs, full-width picture, 340 px high, button, footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/meet-the-new-notion-projects), 5 June 2023
 
-**Start from:** [our feature announcement template](../templates/feature-announcement.html)
+**Start from:** [Figma release notes](../templates/figma-release-notes.html)
 
 </td></tr></table>
 
@@ -114,7 +115,7 @@ What makes an email look like Notion:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/notion-developer-platform), 10 June 2026
 
-**Start from:** [our feature announcement template](../templates/feature-announcement.html)
+**Start from:** [Figma release notes](../templates/figma-release-notes.html)
 
 </td></tr></table>
 
@@ -128,6 +129,8 @@ What makes an email look like Notion:
 
 **Source:** [the brand's help page](https://www.notion.com/help/notification-settings), read 27 December 2026
 
+**Start from:** [Comment notification](../templates/comment-notification.html)
+
 ---
 
-Not connected to Notion. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Notion. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

@@ -16,7 +16,7 @@
     "button": {"background": "#000000", "color": "#ffffff", "radius": 999, "height": 51, "fontSize": 16},
     "logo": "The black triangle, centered.",
     "images": "None in account emails.",
-    "dark": "The email after sign-up is nearly black (#0a0a0a) with a white button."
+    "dark": "The email after sign-up has its own version for dark mode (#0a0a0a) with a white button."
   },
   "signature": [
     "Black, white and gray. No other color.",
@@ -37,17 +37,11 @@
         {"block": "heading", "size": 32},
         {"block": "text", "count": 2},
         {"block": "button", "align": "left"},
-        {"block": "panel", "count": 1, "background": "#1a1a1a", "note": "a command to copy"},
+        {"block": "panel", "count": 1, "background": "#f2f2f2", "note": "a command to copy"},
         {"block": "text", "count": 2},
         {"block": "footer"}
       ],
-      "style": {
-        "page": "#0a0a0a",
-        "surface": "#0a0a0a",
-        "text": "#ededed",
-        "buttonBackground": "#ffffff",
-        "buttonColor": "#0a0a0a"
-      },
+      "style": {"text": "#666666", "heading": "#000000"},
       "sources": [
         {
           "kind": "gallery",

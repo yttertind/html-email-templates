@@ -1,0 +1,42 @@
+Scurry
+
+The fridge is empty. We’re on our way.
+
+Fruit, bread, and whatever goes in the pan tonight. Fill a cart before Sunday, and we bring it to the door for nothing.
+
+€0 delivery on groceries over €25
+With the code FRIDGE, until 13 September
+
+Fill the cart: https://example.com/groceries
+
+Choose from the shops near you Same prices as on the shelf At the door in about an hour
+
+First cart? Take €10 off too
+
+Use it now: https://example.com/first
+
+Shops that deliver tonight
+
+Greenhill: https://example.com/greenhill
+
+Greenhill
+Vegetables, fruit and milk
+Fill a cart (https://example.com/greenhill)
+Corner & Co: https://example.com/corner
+
+Corner & Co
+Snacks, soap and batteries
+Fill a cart (https://example.com/corner)
+
+The app: https://example.com/app
+Your shop here: https://example.com/shops
+Ride with us: https://example.com/riders
+Help: https://example.com/help
+
+The code works once, on groceries over €25, until midnight on 13 September 2026. Service fee and tip are extra. Not for alcohol or tobacco.
+
+Unsubscribe ({{unsubscribe_url}}) · Terms (https://example.com/terms) · Privacy (https://example.com/privacy)
+
+Scurry, {{company_address}}
+
+Unofficial example of how DoorDash builds its grocery offer. Not made by or sent from DoorDash. The name, words and pictures are our own, not DoorDash’s.

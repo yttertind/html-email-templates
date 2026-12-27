@@ -1,0 +1,42 @@
+Foolscap
+
+Get the best of Foolscap once a week
+
+You have been reading for a week now, so here is an easier way to find good writers. The Foolscap Letter (https://example.com/letter) brings you three stories every Sunday, picked by people who read all day.
+
+Do you want the next one too?
+
+Subscribe: https://example.com/subscribe
+
+The Foolscap Letter (https://example.com/letter)
+
+Nobody types on this machine by accident (https://example.com/typewriter)
+
+Mara Lind writes every first draft on a typewriter from 1934. It has no undo and no search. Mara says that is the point: you think a sentence through before you hit the keys.
+
+We asked three writers with odd tools why they keep them. One dictates on long walks, one uses only index cards. Read what the tools do to their sentences (https://example.com/tools).
+
+The Foolscap Letter (https://example.com/letter)
+
+What grows in a cold greenhouse in January (https://example.com/greenhouse)
+
+More than you think. Spinach, winter lettuce and leeks all stand a few degrees of frost, as long as they stay dry.
+
+Jonas Berge has heated nothing for eleven winters and still eats from the garden every week. The trick is not warmth but light, and a lid over the bed at night.
+
+This story pairs well with a short history of the glass house (https://example.com/glass).
+
+The Foolscap Letter (https://example.com/letter)
+
+Walking the same path 200 times (https://example.com/path)
+
+Most of us walk to see something new. Ida Moe did the opposite, and walked one path around one lake for a year, at the same time each day.
+
+See the notes and photos from all 200 walks (https://example.com/walks).
+
+One quiet hour. Get the letter every Sunday morning: https://example.com/letter
+
+Sent by Foolscap (https://example.com/) · {{company_address}}
+Unsubscribe ({{unsubscribe_url}}) from this type of email · Help center (https://example.com/help) · Privacy (https://example.com/privacy) · Terms (https://example.com/terms)
+
+Unofficial example of how Medium builds its weekly digest. Not made by or sent from Medium. The name, words and pictures are our own, not Medium’s.

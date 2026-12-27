@@ -2,7 +2,7 @@
 
 Event tickets. 4 emails described. The same facts for code: [`eventbrite.json`](eventbrite.json).
 
-<table><tr><td valign="top" width="170"><a href="#verify-your-address"><img src="sketches/eventbrite/verify.svg" width="150" alt="Sketch: Verify your address"></a><br>Verify your address</td><td valign="top" width="170"><a href="#your-tickets"><img src="sketches/eventbrite/tickets.svg" width="150" alt="Sketch: Your tickets"></a><br>Your tickets</td><td valign="top" width="170"><a href="#get-your-tickets"><img src="sketches/eventbrite/coming-up.svg" width="150" alt="Sketch: Get your tickets"></a><br>Get your tickets</td><td valign="top" width="170"><a href="#how-was-it"><img src="sketches/eventbrite/rate.svg" width="150" alt="Sketch: How was it"></a><br>How was it</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#your-tickets"><img src="../pictures/eventbrite-ticket-confirmation.webp" width="150" alt="Picture: Your tickets"></a><br>Your tickets</td><td valign="top" width="170"><a href="#verify-your-address"><img src="sketches/eventbrite/verify.svg" width="150" alt="Picture: Verify your address"></a><br>Verify your address</td><td valign="top" width="170"><a href="#get-your-tickets"><img src="sketches/eventbrite/coming-up.svg" width="150" alt="Picture: Get your tickets"></a><br>Get your tickets</td><td valign="top" width="170"><a href="#how-was-it"><img src="sketches/eventbrite/rate.svg" width="150" alt="Picture: How was it"></a><br>How was it</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -52,13 +52,13 @@ What makes an email look like Eventbrite:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/verify-your-email-address-with-eventbrite), 17 August 2016
 
-**Start from:** [our email verification template](../templates/verify-email.html)
+**Start from:** [Verify email address](../templates/verify-email.html)
 
 </td></tr></table>
 
 ### Your tickets
 
-<table><tr><td width="230" valign="top"><img src="sketches/eventbrite/tickets.svg" width="210" alt="Sketch of Eventbrite&#x27;s email: Your tickets"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/eventbrite-ticket-confirmation.webp" width="210" alt="Unofficial example of Eventbrite&#x27;s email: Your tickets"></td><td valign="top">
 
 **Kind:** [Event ticket](by-type.md#event-ticket)
 
@@ -71,6 +71,8 @@ What makes an email look like Eventbrite:
 **From top to bottom:** logo, heading of 24 px, 1 paragraph, button, full-width picture, 240 px high, 3 fact rows (date, place, number of tickets), 3 fact rows (order), footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-tickets-for-con-con-a-content-conference-for-startups), 17 November 2017
+
+**Unofficial example:** [a whole email built like this one](../templates/eventbrite-ticket-confirmation.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
@@ -90,7 +92,7 @@ What makes an email look like Eventbrite:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/get-your-tickets-for-dwell-open-house-los-angeles), 24 October 2025
 
-**Start from:** [our webinar invitation template](../templates/webinar-invitation.html)
+**Start from:** [Vimeo webinar invitation](../templates/vimeo-webinar-invitation.html)
 
 </td></tr></table>
 
@@ -110,10 +112,10 @@ What makes an email look like Eventbrite:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/how-was-it-rate-dwell-open-house-los-angeles), 4 November 2025
 
-**Start from:** [our review request template](../templates/review-request.html)
+**Start from:** [Etsy review request](../templates/etsy-review-request.html)
 
 </td></tr></table>
 
 ---
 
-Not connected to Eventbrite. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Eventbrite. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

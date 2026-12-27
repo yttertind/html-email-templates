@@ -1,0 +1,48 @@
+Coworth
+
+Alex Morgan, your posts travelled far last week.
+
+Here is how they did from 31 August to 6 September.
+
+4,812
+Views
+
+26
+Comments
+141
+Reactions
+
+That is 3.1x views, 1.8x reactions and 2.4x comments compared with the week before.
+
+See all numbers: https://example.com/numbers
+
+Who read them most?
+
+Company size
+51 to 200 people
+
+Field
+Product design
+Level
+Team lead
+
+These are the people who stop and read. Write to them again, or try a new subject and see who else turns up.
+
+Three things that help more people see you:
+
+People who post once a week get 4x the profile views and 2x the followers.
+
+A comment on somebody else’s post each week can bring 3x the profile views.
+
+Posts with a picture get up to 40% more reactions, comments and shares.
+
+Write your next post: https://example.com/new
+
+This email was meant for Alex Morgan
+Why we say who it is for (https://example.com/why)
+You get emails about your own posts.
+Unsubscribe ({{unsubscribe_url}}) · Help (https://example.com/help)
+
+© 2026 Coworth, {{company_address}}
+
+Unofficial example of how LinkedIn builds its weekly numbers. Not made by or sent from LinkedIn. The name, words and pictures are our own, not LinkedIn’s.

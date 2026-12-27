@@ -1,0 +1,57 @@
+{
+  "id": "vimeo",
+  "name": "Vimeo",
+  "kind": "Video for companies",
+  "site": "https://vimeo.com",
+  "style": {
+    "width": 600,
+    "page": "#dfe4ea",
+    "surface": "#ffffff",
+    "text": "#0a0e12",
+    "accent": "#8c96f1",
+    "font": {"brand": "Helvetica Neue", "fallback": "Helvetica, Arial, sans-serif"},
+    "heading": {"size": 30, "line": 36, "weight": 400, "color": "#000000", "align": "left"},
+    "body": {"size": 16, "line": 24, "color": "#0a0e12"},
+    "button": {"background": "#000000", "color": "#ffffff", "radius": 8, "height": 42, "fontSize": 18},
+    "logo": "A mark of 46 by 46 at the top left. The name of the series stands at the right.",
+    "images": "Portraits of the speakers, 270 by 270, two across."
+  },
+  "signature": [
+    "One strong color fills the top and holds the title, the date and the first button.",
+    "Weights stay light: the title is 30 pixels at weight 400.",
+    "The same button comes twice, at the top and at the end."
+  ],
+  "emails": [
+    {
+      "id": "webinar",
+      "name": "Webinar invitation",
+      "type": "event-invitation",
+      "trigger": "A webinar opens for sign-up",
+      "timing": "Days or weeks before",
+      "basis": "inferred",
+      "layout": [
+        {"block": "section", "background": "#8c96f1"},
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "panel", "count": 1, "background": "#0a0e12", "note": "date and time"},
+        {"block": "text", "count": 1},
+        {"block": "button", "align": "left"},
+        {"block": "section", "background": "#ffffff"},
+        {"block": "heading", "size": 22, "note": "speakers"},
+        {"block": "grid", "columns": 2, "rows": 1, "note": "portrait, name, role"},
+        {"block": "heading", "size": 24, "note": "what you learn"},
+        {"block": "text", "count": 1},
+        {"block": "list", "count": 4},
+        {"block": "button", "align": "left"},
+        {"block": "footer", "background": "#dfe4ea"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/vimeo-video-webinar-registration",
+          "date": "2026-09-15"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ag1",
+  "name": "AG1",
+  "kind": "Greens powder",
+  "site": "https://drinkag1.com",
+  "style": {
+    "width": 600,
+    "page": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#023d3d",
+    "muted": "#4d6d6e",
+    "accent": "#023d3d",
+    "font": {"brand": "ABC Diatype", "fallback": "Helvetica, Arial, sans-serif"},
+    "heading": {"size": 60, "line": 62, "weight": 400, "color": "#023d3d", "align": "center"},
+    "body": {"size": 18, "line": 25, "color": "#023d3d"},
+    "button": {"background": "#023d3d", "color": "#ffffff", "radius": 8, "height": 48, "fontSize": 16},
+    "logo": "Centered, under a green line that says the news.",
+    "images": "Nearly the whole email is made of pictures, 598 wide, with the words drawn in."
+  },
+  "signature": [
+    "Fields of white and warm gray (#ecebe3) take turns.",
+    "Large thin serif headings beside small capitals from a typewriter font.",
+    "The words are part of the pictures, so readers who block pictures see almost nothing. Our version uses real text."
+  ],
+  "emails": [
+    {
+      "id": "back-in-stock",
+      "name": "Back in stock",
+      "type": "back-in-stock",
+      "trigger": "A product that was gone can be bought again",
+      "timing": "When it is back",
+      "basis": "inferred",
+      "layout": [
+        {"block": "panel", "count": 1, "background": "#a4ee4f", "note": "the news in one line"},
+        {"block": "logo", "align": "center"},
+        {"block": "section", "background": "#ecebe3"},
+        {"block": "heading", "align": "center"},
+        {"block": "image", "height": 410, "inset": true},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "button", "full": true},
+        {"block": "section", "background": "#ffffff"},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "list", "count": 2, "note": "what is new"},
+        {"block": "section", "background": "#ecebe3"},
+        {"block": "heading", "size": 56, "align": "left", "note": "an offer to new customers"},
+        {"block": "text", "count": 1},
+        {"block": "button", "align": "left"},
+        {"block": "section", "background": "#ffffff"},
+        {"block": "logo", "align": "center"},
+        {"block": "footer", "align": "center"}
+      ],
+      "sources": [{"kind": "gallery", "url": "https://reallygoodemails.com/emails/ag1-pro-back", "date": "2026-10-07"}]
+    }
+  ]
+}

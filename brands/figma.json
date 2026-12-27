@@ -5,29 +5,22 @@
   "site": "https://www.figma.com",
   "style": {
     "width": 670,
-    "page": "#000000",
-    "surface": "#000000",
-    "text": "#fdfdfd",
+    "page": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#000000",
     "muted": "#a5a5a5",
-    "accent": "#fdfdfd",
+    "accent": "#5551ff",
     "font": {"brand": "Whyte", "fallback": "Helvetica, Arial, sans-serif"},
-    "heading": {"size": 26, "line": 30, "weight": 700, "color": "#fdfdfd", "align": "center"},
-    "body": {"size": 18, "line": 22, "color": "#fdfdfd"},
-    "button": {
-      "background": "#000000",
-      "color": "#ffffff",
-      "radius": 5,
-      "height": 58,
-      "fontSize": 20,
-      "border": "#fdfdfd"
-    },
+    "heading": {"size": 26, "line": 30, "weight": 700, "color": "#000000", "align": "center"},
+    "body": {"size": 20, "line": 28, "color": "#000000"},
+    "button": {"background": "#5551ff", "color": "#ffffff", "radius": 8, "height": 62, "fontSize": 20},
     "logo": "Drawn into the first picture.",
     "images": "Large graphic pictures with flat, loud colors, 650 by 433, and small ones of 289 by 193 in pairs.",
-    "dark": "The whole email is black for everyone."
+    "dark": "The emails have their own dark version, black (#000000) with white words, for readers who use dark mode."
   },
   "signature": [
-    "Black ground, white words, and only the pictures have color.",
-    "Buttons have an outline and no fill, 173 by 58.",
+    "White ground and black words, so that the color comes from the pictures.",
+    "One violet button (#5551ff) of 177 by 62.",
     "Release notes give each feature one picture, one bold line and one sentence."
   ],
   "emails": [
@@ -43,16 +36,12 @@
         {"block": "image", "height": 433},
         {"block": "heading", "align": "center"},
         {"block": "text", "count": 2, "align": "center"},
-        {"block": "button", "align": "center", "outline": true},
+        {"block": "button", "align": "center"},
         {"block": "list", "count": 3, "note": "picture of 150 by 150 beside each text"},
         {"block": "footer"}
       ],
       "sources": [
-        {
-          "kind": "gallery",
-          "url": "https://reallygoodemails.com/emails/welcome-to-figma",
-          "date": "2026-02-06"
-        }
+        {"kind": "gallery", "url": "https://reallygoodemails.com/emails/welcome-to-figma", "date": "2026-02-06"}
       ]
     },
     {
@@ -67,7 +56,7 @@
         {"block": "image", "height": 433},
         {"block": "heading", "align": "center"},
         {"block": "text", "count": 2, "align": "center"},
-        {"block": "button", "align": "center", "outline": true},
+        {"block": "button", "align": "center"},
         {"block": "list", "count": 3},
         {"block": "footer"}
       ],
@@ -88,14 +77,15 @@
       "basis": "stated",
       "subject": "{month} release notes from Figma",
       "layout": [
-        {"block": "image", "height": 433},
-        {"block": "heading", "align": "center"},
+        {"block": "image", "height": 280, "note": "the words Release notes"},
         {"block": "text", "count": 2},
-        {"block": "heading", "size": 32},
-        {"block": "image", "height": 380},
-        {"block": "text", "count": 2},
-        {"block": "grid", "columns": 2, "rows": 3, "note": "small pictures with a line under"},
-        {"block": "button", "align": "center", "outline": true},
+        {"block": "image", "height": 319},
+        {"block": "heading", "size": 32, "align": "left"},
+        {"block": "text", "count": 1, "note": "with a link"},
+        {"block": "grid", "columns": 2, "rows": 1, "note": "a feature under each picture"},
+        {"block": "heading", "size": 32, "align": "left", "note": "and more"},
+        {"block": "list", "count": 4},
+        {"block": "divider"},
         {"block": "footer"}
       ],
       "sources": [
@@ -104,7 +94,8 @@
           "url": "https://reallygoodemails.com/emails/april-release-notes-from-figma",
           "date": "2025-04-09"
         }
-      ]
+      ],
+      "style": {"width": 652}
     },
     {
       "id": "config",
@@ -118,16 +109,12 @@
         {"block": "image", "height": 433},
         {"block": "heading", "align": "center"},
         {"block": "text", "count": 2, "align": "center"},
-        {"block": "button", "align": "center", "outline": true},
+        {"block": "button", "align": "center"},
         {"block": "grid", "columns": 2, "rows": 2},
         {"block": "footer"}
       ],
       "sources": [
-        {
-          "kind": "gallery",
-          "url": "https://reallygoodemails.com/emails/figma-config-2026-launch",
-          "date": "2026-07-07"
-        }
+        {"kind": "gallery", "url": "https://reallygoodemails.com/emails/figma-config-2026-launch", "date": "2026-07-07"}
       ]
     },
     {

@@ -1,0 +1,40 @@
+The Long Tide. A wave breaks over a lighthouse at night: https://example.com/title/the-long-tide
+Slow-burning • Eerie • Small town • Mystery
+
+Season 2
+
+Season 2 is out on Friday
+The sea took the village road last winter. Now the lighthouse has a new keeper, and she knows whose boat was found on the rocks.
+
+🕭︎ Remind me: https://example.com/remind
+▶︎ Play trailer: https://example.com/trailer
+
+Coming soon
+
+No Through Road: https://example.com/title/road
+The Pack: https://example.com/title/pack
+Drifters: https://example.com/title/drift
+
+More like this
+
+The Keeper: https://example.com/title/keeper
+Slack Water: https://example.com/title/slack
+Hollow Lake: https://example.com/title/lake
+
+Picked for you
+
+Night Frequency: https://example.com/title/radio
+Last Ride: https://example.com/title/ride
+Little Fox: https://example.com/title/fox
+
+View all series and films: https://example.com/browse
+
+Questions? Visit the help center (https://example.com/help)
+Lanternhouse, {{company_address}}
+
+Unsubscribe ({{unsubscribe_url}})
+Terms of use (https://example.com/terms)
+Privacy (https://example.com/privacy)
+Help center (https://example.com/help)
+
+Unofficial example of how Netflix builds its emails about new seasons. Not made by or sent from Netflix. The name, words and pictures are our own, not Netflix’s.

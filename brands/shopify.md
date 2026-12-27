@@ -2,7 +2,7 @@
 
 Online shops for businesses. 8 emails described. The same facts for code: [`shopify.json`](shopify.json).
 
-<table><tr><td valign="top" width="170"><a href="#your-shop-is-ready"><img src="sketches/shopify/trial-start.svg" width="150" alt="Sketch: Your shop is ready"></a><br>Your shop is ready</td><td valign="top" width="170"><a href="#trial-is-over"><img src="sketches/shopify/trial-extend.svg" width="150" alt="Sketch: Trial is over"></a><br>Trial is over</td><td valign="top" width="170"><a href="#after-you-open"><img src="sketches/shopify/after-launch.svg" width="150" alt="Sketch: After you open"></a><br>After you open</td><td valign="top" width="170"><a href="#start-your-business"><img src="sketches/shopify/build-business.svg" width="150" alt="Sketch: Start your business"></a><br>Start your business</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#your-shop-is-ready"><img src="sketches/shopify/trial-start.svg" width="150" alt="Picture: Your shop is ready"></a><br>Your shop is ready</td><td valign="top" width="170"><a href="#trial-is-over"><img src="sketches/shopify/trial-extend.svg" width="150" alt="Picture: Trial is over"></a><br>Trial is over</td><td valign="top" width="170"><a href="#after-you-open"><img src="sketches/shopify/after-launch.svg" width="150" alt="Picture: After you open"></a><br>After you open</td><td valign="top" width="170"><a href="#start-your-business"><img src="sketches/shopify/build-business.svg" width="150" alt="Picture: Start your business"></a><br>Start your business</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -31,7 +31,7 @@ Online shops for businesses. 8 emails described. The same facts for code: [`shop
 | **Button** | `#008060` with `#ffffff` words, 58 px high, corners 5 px, 16 px words |
 | **Logo** | The bag with the word, centered. |
 | **Pictures** | Photos of real shop owners. |
-| **Dark** | The email after a trial is black with thin letters of 44 pixels. |
+| **Dark** | The email after a trial ends in a black field with white words. |
 
 What makes an email look like Shopify:
 
@@ -56,7 +56,7 @@ What makes an email look like Shopify:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/say-hello-to-your-store), 30 August 2022
 
-**Start from:** [our welcome & first steps template](../templates/welcome.html)
+**Start from:** [Discord welcome](../templates/discord-welcome.html)
 
 </td></tr></table>
 
@@ -72,13 +72,13 @@ What makes an email look like Shopify:
 
 **Subject:** Extend your trial for just $1
 
-**Differs from the brand's usual look:** behind the email `#000000`, the email `#000000`, text `#ffffff`, button `#ffffff`, words on the button `#000000`
+**Differs from the brand's usual look:** behind the email `#eff1f4`, text `#000000`, button `#000000`, words on the button `#ffffff`
 
-**From top to bottom:** background turns `#000000`, logo, heading of 44 px, 2 paragraphs, outlined button, footer
+**From top to bottom:** logo, heading of 44 px, 2 paragraphs, button, heading of 36 px, background turns `#000000`, 1 paragraph, footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/extend-your-trial-for-just-1), 14 November 2025
 
-**Start from:** [our subscription renewal template](../templates/subscription-renewal.html)
+**Start from:** [Slack trial ending](../templates/slack-trial-ends.html)
 
 </td></tr></table>
 
@@ -98,7 +98,7 @@ What makes an email look like Shopify:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/what-to-do-after-launching-your-store), 4 July 2023
 
-**Start from:** [our welcome & first steps template](../templates/welcome.html)
+**Start from:** [Discord welcome](../templates/discord-welcome.html)
 
 </td></tr></table>
 
@@ -118,7 +118,7 @@ What makes an email look like Shopify:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/build-your-dream-business-with-shopify), 10 July 2023
 
-**Start from:** [our win-back campaign template](../templates/win-back.html)
+**Start from:** [Duolingo win-back](../templates/duolingo-win-back.html)
 
 </td></tr></table>
 
@@ -132,7 +132,7 @@ What makes an email look like Shopify:
 
 **Source:** [the brand's help page](https://help.shopify.com/en/manual/fulfillment/setup/notifications/customer-notifications), read 27 December 2026
 
-**Start from:** [our order confirmation template](../templates/order-confirmation.html)
+**Start from:** [Amazon order confirmation](../templates/amazon-order-confirmation.html)
 
 ### Order sent, to a customer
 
@@ -144,7 +144,7 @@ What makes an email look like Shopify:
 
 **Source:** [the brand's help page](https://help.shopify.com/en/manual/fulfillment/setup/notifications/customer-notifications), read 27 December 2026
 
-**Start from:** [our shipping notification template](../templates/shipping-notification.html)
+**Start from:** [Shipping notification](../templates/shipping-notification.html)
 
 ### Order delivered, to a customer
 
@@ -156,7 +156,7 @@ What makes an email look like Shopify:
 
 **Source:** [the brand's help page](https://help.shopify.com/en/manual/fulfillment/setup/notifications/customer-notifications), read 27 December 2026
 
-**Start from:** [our shipping notification template](../templates/shipping-notification.html)
+**Start from:** [Shipping notification](../templates/shipping-notification.html)
 
 ### Left checkout, to a customer
 
@@ -168,8 +168,8 @@ What makes an email look like Shopify:
 
 **Source:** [the brand's help page](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts), read 27 December 2026
 
-**Start from:** [our abandoned cart template](../templates/abandoned-cart.html)
+**Start from:** [Nike abandoned cart](../templates/nike-abandoned-cart.html)
 
 ---
 
-Not connected to Shopify. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Shopify. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

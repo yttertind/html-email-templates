@@ -2,7 +2,7 @@
 
 Accounts and services. 5 emails described. The same facts for code: [`google.json`](google.json).
 
-<table><tr><td valign="top" width="170"><a href="#new-sign-in"><img src="sketches/google/security-alert.svg" width="150" alt="Sketch: New sign-in"></a><br>New sign-in</td><td valign="top" width="170"><a href="#you-shared-data-with-a-site"><img src="sketches/google/data-sharing.svg" width="150" alt="Sketch: You shared data with a site"></a><br>You shared data with a site</td><td valign="top" width="170"><a href="#new-card"><img src="sketches/google/card-added.svg" width="150" alt="Sketch: New card"></a><br>New card</td><td valign="top" width="170"><a href="#year-in-review"><img src="sketches/google/one-year.svg" width="150" alt="Sketch: Year in review"></a><br>Year in review</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#new-sign-in"><img src="sketches/google/security-alert.svg" width="150" alt="Picture: New sign-in"></a><br>New sign-in</td><td valign="top" width="170"><a href="#you-shared-data-with-a-site"><img src="sketches/google/data-sharing.svg" width="150" alt="Picture: You shared data with a site"></a><br>You shared data with a site</td><td valign="top" width="170"><a href="#new-card"><img src="sketches/google/card-added.svg" width="150" alt="Picture: New card"></a><br>New card</td><td valign="top" width="170"><a href="#year-in-review"><img src="sketches/google/one-year.svg" width="150" alt="Picture: Year in review"></a><br>Year in review</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -53,6 +53,8 @@ What makes an email look like Google:
 
 **Source:** an email we received, 2026
 
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
+
 </td></tr></table>
 
 ### You shared data with a site
@@ -70,6 +72,8 @@ What makes an email look like Google:
 **From top to bottom:** logo, heading of 22 px, round picture, smaller picture, 168 px high, 4 list items (what was shared), button, footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/google-account-data-sharing-notification), 18 August 2026; an email we received, 2026
+
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
 
 </td></tr></table>
 
@@ -89,6 +93,8 @@ What makes an email look like Google:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/smiles-davis-you-added-a-new-card-to-your-google-account), 28 September 2023
 
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
+
 </td></tr></table>
 
 ### Year in review
@@ -107,6 +113,8 @@ What makes an email look like Google:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/smiles-davis-your-2024-google-one-year-in-review-is-here), 22 January 2025
 
+**Start from:** [Strava monthly recap](../templates/strava-monthly-recap.html)
+
 </td></tr></table>
 
 ### Unused account
@@ -121,4 +129,4 @@ What makes an email look like Google:
 
 ---
 
-Not connected to Google. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Google. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

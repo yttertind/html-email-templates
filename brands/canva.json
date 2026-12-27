@@ -1,0 +1,53 @@
+{
+  "id": "canva",
+  "name": "Canva",
+  "kind": "Design tool",
+  "site": "https://www.canva.com",
+  "style": {
+    "width": 600,
+    "page": "#eef0f2",
+    "surface": "#ffffff",
+    "text": "#0e1318",
+    "muted": "#56595c",
+    "accent": "#7731d8",
+    "font": {"brand": "Open Sans", "fallback": "Helvetica, Arial, sans-serif"},
+    "heading": {"size": 32, "line": 42, "weight": 700, "color": "#0e1318", "align": "left"},
+    "body": {"size": 14, "line": 22, "color": "#0e1318"},
+    "logo": "At the top left inside the white card, 100 wide.",
+    "images": "One picture across the whole card."
+  },
+  "signature": [
+    "A white card with round corners on light gray.",
+    "Buttons to a calendar are thin outlines with the icon of the program.",
+    "Everything but the heading is 14 pixels."
+  ],
+  "emails": [
+    {
+      "id": "keynote",
+      "name": "Event is close",
+      "type": "event-reminder",
+      "trigger": "Someone signed up for the online event",
+      "timing": "Shortly before the event",
+      "basis": "inferred",
+      "subject": "See you at {event}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "image", "height": 337},
+        {"block": "text", "count": 3},
+        {"block": "divider"},
+        {"block": "heading", "size": 18, "note": "add it to your calendar"},
+        {"block": "grid", "columns": 3, "rows": 2, "note": "one button for each calendar"},
+        {"block": "text", "count": 2},
+        {"block": "footer", "align": "center"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/see-you-at-the-canva-keynote",
+          "date": "2026-04-07"
+        }
+      ]
+    }
+  ]
+}

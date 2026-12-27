@@ -23,7 +23,7 @@
     },
     "logo": "The word in orange, centered.",
     "images": "Photos from the sellers, two across at 256 pixels.",
-    "dark": "Theme collections can be dark (#1c181f)."
+    "dark": "Theme collections have their own version for dark mode (#1c181f)."
   },
   "signature": [
     "A light serif at 44 to 48 pixels.",
@@ -88,16 +88,23 @@
       "basis": "inferred",
       "subject": "Names the collection",
       "layout": [
-        {"block": "section", "background": "#1c181f"},
+        {"block": "section", "background": "#faf8f5"},
         {"block": "logo", "align": "center"},
-        {"block": "heading", "size": 48, "align": "center"},
+        {"block": "heading", "size": 48, "align": "left"},
         {"block": "image", "height": 400},
-        {"block": "text", "count": 2, "align": "center"},
+        {"block": "text", "count": 2, "align": "left"},
         {"block": "grid", "columns": 2, "rows": 3},
-        {"block": "button", "align": "center"},
+        {"block": "button", "align": "left"},
         {"block": "footer"}
       ],
-      "style": {"page": "#1c181f", "surface": "#1c181f", "text": "#ffffff"},
+      "style": {
+        "page": "#efecea",
+        "surface": "#faf8f5",
+        "text": "#312b36",
+        "heading": "#332f2e",
+        "buttonBackground": "#332f2e",
+        "buttonColor": "#faf8f5"
+      },
       "sources": [
         {
           "kind": "gallery",

@@ -2,7 +2,7 @@
 
 Payments between friends. 1 email described. The same facts for code: [`venmo.json`](venmo.json).
 
-<table><tr><td valign="top" width="170"><a href="#transfer-to-the-bank"><img src="sketches/venmo/bank-transfer.svg" width="150" alt="Sketch: Transfer to the bank"></a><br>Transfer to the bank</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#transfer-to-the-bank"><img src="sketches/venmo/bank-transfer.svg" width="150" alt="Picture: Transfer to the bank"></a><br>Transfer to the bank</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -45,8 +45,10 @@ What makes an email look like Venmo:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-venmo-bank-transfer-has-been-initiated), 14 March 2019
 
+**Start from:** [Uber trip receipt](../templates/uber-trip-receipt.html)
+
 </td></tr></table>
 
 ---
 
-Not connected to Venmo. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Venmo. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

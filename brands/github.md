@@ -2,7 +2,7 @@
 
 Code hosting. 14 emails described. The same facts for code: [`github.json`](github.json).
 
-<table><tr><td valign="top" width="170"><a href="#passkey-added"><img src="sketches/github/passkey-added.svg" width="150" alt="Sketch: Passkey added"></a><br>Passkey added</td><td valign="top" width="170"><a href="#app-asks-for-more"><img src="sketches/github/app-permissions.svg" width="150" alt="Sketch: App asks for more"></a><br>App asks for more</td><td valign="top" width="170"><a href="#invitation-to-an-organization"><img src="sketches/github/org-invite.svg" width="150" alt="Sketch: Invitation to an organization"></a><br>Invitation to an organization</td><td valign="top" width="170"><a href="#removed-from-an-organization"><img src="sketches/github/org-removed.svg" width="150" alt="Sketch: Removed from an organization"></a><br>Removed from an organization</td><td valign="top" width="170"><a href="#organization-deleted"><img src="sketches/github/org-deleted.svg" width="150" alt="Sketch: Organization deleted"></a><br>Organization deleted</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#invitation-to-an-organization"><img src="../pictures/github-team-invitation.webp" width="150" alt="Picture: Invitation to an organization"></a><br>Invitation to an organization</td><td valign="top" width="170"><a href="#passkey-added"><img src="sketches/github/passkey-added.svg" width="150" alt="Picture: Passkey added"></a><br>Passkey added</td><td valign="top" width="170"><a href="#app-asks-for-more"><img src="sketches/github/app-permissions.svg" width="150" alt="Picture: App asks for more"></a><br>App asks for more</td><td valign="top" width="170"><a href="#removed-from-an-organization"><img src="sketches/github/org-removed.svg" width="150" alt="Picture: Removed from an organization"></a><br>Removed from an organization</td><td valign="top" width="170"><a href="#organization-deleted"><img src="sketches/github/org-deleted.svg" width="150" alt="Picture: Organization deleted"></a><br>Organization deleted</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -64,6 +64,8 @@ What makes an email look like GitHub:
 
 **Source:** an email we received, 2026
 
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
+
 </td></tr></table>
 
 ### Address added
@@ -80,6 +82,8 @@ What makes an email look like GitHub:
 
 **Source:** an email we received, 2026
 
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
+
 ### App got access
 
 **Kind:** [Account change](by-type.md#account-change)
@@ -93,6 +97,8 @@ What makes an email look like GitHub:
 **From top to bottom:** plain text, no design, 5 paragraphs
 
 **Source:** an email we received, 2026
+
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
 
 ### App asks for more
 
@@ -110,11 +116,13 @@ What makes an email look like GitHub:
 
 **Source:** an email we received, 2026
 
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
+
 </td></tr></table>
 
 ### Invitation to an organization
 
-<table><tr><td width="230" valign="top"><img src="sketches/github/org-invite.svg" width="210" alt="Sketch of GitHub&#x27;s email: Invitation to an organization"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/github-team-invitation.webp" width="210" alt="Unofficial example of GitHub&#x27;s email: Invitation to an organization"></td><td valign="top">
 
 **Kind:** [Team invitation](by-type.md#team-invitation)
 
@@ -128,7 +136,7 @@ What makes an email look like GitHub:
 
 **Source:** an email we received, 2026
 
-**Start from:** [our team invitation template](../templates/team-invitation.html)
+**Unofficial example:** [a whole email built like this one](../templates/github-team-invitation.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
@@ -148,6 +156,8 @@ What makes an email look like GitHub:
 
 **Source:** an email we received, 2026
 
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
+
 </td></tr></table>
 
 ### Organization deleted
@@ -166,6 +176,8 @@ What makes an email look like GitHub:
 
 **Source:** an email we received, 2026
 
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
+
 </td></tr></table>
 
 ### Repository moved
@@ -181,6 +193,8 @@ What makes an email look like GitHub:
 **From top to bottom:** plain text, no design, 3 paragraphs
 
 **Source:** an email we received, 2026
+
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
 
 ### A member asks for a paid product
 
@@ -198,6 +212,8 @@ What makes an email look like GitHub:
 
 **Source:** an email we received, 2026
 
+**Start from:** [Comment notification](../templates/comment-notification.html)
+
 </td></tr></table>
 
 ### Issue or pull request
@@ -214,6 +230,8 @@ What makes an email look like GitHub:
 
 **Source:** [the brand's help page](https://docs.github.com/en/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/configuring-notifications), read 27 December 2026
 
+**Start from:** [Comment notification](../templates/comment-notification.html)
+
 ### Vulnerable package
 
 **Kind:** [Security alert](by-type.md#security-alert)
@@ -223,6 +241,8 @@ What makes an email look like GitHub:
 **Timing:** At once for high and critical ones, or a digest once a day or week for up to 10 repositories<br><sub>The brand's help pages say so</sub>
 
 **Source:** [the brand's help page](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/manage-your-dependency-security/configure-dependabot-notifications), read 27 December 2026
+
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
 
 ### Conference tickets
 
@@ -242,7 +262,7 @@ What makes an email look like GitHub:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/registration-for-github-universe-23-is-live), 17 August 2023
 
-**Start from:** [our webinar invitation template](../templates/webinar-invitation.html)
+**Start from:** [Vimeo webinar invitation](../templates/vimeo-webinar-invitation.html)
 
 </td></tr></table>
 
@@ -264,7 +284,7 @@ What makes an email look like GitHub:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/heads-up-20-off-github-universe-tickets), 16 October 2024
 
-**Start from:** [our promotional offer template](../templates/promotional-offer.html)
+**Start from:** [DoorDash grocery offer](../templates/doordash-grocery-offer.html)
 
 </td></tr></table>
 
@@ -286,10 +306,10 @@ What makes an email look like GitHub:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/github-enterprise-newsletter-november), 7 November 2022
 
-**Start from:** [our editorial newsletter template](../templates/newsletter.html)
+**Start from:** [Medium weekly digest](../templates/medium-weekly-digest.html)
 
 </td></tr></table>
 
 ---
 
-Not connected to GitHub. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to GitHub. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

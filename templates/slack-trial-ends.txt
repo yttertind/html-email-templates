@@ -1,0 +1,44 @@
+Natterly
+
+Only 7 more days of Natterly Plus
+
+Everyone in Fernhill loses the extra features when this trial ends.
+
+The trial ends on Monday 14 September
+If you upgrade now, you pay nothing until Tuesday 15 September.
+
+Then you go back to the free plan
+You don’t have to do anything, and we never asked for a card.
+
+Older messages get locked
+
+Keep everything you have written and shared. Upgrade before 14 September 2026.
+
+Open Natterly: https://example.com/open
+
+You also lose...
+
+Shared channels
+Work with customers and partners in the same room.
+
+Calls with notes*
+Start a call in the channel, and let the notes write themselves.*
+
+All your other apps
+Connect the calendar, the files and the bug list you use every day.
+
+*An owner has to turn this on for Fernhill first
+
+Open Natterly (https://example.com/open)
+
+Questions? Write to us (https://example.com/support) or read more (https://example.com/plus) about Natterly Plus.
+
+Facebook: https://example.com/facebook
+Instagram: https://example.com/instagram
+YouTube: https://example.com/youtube
+
+Blog (https://example.com/blog) | Terms (https://example.com/terms) | Help (https://example.com/help) | Community (https://example.com/community)
+
+©2026 Natterly, {{company_address}}
+
+Unofficial example of how Slack builds its warning that a trial ends. Not made by or sent from Slack. The name, words and pictures are our own, not Slack’s.

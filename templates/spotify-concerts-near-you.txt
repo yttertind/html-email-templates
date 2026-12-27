@@ -1,0 +1,61 @@
+Tonearm
+
+Bands you play a lot are coming to Oslo
+
+Thu 10 Sep, 20:00
+Halden Row
+Kiln Hall, Oslo
+
+Get tickets: https://example.com/halden-row
+
+Not for me (https://example.com/hide)
+
+Sat 12 Sep, 19:30
+Night Bus North
+Pier 9, Oslo
+
+Get tickets: https://example.com/night-bus
+
+Not for me (https://example.com/hide)
+
+Fri 18 Sep, 20:00
+Five Lamps
+The Old Depot, Oslo
+
+Get tickets: https://example.com/five-lamps
+
+Not for me (https://example.com/hide)
+
+Sun 20 Sep, 18:00
+Ember & Oak
+Room Two, Oslo
+
+Get tickets: https://example.com/ember-oak
+
+Not for me (https://example.com/hide)
+
+Others you might like
+
+Wed 23 Sep, 20:00
+Marta Sund
+The Loft, Oslo
+Because you play Halden Row
+
+Get tickets: https://example.com/marta-sund
+
+Sat 26 Sep, 22:00
+Low Tide Club
+Cellar 12, Oslo
+Because you play Five Lamps
+
+Get tickets: https://example.com/low-tide
+
+See all concerts: https://example.com/concerts
+
+Tickets are sold by others, not by Tonearm. Times can change, so look at the ticket before you leave home.
+
+Unsubscribe ({{unsubscribe_url}}) · Change your city (https://example.com/city) · Privacy (https://example.com/privacy)
+
+Tonearm, {{company_address}}
+
+Unofficial example of how Spotify builds its email about concerts nearby. Not made by or sent from Spotify. The name, words and pictures are our own, not Spotify’s.

@@ -1,0 +1,43 @@
+Pennon
+
+ISSUE 38 x SEPTEMBER 2026
+
+Tarn & Fell sold out twice without a single sale
+
+They make flasks for people who walk far. After every first order they ask one thing: where are you taking it? The answers decide which email comes next, and 41% of buyers came back within 60 days.
+
+Read the story: https://example.com/story
+
+One question beats ten filters
+
+They used to sort people by age, place and what they spent. Now they sort by one answer, “hills”, “hut” or “desk”, and write three emails in place of thirty.
+See the three emails (https://example.com/emails)
+
+Wait nine days, not two
+
+The second email used to go out before the flask had arrived. Moving it by a week doubled the replies, and the number who left the list fell by half.
+How they picked the day (https://example.com/timing)
+
+WHAT’S NEW IN PENNON
+
+Flags on your charts
+
+Mark the day you changed something, and see on every chart what happened after. Works backwards too, for the last two years.
+Plant the first one (https://example.com/flags)
+
+Bring your own question
+
+Every Thursday at 16:00 we help one shop with one email, live. Next week it could be yours.
+
+Save me a seat: https://example.com/thursday
+
+Blog (https://example.com/blog) Customers (https://example.com/customers) Prices (https://example.com/prices) Help (https://example.com/help) Events (https://example.com/events) Jobs (https://example.com/jobs)
+
+Facebook: https://example.com/facebook
+Instagram: https://example.com/instagram
+YouTube: https://example.com/youtube
+
+UNSUBSCRIBE ({{unsubscribe_url}}) CHOOSE WHAT YOU GET (https://example.com/settings)
+Pennon, {{company_address}}
+
+Unofficial example of how Klaviyo builds its customer story. Not made by or sent from Klaviyo. The name, words and pictures are our own, not Klaviyo’s.

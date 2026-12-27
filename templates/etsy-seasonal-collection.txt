@@ -1,0 +1,51 @@
+Tansy
+Gifts (https://example.com/gifts)Deals (https://example.com/deals)New (https://example.com/new)
+
+Stitch by stitch, all winter long
+
+A blue flower stitched in thick yarn: https://example.com/stitched
+
+Some things can’t be made faster. This week we picked work from people who sew, knot and dot by hand, and who can tell you how many evenings each piece took.
+
+See the collection: https://example.com/stitched
+
+A moon in silver thread
+
+Eleven evenings on black cotton. No two moons turn the same way.
+
+Find your moon (https://example.com/moon)
+
+Two birds on linen
+
+From a pattern somebody’s grandmother drew. The cushion comes with it.
+
+Meet the birds (https://example.com/birds)
+
+Four thousand dots
+
+Painted one by one with the end of a brush. Hang it, or put bread on it.
+
+See more dots (https://example.com/dots)
+
+Cloth with a memory
+
+Old upholstery, washed and mended, and ready for a chair of yours.
+
+Look at the cloth (https://example.com/cloth)
+
+Small enough to wrap
+
+Everything under €30: https://example.com/small
+
+Facebook: https://example.com/facebook
+Instagram: https://example.com/instagram
+YouTube: https://example.com/youtube
+
+Get it for iPhone: https://example.com/iphone
+Get it for Android: https://example.com/android
+
+You get this email because you asked for our picks.
+Unsubscribe ({{unsubscribe_url}}) · Privacy (https://example.com/privacy) · Help (https://example.com/help)
+Tansy, {{company_address}}
+
+Unofficial example of how Etsy builds an email about a collection. Not made by or sent from Etsy. The name, words and pictures are our own, not Etsy’s.

@@ -2,7 +2,7 @@
 
 Rides and food delivery. 12 emails described. The same facts for code: [`uber.json`](uber.json).
 
-<table><tr><td valign="top" width="170"><a href="#trip-receipt"><img src="sketches/uber/trip-receipt.svg" width="150" alt="Sketch: Trip receipt"></a><br>Trip receipt</td><td valign="top" width="170"><a href="#food-order-receipt"><img src="sketches/uber/eats-receipt.svg" width="150" alt="Sketch: Food order receipt"></a><br>Food order receipt</td><td valign="top" width="170"><a href="#food-order-cancelled"><img src="sketches/uber/eats-cancelled.svg" width="150" alt="Sketch: Food order cancelled"></a><br>Food order cancelled</td><td valign="top" width="170"><a href="#login-code"><img src="sketches/uber/login-code.svg" width="150" alt="Sketch: Login code"></a><br>Login code</td><td valign="top" width="170"><a href="#used-on-a-new-device"><img src="sketches/uber/new-device.svg" width="150" alt="Sketch: Used on a new device"></a><br>Used on a new device</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#trip-receipt"><img src="../pictures/uber-trip-receipt.webp" width="150" alt="Picture: Trip receipt"></a><br>Trip receipt</td><td valign="top" width="170"><a href="#food-order-receipt"><img src="sketches/uber/eats-receipt.svg" width="150" alt="Picture: Food order receipt"></a><br>Food order receipt</td><td valign="top" width="170"><a href="#food-order-cancelled"><img src="sketches/uber/eats-cancelled.svg" width="150" alt="Picture: Food order cancelled"></a><br>Food order cancelled</td><td valign="top" width="170"><a href="#login-code"><img src="sketches/uber/login-code.svg" width="150" alt="Picture: Login code"></a><br>Login code</td><td valign="top" width="170"><a href="#used-on-a-new-device"><img src="sketches/uber/new-device.svg" width="150" alt="Picture: Used on a new device"></a><br>Used on a new device</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -35,19 +35,20 @@ Rides and food delivery. 12 emails described. The same facts for code: [`uber.js
 | **Button** | `#000000` with `#ffffff` words, 48 px high, corners 0 px, 16 px words |
 | **Logo** | The word Uber at the top left, 69 by 24. The total and the date stand small at the top right. |
 | **Pictures** | Flat drawings, 144 by 144 in receipts and 700 by 200 to 350 in campaigns. |
+| **Dark** | The footer is black. The email has no version for dark mode. |
 
 What makes an email look like Uber:
 
-- Every corner is square.
-- A receipt opens with the total twice: small at the top right, then at 44 pixels beside the word Total.
-- The colored field behind the greeting tells products apart, cream (#fff2d9) for food.
+- Older emails have square corners. The receipt of 2026 has boxes with corners of 16 pixels and gray pills (#f3f3f3).
+- A receipt says thanks at 44 pixels and shows the total at 32, before any detail.
+- The colored field behind the greeting tells products apart: gray (#e8e8e8) for rides, cream (#fff2d9) for food.
 - The footer is black.
 
 ## The emails
 
 ### Trip receipt
 
-<table><tr><td width="230" valign="top"><img src="sketches/uber/trip-receipt.svg" width="210" alt="Sketch of Uber&#x27;s email: Trip receipt"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/uber-trip-receipt.webp" width="210" alt="Unofficial example of Uber&#x27;s email: Trip receipt"></td><td valign="top">
 
 **Kind:** [Ride receipt](by-type.md#ride-receipt)
 
@@ -57,11 +58,13 @@ What makes an email look like Uber:
 
 **Subject:** Your {weekday} {part of the day} trip with Uber
 
-**Differs from the brand's usual look:** button `#276ef1`
+**Differs from the brand's usual look:** button `#f3f3f3`, words on the button `#000000`
 
-**From top to bottom:** logo, 1 paragraph (total, date), heading (thanks), smaller picture, 144 px high (drawing), large total, 4 fact rows (fare, tolls, waiting), line, 1 fact row (card), 1 list item (driver and car), button, footer on `#000000`
+**From top to bottom:** background turns `#e8e8e8`, logo, 1 paragraph (date, time), heading (thanks), smaller picture, 160 px high (drawing of the car), background turns `#ffffff`, large total, 2 fact rows (trip, tip), heading of 24 px (payment), 1 fact row (card), 2 buttons (pay another way, save as PDF), heading of 24 px (your trip), 1 list item (car, distance and minutes), map (beside the two addresses), a bordered box starts, 1 paragraph (the driver and the rating), button across the full width (rate or tip), the box ends, grid of 2 by 1 (help, lost things), footer on `#000000`
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/personal-your-tuesday-afternoon-trip-with-uber), 28 September 2023; an email we received, 2026
+
+**Unofficial example:** [a whole email built like this one](../templates/uber-trip-receipt.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
@@ -81,6 +84,8 @@ What makes an email look like Uber:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/personal-your-saturday-morning-order-with-uber-eats), 21 September 2023
 
+**Start from:** [Instacart order confirmation](../templates/instacart-order-confirmation.html)
+
 </td></tr></table>
 
 ### Food order cancelled
@@ -98,6 +103,8 @@ What makes an email look like Uber:
 **From top to bottom:** logo, 1 paragraph, heading, large total, 3 fact rows, footer on `#000000`
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/personal-your-saturday-morning-order-with-uber-eats-canceled), 23 September 2023
+
+**Start from:** [Instacart order confirmation](../templates/instacart-order-confirmation.html)
 
 </td></tr></table>
 
@@ -117,7 +124,7 @@ What makes an email look like Uber:
 
 **Source:** an email we received, 2026
 
-**Start from:** [our one-time login code template](../templates/login-code.html)
+**Start from:** [Login code](../templates/login-code.html)
 
 </td></tr></table>
 
@@ -139,6 +146,8 @@ What makes an email look like Uber:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-uber-account-was-used-on-a-new-device), 28 October 2018
 
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
+
 </td></tr></table>
 
 ### Membership payment
@@ -157,7 +166,7 @@ What makes an email look like Uber:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/uber-one-payment-confirmation), 9 October 2023
 
-**Start from:** [our payment receipt template](../templates/payment-receipt.html)
+**Start from:** [Invoice](../templates/invoice.html)
 
 </td></tr></table>
 
@@ -179,6 +188,8 @@ What makes an email look like Uber:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/rider-recap-your-recent-rides-with-uber), 6 January 2018
 
+**Start from:** [Strava monthly recap](../templates/strava-monthly-recap.html)
+
 </td></tr></table>
 
 ### Welcome
@@ -197,7 +208,7 @@ What makes an email look like Uber:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/welcome-to-uber-smiles-davis-2), 28 March 2018
 
-**Start from:** [our welcome & first steps template](../templates/welcome.html)
+**Start from:** [Discord welcome](../templates/discord-welcome.html)
 
 </td></tr></table>
 
@@ -255,7 +266,7 @@ What makes an email look like Uber:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/unlock-your-uber-eats-promo), 20 July 2022
 
-**Start from:** [our promotional offer template](../templates/promotional-offer.html)
+**Start from:** [DoorDash grocery offer](../templates/doordash-grocery-offer.html)
 
 </td></tr></table>
 
@@ -279,4 +290,4 @@ What makes an email look like Uber:
 
 ---
 
-Not connected to Uber. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Uber. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

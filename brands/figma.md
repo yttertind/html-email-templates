@@ -2,7 +2,7 @@
 
 Design tool. 6 emails described. The same facts for code: [`figma.json`](figma.json).
 
-<table><tr><td valign="top" width="170"><a href="#welcome"><img src="sketches/figma/welcome.svg" width="150" alt="Sketch: Welcome"></a><br>Welcome</td><td valign="top" width="170"><a href="#you-joined-a-team"><img src="sketches/figma/joined-team.svg" width="150" alt="Sketch: You joined a team"></a><br>You joined a team</td><td valign="top" width="170"><a href="#release-notes"><img src="sketches/figma/release-notes.svg" width="150" alt="Sketch: Release notes"></a><br>Release notes</td><td valign="top" width="170"><a href="#conference"><img src="sketches/figma/config.svg" width="150" alt="Sketch: Conference"></a><br>Conference</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#release-notes"><img src="../pictures/figma-release-notes.webp" width="150" alt="Picture: Release notes"></a><br>Release notes</td><td valign="top" width="170"><a href="#welcome"><img src="sketches/figma/welcome.svg" width="150" alt="Picture: Welcome"></a><br>Welcome</td><td valign="top" width="170"><a href="#you-joined-a-team"><img src="sketches/figma/joined-team.svg" width="150" alt="Picture: You joined a team"></a><br>You joined a team</td><td valign="top" width="170"><a href="#conference"><img src="sketches/figma/config.svg" width="150" alt="Picture: Conference"></a><br>Conference</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -18,23 +18,23 @@ Design tool. 6 emails described. The same facts for code: [`figma.json`](figma.j
 | | |
 |---|---|
 | **Width** | 670 px |
-| **Behind the email** | `#000000` |
-| **The email itself** | `#000000` |
-| **Text** | `#fdfdfd` |
+| **Behind the email** | `#ffffff` |
+| **The email itself** | `#ffffff` |
+| **Text** | `#000000` |
 | **Small print** | `#a5a5a5` |
-| **Accent** | `#fdfdfd` |
+| **Accent** | `#5551ff` |
 | **Font** | Whyte, then Helvetica, Arial, sans-serif |
-| **Heading** | 26/30 px, weight 700, `#fdfdfd`, center |
-| **Body text** | 18/22 px, `#fdfdfd` |
-| **Button** | `#000000` with `#ffffff` words, `#fdfdfd` border, 58 px high, corners 5 px, 20 px words |
+| **Heading** | 26/30 px, weight 700, `#000000`, center |
+| **Body text** | 20/28 px, `#000000` |
+| **Button** | `#5551ff` with `#ffffff` words, 62 px high, corners 8 px, 20 px words |
 | **Logo** | Drawn into the first picture. |
 | **Pictures** | Large graphic pictures with flat, loud colors, 650 by 433, and small ones of 289 by 193 in pairs. |
-| **Dark** | The whole email is black for everyone. |
+| **Dark** | The emails have their own dark version, black (#000000) with white words, for readers who use dark mode. |
 
 What makes an email look like Figma:
 
-- Black ground, white words, and only the pictures have color.
-- Buttons have an outline and no fill, 173 by 58.
+- White ground and black words, so that the color comes from the pictures.
+- One violet button (#5551ff) of 177 by 62.
 - Release notes give each feature one picture, one bold line and one sentence.
 
 ## The emails
@@ -51,11 +51,11 @@ What makes an email look like Figma:
 
 **Subject:** Welcome to Figma
 
-**From top to bottom:** full-width picture, 433 px high, heading, 2 paragraphs, outlined button, 3 list items (picture of 150 by 150 beside each text), footer
+**From top to bottom:** full-width picture, 433 px high, heading, 2 paragraphs, button, 3 list items (picture of 150 by 150 beside each text), footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/welcome-to-figma), 6 February 2026
 
-**Start from:** [our welcome & first steps template](../templates/welcome.html)
+**Start from:** [Discord welcome](../templates/discord-welcome.html)
 
 </td></tr></table>
 
@@ -71,17 +71,17 @@ What makes an email look like Figma:
 
 **Subject:** Congrats on joining your team in Figma
 
-**From top to bottom:** full-width picture, 433 px high, heading, 2 paragraphs, outlined button, 3 list items, footer
+**From top to bottom:** full-width picture, 433 px high, heading, 2 paragraphs, button, 3 list items, footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/congrats-on-joining-your-team-in-figma), 18 June 2024
 
-**Start from:** [our welcome & first steps template](../templates/welcome.html)
+**Start from:** [Discord welcome](../templates/discord-welcome.html)
 
 </td></tr></table>
 
 ### Release notes
 
-<table><tr><td width="230" valign="top"><img src="sketches/figma/release-notes.svg" width="210" alt="Sketch of Figma&#x27;s email: Release notes"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/figma-release-notes.webp" width="210" alt="Unofficial example of Figma&#x27;s email: Release notes"></td><td valign="top">
 
 **Kind:** [New feature](by-type.md#new-feature)
 
@@ -91,11 +91,13 @@ What makes an email look like Figma:
 
 **Subject:** {month} release notes from Figma
 
-**From top to bottom:** full-width picture, 433 px high, heading, 2 paragraphs, heading of 32 px, full-width picture, 380 px high, 2 paragraphs, grid of 2 by 3 (small pictures with a line under), outlined button, footer
+**Differs from the brand's usual look:** width 652 px
+
+**From top to bottom:** full-width picture, 280 px high (the words Release notes), 2 paragraphs, full-width picture, 319 px high, heading of 32 px, 1 paragraph (with a link), grid of 2 by 1 (a feature under each picture), heading of 32 px (and more), 4 list items, line, footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/april-release-notes-from-figma), 9 April 2025
 
-**Start from:** [our feature announcement template](../templates/feature-announcement.html)
+**Unofficial example:** [a whole email built like this one](../templates/figma-release-notes.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
@@ -111,11 +113,11 @@ What makes an email look like Figma:
 
 **Subject:** Config {year}
 
-**From top to bottom:** full-width picture, 433 px high, heading, 2 paragraphs, outlined button, grid of 2 by 2, footer
+**From top to bottom:** full-width picture, 433 px high, heading, 2 paragraphs, button, grid of 2 by 2, footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/figma-config-2026-launch), 7 July 2026
 
-**Start from:** [our webinar invitation template](../templates/webinar-invitation.html)
+**Start from:** [Vimeo webinar invitation](../templates/vimeo-webinar-invitation.html)
 
 </td></tr></table>
 
@@ -129,6 +131,8 @@ What makes an email look like Figma:
 
 **Source:** [the brand's help page](https://help.figma.com/hc/en-us/articles/360039813234-Manage-your-notification-preferences), read 27 December 2026
 
+**Start from:** [Comment notification](../templates/comment-notification.html)
+
 ### Invitations and requests
 
 **Kind:** [Team invitation](by-type.md#team-invitation)
@@ -139,8 +143,8 @@ What makes an email look like Figma:
 
 **Source:** [the brand's help page](https://help.figma.com/hc/en-us/articles/360039813234-Manage-your-notification-preferences), read 27 December 2026
 
-**Start from:** [our team invitation template](../templates/team-invitation.html)
+**Start from:** [GitHub team invitation](../templates/github-team-invitation.html)
 
 ---
 
-Not connected to Figma. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Figma. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

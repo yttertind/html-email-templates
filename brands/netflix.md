@@ -2,7 +2,7 @@
 
 Film and series streaming. 12 emails described. The same facts for code: [`netflix.json`](netflix.json).
 
-<table><tr><td valign="top" width="170"><a href="#new-device-signed-in"><img src="sketches/netflix/new-device.svg" width="150" alt="Sketch: New device signed in"></a><br>New device signed in</td><td valign="top" width="170"><a href="#password-changed"><img src="sketches/netflix/password-changed.svg" width="150" alt="Sketch: Password changed"></a><br>Password changed</td><td valign="top" width="170"><a href="#welcome"><img src="sketches/netflix/welcome.svg" width="150" alt="Sketch: Welcome"></a><br>Welcome</td><td valign="top" width="170"><a href="#price-change"><img src="sketches/netflix/price-change.svg" width="150" alt="Sketch: Price change"></a><br>Price change</td><td valign="top" width="170"><a href="#membership-cancelled"><img src="sketches/netflix/cancelled.svg" width="150" alt="Sketch: Membership cancelled"></a><br>Membership cancelled</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#new-season-coming"><img src="../pictures/netflix-new-season.webp" width="150" alt="Picture: New season coming"></a><br>New season coming</td><td valign="top" width="170"><a href="#new-device-signed-in"><img src="sketches/netflix/new-device.svg" width="150" alt="Picture: New device signed in"></a><br>New device signed in</td><td valign="top" width="170"><a href="#password-changed"><img src="sketches/netflix/password-changed.svg" width="150" alt="Picture: Password changed"></a><br>Password changed</td><td valign="top" width="170"><a href="#welcome"><img src="sketches/netflix/welcome.svg" width="150" alt="Picture: Welcome"></a><br>Welcome</td><td valign="top" width="170"><a href="#price-change"><img src="sketches/netflix/price-change.svg" width="150" alt="Picture: Price change"></a><br>Price change</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -61,6 +61,8 @@ What makes an email look like Netflix:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/a-new-device-is-using-your-account), 14 July 2022; [the brand's help page](https://help.netflix.com/en/node/100775), read 27 December 2026
 
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
+
 </td></tr></table>
 
 ### Password changed
@@ -78,6 +80,8 @@ What makes an email look like Netflix:
 **From top to bottom:** logo, heading, 3 paragraphs, 3 paragraphs (what to do if it was not you), footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-password-has-been-changed), 25 February 2023
+
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
 
 </td></tr></table>
 
@@ -99,7 +103,7 @@ What makes an email look like Netflix:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/welcome-to-netflix-smiles-davis), 16 June 2017
 
-**Start from:** [our welcome & first steps template](../templates/welcome.html)
+**Start from:** [Discord welcome](../templates/discord-welcome.html)
 
 </td></tr></table>
 
@@ -121,7 +125,7 @@ What makes an email look like Netflix:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/confirmation-of-changes-to-your-membership), 21 March 2018; [the brand's help page](https://help.netflix.com/en/node/62990), read 27 December 2026
 
-**Start from:** [our subscription renewal template](../templates/subscription-renewal.html)
+**Start from:** [Amazon Prime renewal notice](../templates/amazon-membership-renewal.html)
 
 </td></tr></table>
 
@@ -141,7 +145,7 @@ What makes an email look like Netflix:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/were-sorry-to-say-goodbye), 29 June 2023
 
-**Start from:** [our win-back campaign template](../templates/win-back.html)
+**Start from:** [Duolingo win-back](../templates/duolingo-win-back.html)
 
 </td></tr></table>
 
@@ -163,7 +167,7 @@ What makes an email look like Netflix:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/happy-friday-smiles-davis-time-to-come-back-to-netflix), 20 May 2020
 
-**Start from:** [our win-back campaign template](../templates/win-back.html)
+**Start from:** [Duolingo win-back](../templates/duolingo-win-back.html)
 
 </td></tr></table>
 
@@ -185,6 +189,8 @@ What makes an email look like Netflix:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/dont-forget-to-finish-altered-carbon), 25 January 2021
 
+**Start from:** [Spotify concerts near you](../templates/spotify-concerts-near-you.html)
+
 </td></tr></table>
 
 ### Because you watched
@@ -205,11 +211,13 @@ What makes an email look like Netflix:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/-new-suggestion-because-you-watched-project-power), 26 January 2021
 
+**Start from:** [Spotify concerts near you](../templates/spotify-concerts-near-you.html)
+
 </td></tr></table>
 
 ### New season coming
 
-<table><tr><td width="230" valign="top"><img src="sketches/netflix/coming-soon.svg" width="210" alt="Sketch of Netflix&#x27;s email: New season coming"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/netflix-new-season.webp" width="210" alt="Unofficial example of Netflix&#x27;s email: New season coming"></td><td valign="top">
 
 **Kind:** [Recommendations](by-type.md#recommendations)
 
@@ -224,6 +232,8 @@ What makes an email look like Netflix:
 **From top to bottom:** background turns `#000000`, full-width picture, 390 px high (key art), 2 paragraphs, outlined button (remind me), heading of 24 px, grid of 3 by 3 (posters), footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/coming-friday-july-31st-the-umbrella-academy-season-2), 3 September 2021
+
+**Unofficial example:** [a whole email built like this one](../templates/netflix-new-season.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
@@ -245,7 +255,7 @@ What makes an email look like Netflix:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/what-did-you-think-of-mile-22), 8 March 2021
 
-**Start from:** [our review request template](../templates/review-request.html)
+**Start from:** [Etsy review request](../templates/etsy-review-request.html)
 
 </td></tr></table>
 
@@ -265,6 +275,8 @@ What makes an email look like Netflix:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/kids-update-weekly-recap-for-kids), 4 May 2021
 
+**Start from:** [Weekly summary](../templates/weekly-summary.html)
+
 </td></tr></table>
 
 ### New feature
@@ -283,10 +295,10 @@ What makes an email look like Netflix:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/new-introducing-profile-transfer), 26 October 2022
 
-**Start from:** [our feature announcement template](../templates/feature-announcement.html)
+**Start from:** [Figma release notes](../templates/figma-release-notes.html)
 
 </td></tr></table>
 
 ---
 
-Not connected to Netflix. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Netflix. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

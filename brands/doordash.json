@@ -5,7 +5,7 @@
   "site": "https://www.doordash.com",
   "style": {
     "width": 700,
-    "page": "#ffffff",
+    "page": "#f4f4f4",
     "surface": "#ffffff",
     "text": "#191919",
     "muted": "#9a9a9a",
@@ -13,14 +13,7 @@
     "font": {"brand": "TT Norms", "fallback": "system-ui, sans-serif"},
     "heading": {"size": 50, "line": 50, "weight": 800, "color": "#ff3008", "align": "left"},
     "body": {"size": 16, "color": "#191919"},
-    "button": {
-      "background": "#ffffff",
-      "color": "#191919",
-      "radius": 30,
-      "height": 48,
-      "fontSize": 18,
-      "border": "#ff3008"
-    },
+    "button": {"background": "#ff3008", "color": "#ffffff", "radius": 30, "height": 48, "fontSize": 18},
     "logo": "The mark at the top left, in red.",
     "images": "Flat drawings, 577 by 298, one for each step of the order. Product photos at 230 in cart emails.",
     "dark": "The email has its own dark version (#191919 with white words) for readers who use dark mode."
@@ -44,7 +37,7 @@
         {"block": "heading"},
         {"block": "image", "height": 298, "note": "drawing"},
         {"block": "text", "count": 1, "note": "when it arrives"},
-        {"block": "button", "align": "left", "outline": true, "note": "follow the order"},
+        {"block": "button", "align": "left", "note": "follow the order"},
         {"block": "list", "count": 3, "note": "what was ordered"},
         {"block": "rows", "count": 5},
         {"block": "total"},
@@ -146,23 +139,23 @@
       "basis": "inferred",
       "subject": "Hey, you made it. Here is 40% off",
       "layout": [
-        {"block": "section", "background": "#eb1700"},
+        {"block": "section", "background": "#ff3008"},
         {"block": "logo", "align": "center"},
         {"block": "heading", "size": 72, "align": "center"},
         {"block": "code", "note": "the offer code"},
         {"block": "button", "align": "center"},
-        {"block": "section", "background": "#520000"},
+        {"block": "section", "background": "#feffff"},
         {"block": "list", "count": 3},
         {"block": "button", "align": "center"},
         {"block": "footer"}
       ],
       "style": {
-        "page": "#520000",
-        "surface": "#eb1700",
+        "page": "#f4f4f4",
+        "surface": "#ff3008",
         "heading": "#ffc4fc",
         "text": "#ffffff",
         "buttonBackground": "#feffff",
-        "buttonColor": "#191919"
+        "buttonColor": "#280f4d"
       },
       "sources": [
         {
@@ -196,7 +189,8 @@
           "url": "https://reallygoodemails.com/emails/we-saved-this-dashmart-cart-for-you",
           "date": "2025-12-12"
         }
-      ]
+      ],
+      "style": {"page": "#f4f4f4", "surface": "#ffc7b5", "heading": "#eb1700"}
     }
   ]
 }

@@ -16,7 +16,7 @@
     "button": {"background": "#1cb0f6", "color": "#ffffff", "radius": 9, "height": 43, "fontSize": 16},
     "logo": "The word, 100 by 23, centered at the top.",
     "images": "A drawn character, 170 to 260 pixels, right under the logo. It carries the feeling of the email.",
-    "dark": "The weekly report is nearly black (#1c1c1e). Emails about the paid plan are deep navy (#000437)."
+    "dark": "Emails about the paid plan are deep navy (#000437). The weekly report has its own version for dark mode (#1c1c1e)."
   },
   "signature": [
     "One character, one short line, one button, all centered.",
@@ -93,7 +93,6 @@
         {"block": "stats", "count": 3},
         {"block": "footer"}
       ],
-      "style": {"page": "#1c1c1e", "surface": "#1c1c1e", "text": "#ffffff"},
       "sources": [
         {
           "kind": "gallery",
@@ -144,11 +143,7 @@
         {"block": "footer"}
       ],
       "sources": [
-        {
-          "kind": "gallery",
-          "url": "https://reallygoodemails.com/emails/you-made-duo-sad",
-          "date": "2023-10-09"
-        }
+        {"kind": "gallery", "url": "https://reallygoodemails.com/emails/you-made-duo-sad", "date": "2023-10-09"}
       ]
     },
     {
@@ -192,11 +187,7 @@
         {"block": "footer"}
       ],
       "sources": [
-        {
-          "kind": "gallery",
-          "url": "https://reallygoodemails.com/emails/its-your-duoversary",
-          "date": "2024-05-13"
-        }
+        {"kind": "gallery", "url": "https://reallygoodemails.com/emails/its-your-duoversary", "date": "2024-05-13"}
       ]
     },
     {

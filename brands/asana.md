@@ -2,7 +2,7 @@
 
 Work management. 2 emails described. The same facts for code: [`asana.json`](asana.json).
 
-<table><tr><td valign="top" width="170"><a href="#invited-to-a-team"><img src="sketches/asana/invite.svg" width="150" alt="Sketch: Invited to a team"></a><br>Invited to a team</td><td valign="top" width="170"><a href="#welcome-to-the-trial"><img src="sketches/asana/trial-welcome.svg" width="150" alt="Sketch: Welcome to the trial"></a><br>Welcome to the trial</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#invited-to-a-team"><img src="sketches/asana/invite.svg" width="150" alt="Picture: Invited to a team"></a><br>Invited to a team</td><td valign="top" width="170"><a href="#welcome-to-the-trial"><img src="sketches/asana/trial-welcome.svg" width="150" alt="Picture: Welcome to the trial"></a><br>Welcome to the trial</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -49,7 +49,7 @@ What makes an email look like Asana:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/action-required-smiles-davis-invited-you-to-join-tomorrow-health-in-asana), 17 June 2020
 
-**Start from:** [our team invitation template](../templates/team-invitation.html)
+**Start from:** [GitHub team invitation](../templates/github-team-invitation.html)
 
 </td></tr></table>
 
@@ -71,10 +71,10 @@ What makes an email look like Asana:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/welcome-to-your-asana-trial), 14 November 2025
 
-**Start from:** [our welcome & first steps template](../templates/welcome.html)
+**Start from:** [Discord welcome](../templates/discord-welcome.html)
 
 </td></tr></table>
 
 ---
 
-Not connected to Asana. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Asana. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

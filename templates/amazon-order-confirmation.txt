@@ -1,0 +1,36 @@
+Everbarn: Order confirmation
+
+Hello Alex,
+
+Thank you for your order. We write again when it leaves the warehouse.
+
+Details
+
+Order #EB-4471-20938 (https://example.com/orders/4471)
+
+Arriving:
+Tuesday, 8 September
+
+View or change order: https://example.com/orders/4471
+Ship to:
+Alex Morgan
+Oslo, Norway
+Items: €42.40
+Shipping: €3.90
+Order total: €46.30
+
+See you again soon.
+
+Everbarn
+
+More for a dark evening
+
+Steel flask, 0.75 liters (https://example.com/flask)
+€34.00
+Two cups, fired in Bergen (https://example.com/cups)
+€28.00
+
+Everbarn Payments handles your payment. {{company_address}}
+You bought under our terms (https://example.com/terms) and privacy notice (https://example.com/privacy). You can send things back within 30 days. If a part of the order comes from another shop, that shop sends its own receipt.
+Nobody reads replies to this address. Use the help pages instead.
+Unofficial example of how Amazon builds its order confirmation. Not made by or sent from Amazon. The name, words and pictures are our own, not Amazon’s.

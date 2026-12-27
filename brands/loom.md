@@ -2,7 +2,7 @@
 
 Video messages. 5 emails described. The same facts for code: [`loom.json`](loom.json).
 
-<table><tr><td valign="top" width="170"><a href="#reminder-of-an-invitation"><img src="sketches/loom/invite-reminder.svg" width="150" alt="Sketch: Reminder of an invitation"></a><br>Reminder of an invitation</td><td valign="top" width="170"><a href="#your-video-was-watched"><img src="sketches/loom/first-view.svg" width="150" alt="Sketch: Your video was watched"></a><br>Your video was watched</td><td valign="top" width="170"><a href="#welcome"><img src="sketches/loom/welcome.svg" width="150" alt="Sketch: Welcome"></a><br>Welcome</td><td valign="top" width="170"><a href="#monthly-review"><img src="sketches/loom/monthly.svg" width="150" alt="Sketch: Monthly review"></a><br>Monthly review</td><td valign="top" width="170"><a href="#year-in-review"><img src="sketches/loom/year.svg" width="150" alt="Sketch: Year in review"></a><br>Year in review</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#reminder-of-an-invitation"><img src="sketches/loom/invite-reminder.svg" width="150" alt="Picture: Reminder of an invitation"></a><br>Reminder of an invitation</td><td valign="top" width="170"><a href="#your-video-was-watched"><img src="sketches/loom/first-view.svg" width="150" alt="Picture: Your video was watched"></a><br>Your video was watched</td><td valign="top" width="170"><a href="#welcome"><img src="sketches/loom/welcome.svg" width="150" alt="Picture: Welcome"></a><br>Welcome</td><td valign="top" width="170"><a href="#monthly-review"><img src="sketches/loom/monthly.svg" width="150" alt="Picture: Monthly review"></a><br>Monthly review</td><td valign="top" width="170"><a href="#year-in-review"><img src="sketches/loom/year.svg" width="150" alt="Picture: Year in review"></a><br>Year in review</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -54,7 +54,7 @@ What makes an email look like Loom:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/reminder-email-smiles-davis-has-invited-you-to-join-your-team-on-loom), 18 June 2024
 
-**Start from:** [our team invitation template](../templates/team-invitation.html)
+**Start from:** [GitHub team invitation](../templates/github-team-invitation.html)
 
 </td></tr></table>
 
@@ -94,7 +94,7 @@ What makes an email look like Loom:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/welcome-to-loom-), 12 April 2021
 
-**Start from:** [our welcome & first steps template](../templates/welcome.html)
+**Start from:** [Discord welcome](../templates/discord-welcome.html)
 
 </td></tr></table>
 
@@ -113,6 +113,8 @@ What makes an email look like Loom:
 **From top to bottom:** logo, heading of 90 px (one number), 1 paragraph, 3 large numbers, button, footer
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-april-loom-review), 29 June 2023
+
+**Start from:** [Strava monthly recap](../templates/strava-monthly-recap.html)
 
 </td></tr></table>
 
@@ -134,8 +136,10 @@ What makes an email look like Loom:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/the-loom-year-in-review-is-here), 4 February 2026
 
+**Start from:** [Strava monthly recap](../templates/strava-monthly-recap.html)
+
 </td></tr></table>
 
 ---
 
-Not connected to Loom. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Loom. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

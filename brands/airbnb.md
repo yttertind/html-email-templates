@@ -2,7 +2,7 @@
 
 Places to stay. 13 emails described. The same facts for code: [`airbnb.json`](airbnb.json).
 
-<table><tr><td valign="top" width="170"><a href="#welcome"><img src="sketches/airbnb/welcome.svg" width="150" alt="Sketch: Welcome"></a><br>Welcome</td><td valign="top" width="170"><a href="#code-or-new-sign-in"><img src="sketches/airbnb/login-code.svg" width="150" alt="Sketch: Code or new sign-in"></a><br>Code or new sign-in</td><td valign="top" width="170"><a href="#booking-request-sent"><img src="sketches/airbnb/request-sent.svg" width="150" alt="Sketch: Booking request sent"></a><br>Booking request sent</td><td valign="top" width="170"><a href="#booking-confirmed-with-receipt"><img src="sketches/airbnb/confirmed.svg" width="150" alt="Sketch: Booking confirmed with receipt"></a><br>Booking confirmed with receipt</td><td valign="top" width="170"><a href="#pack-your-bags"><img src="sketches/airbnb/reminder.svg" width="150" alt="Sketch: Pack your bags"></a><br>Pack your bags</td></tr></table>
+<table><tr><td valign="top" width="170"><a href="#booking-confirmed-with-receipt"><img src="../pictures/airbnb-booking-confirmed.webp" width="150" alt="Picture: Booking confirmed with receipt"></a><br>Booking confirmed with receipt</td><td valign="top" width="170"><a href="#welcome"><img src="sketches/airbnb/welcome.svg" width="150" alt="Picture: Welcome"></a><br>Welcome</td><td valign="top" width="170"><a href="#code-or-new-sign-in"><img src="sketches/airbnb/login-code.svg" width="150" alt="Picture: Code or new sign-in"></a><br>Code or new sign-in</td><td valign="top" width="170"><a href="#booking-request-sent"><img src="sketches/airbnb/request-sent.svg" width="150" alt="Picture: Booking request sent"></a><br>Booking request sent</td><td valign="top" width="170"><a href="#pack-your-bags"><img src="sketches/airbnb/reminder.svg" width="150" alt="Picture: Pack your bags"></a><br>Pack your bags</td></tr></table>
 
 | Email | Sent when | Timing | How we know |
 |---|---|---|---|
@@ -61,7 +61,7 @@ What makes an email look like Airbnb:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/welcome-to-airbnb-2), 19 June 2023
 
-**Start from:** [our welcome & first steps template](../templates/welcome.html)
+**Start from:** [Discord welcome](../templates/discord-welcome.html)
 
 </td></tr></table>
 
@@ -81,6 +81,8 @@ What makes an email look like Airbnb:
 
 **Source:** an email we received, 2026
 
+**Start from:** [New sign-in alert](../templates/new-sign-in.html)
+
 </td></tr></table>
 
 ### Booking request sent
@@ -99,11 +101,13 @@ What makes an email look like Airbnb:
 
 **Source:** an email we received, 2026
 
+**Start from:** [Airbnb booking confirmation](../templates/airbnb-booking-confirmed.html)
+
 </td></tr></table>
 
 ### Booking confirmed with receipt
 
-<table><tr><td width="230" valign="top"><img src="sketches/airbnb/confirmed.svg" width="210" alt="Sketch of Airbnb&#x27;s email: Booking confirmed with receipt"></td><td valign="top">
+<table><tr><td width="230" valign="top"><img src="../pictures/airbnb-booking-confirmed.webp" width="210" alt="Unofficial example of Airbnb&#x27;s email: Booking confirmed with receipt"></td><td valign="top">
 
 **Kind:** [Booking confirmation](by-type.md#booking-confirmation)
 
@@ -116,6 +120,8 @@ What makes an email look like Airbnb:
 **From top to bottom:** logo, heading, full-width picture, 330 px high (the place), 1 paragraph (its name and host), 2 fact rows (check-in, check-out), 2 paragraphs (address with a link to directions), 1 fact row (guests), button, 3 list items (house rules, safety, cancellation), 4 fact rows (price), 1 fact row (payment), outlined button (receipt), 2 paragraphs (how to reach the host and Airbnb), footer
 
 **Source:** an email we received, 2026
+
+**Unofficial example:** [a whole email built like this one](../templates/airbnb-booking-confirmed.html), with a sender, words and pictures of our own
 
 </td></tr></table>
 
@@ -135,6 +141,8 @@ What makes an email look like Airbnb:
 
 **Source:** an email we received, 2026
 
+**Start from:** [Airbnb booking confirmation](../templates/airbnb-booking-confirmed.html)
+
 </td></tr></table>
 
 ### Welcome to the place
@@ -152,6 +160,8 @@ What makes an email look like Airbnb:
 **From top to bottom:** logo, heading, 2 paragraphs, button (write to the host), 3 list items, footer
 
 **Source:** an email we received, 2026
+
+**Start from:** [Airbnb booking confirmation](../templates/airbnb-booking-confirmed.html)
 
 </td></tr></table>
 
@@ -171,6 +181,8 @@ What makes an email look like Airbnb:
 
 **Source:** an email we received, 2026
 
+**Start from:** [Comment notification](../templates/comment-notification.html)
+
 </td></tr></table>
 
 ### Write a review
@@ -189,7 +201,7 @@ What makes an email look like Airbnb:
 
 **Source:** an email we received, 2026; [the brand's help page](https://www.airbnb.com/help/article/13), read 27 December 2026
 
-**Start from:** [our review request template](../templates/review-request.html)
+**Start from:** [Etsy review request](../templates/etsy-review-request.html)
 
 </td></tr></table>
 
@@ -209,7 +221,7 @@ What makes an email look like Airbnb:
 
 **Source:** an email we received, 2026; [the brand's help page](https://www.airbnb.com/help/article/13), read 27 December 2026
 
-**Start from:** [our review request template](../templates/review-request.html)
+**Start from:** [Etsy review request](../templates/etsy-review-request.html)
 
 </td></tr></table>
 
@@ -247,6 +259,8 @@ What makes an email look like Airbnb:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/your-lake-vacay-wont-book-itself), 18 July 2023
 
+**Start from:** [Spotify concerts near you](../templates/spotify-concerts-near-you.html)
+
 </td></tr></table>
 
 ### Big launch
@@ -265,7 +279,7 @@ What makes an email look like Airbnb:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/introducing-a-whole-new-airbnb), 25 July 2025
 
-**Start from:** [our product launch template](../templates/product-launch.html)
+**Start from:** [Apple product launch](../templates/apple-product-launch.html)
 
 </td></tr></table>
 
@@ -285,10 +299,10 @@ What makes an email look like Airbnb:
 
 **Source:** [the email on Really Good Emails](https://reallygoodemails.com/emails/all-new-checkout-instructions-are-here), 18 August 2023
 
-**Start from:** [our feature announcement template](../templates/feature-announcement.html)
+**Start from:** [Figma release notes](../templates/figma-release-notes.html)
 
 </td></tr></table>
 
 ---
 
-Not connected to Airbnb. The sketches are simplified and show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)
+Not connected to Airbnb. The sketches are simplified. Sketches and examples show no logo, picture or text of theirs. [All brands](README.md) · [By kind of email](by-type.md)

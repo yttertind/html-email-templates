@@ -1,15 +1,45 @@
-Hi Alex, here is your invoice for the September design retainer.
+Vantry: Invoice VN-2026-0817
 
-Invoice: INV-204
-Design retainer: $1,200.00
-Tax: $0.00
-Amount due: $1,200.00 USD
-Due date: September 24, 2026
+€182.50
 
-View and pay invoice: https://example.com/invoices/204
+Paid on 1 September 2026. There is nothing you need to do.
 
-If you have already arranged payment, thank you. Contact billing with any questions: https://example.com/billing/help
+Download PDF: https://example.com/invoice.pdf
 
----
-Northstar
-Help: https://example.com/help
+Billed to
+Fernhill Studio AS
+12 Example Street
+0150 Oslo, Norway
+NO 999 999 999 MVA
+For the time
+1 to 31 August 2026
+
+Paid with
+Visa ending in 4242
+
+Team plan
+6 seats at €20.00
+€120.00
+
+Traffic
+412 GB, first 1,000 GB included
+€0.00
+
+Build minutes
+1,860 above your 6,000, at €0.01
+€18.60
+
+Image storage
+74 GB at €0.10
+€7.40
+
+Before VAT: €146.00
+VAT 25%: €36.50
+
+Total: €182.50
+
+You were 24% above your included build minutes. Turning on the build cache for fernhill-web would have covered most of it. Show me how (https://example.com/cache)
+
+All invoices (https://example.com/billing) Change plan (https://example.com/plan) Help (https://example.com/help)
+
+Vantry, {{company_address}}

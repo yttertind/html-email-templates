@@ -1,0 +1,62 @@
+{
+  "id": "klaviyo",
+  "name": "Klaviyo",
+  "kind": "Email tool for shops",
+  "site": "https://www.klaviyo.com",
+  "style": {
+    "width": 600,
+    "page": "#ffffff",
+    "surface": "#232426",
+    "text": "#ffffff",
+    "accent": "#c9aef1",
+    "font": {"brand": "Söhne", "fallback": "Helvetica, Arial, sans-serif"},
+    "heading": {"size": 34, "line": 41, "weight": 400, "color": "#ffffff", "align": "center"},
+    "body": {"size": 18, "line": 29, "color": "#ffffff"},
+    "button": {"background": "#ffffff", "color": "#232426", "radius": 65, "height": 58, "fontSize": 18},
+    "logo": "Centered, 125 wide, with the number of the issue under it in small capitals.",
+    "images": "One drawing or photo of 350, and two slanted edges across the whole width.",
+    "dark": "Nearly black (#232426) for everyone, with one lilac field. In dark mode the lilac field and the white end turn dark too."
+  },
+  "signature": [
+    "Slanted edges lead from the dark story into a lilac field (#c9aef1) and back.",
+    "Headings are light (400) and large, and the button is a white pill.",
+    "One story comes first, and news about the product comes after."
+  ],
+  "emails": [
+    {
+      "id": "customer-story",
+      "name": "Customer story",
+      "type": "customer-story",
+      "trigger": "A new issue of the newsletter",
+      "timing": "Not known",
+      "basis": "inferred",
+      "subject": "{shop}’s recipe for growth",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "text", "count": 1, "align": "center", "note": "number of the issue"},
+        {"block": "image", "height": 240, "inset": true},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "heading", "size": 28, "align": "left"},
+        {"block": "text", "count": 1},
+        {"block": "heading", "size": 28, "align": "left"},
+        {"block": "text", "count": 1},
+        {"block": "section", "background": "#c9aef1"},
+        {"block": "heading", "size": 28, "align": "center", "note": "what is new in the product"},
+        {"block": "list", "count": 1},
+        {"block": "section", "background": "#232426"},
+        {"block": "heading", "size": 28, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "footer", "background": "#ffffff", "align": "center"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/klaviyo-ai-castores-recipe-for-ecommerce-growth",
+          "date": "2024-09-25"
+        }
+      ]
+    }
+  ]
+}
