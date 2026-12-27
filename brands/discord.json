@@ -1,0 +1,68 @@
+{
+  "id": "discord",
+  "name": "Discord",
+  "kind": "Chat for communities",
+  "site": "https://discord.com",
+  "style": {
+    "width": 604,
+    "page": "#f9f9f9",
+    "surface": "#ffffff",
+    "text": "#4f5660",
+    "muted": "#747f8d",
+    "accent": "#5865f2",
+    "font": {"brand": "Poppins", "fallback": "Helvetica Neue, Helvetica, Arial, sans-serif"},
+    "heading": {"size": 20, "line": 24, "weight": 700, "color": "#2e3338", "align": "left"},
+    "body": {"size": 14, "line": 20, "color": "#4f5660"},
+    "button": {"background": "#5865f2", "color": "#ffffff", "radius": 20, "height": 43, "fontSize": 14},
+    "logo": "The word, centered above the white card.",
+    "images": "One wide drawing at the top of the welcome."
+  },
+  "signature": [
+    "The button fills the whole width, 540 by 43, as a pill.",
+    "Small words at 14 pixels, in the same tone as the app."
+  ],
+  "emails": [
+    {
+      "id": "welcome",
+      "name": "Welcome",
+      "type": "welcome",
+      "trigger": "Someone makes an account",
+      "timing": "Right after signing up",
+      "basis": "inferred",
+      "subject": "Welcome to Discord",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "image", "height": 240},
+        {"block": "heading"},
+        {"block": "text", "count": 2},
+        {"block": "button", "full": true},
+        {"block": "heading"},
+        {"block": "list", "count": 2, "note": "two ways to find friends"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/welcome-to-discord",
+          "date": "2022-06-02"
+        }
+      ]
+    },
+    {
+      "id": "inactive",
+      "name": "Unused account",
+      "type": "inactive-account",
+      "trigger": "The account has not been used for two years",
+      "timing": "30 days before it is deleted, again 13 days before, and on the last day",
+      "basis": "observed",
+      "sources": [
+        {"kind": "received", "date": "2026"},
+        {
+          "kind": "help page",
+          "url": "https://support.discord.com/hc/en-us/articles/5106714856215-Inactive-Account-Deletion",
+          "date": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}

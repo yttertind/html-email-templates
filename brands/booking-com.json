@@ -1,0 +1,105 @@
+{
+  "id": "booking-com",
+  "name": "Booking.com",
+  "kind": "Hotels and travel",
+  "site": "https://www.booking.com",
+  "style": {
+    "width": 656,
+    "page": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#333333",
+    "accent": "#003580",
+    "font": {"brand": "System font", "fallback": "-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif"},
+    "heading": {"size": 48, "line": 62, "weight": 700, "color": "#ffffff", "align": "left"},
+    "body": {"size": 16, "color": "#333333"},
+    "logo": "The word in white on a blue bar, with the member level at the right.",
+    "images": "Photos of places, in rows."
+  },
+  "signature": [
+    "A blue field (#003b95) holds logo, level and headline.",
+    "The member level is shown each time, as a reason to book here."
+  ],
+  "emails": [
+    {
+      "id": "sale",
+      "name": "Last chance of a sale",
+      "type": "promotional-offer",
+      "trigger": "A sale is about to end",
+      "timing": "On the last days",
+      "basis": "stated",
+      "subject": "Black Friday: last chance",
+      "layout": [
+        {"block": "section", "background": "#003580"},
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 1},
+        {"block": "button", "align": "left"},
+        {"block": "section", "background": "#ffffff"},
+        {"block": "image", "height": 260},
+        {"block": "grid", "columns": 2, "rows": 2, "note": "places"},
+        {"block": "button", "align": "left"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/bookingcom-black-friday-last-chance",
+          "date": "2022-12-10"
+        }
+      ]
+    },
+    {
+      "id": "next-trip",
+      "name": "Your next trip",
+      "type": "recommendations",
+      "trigger": "The reader has travelled before",
+      "timing": "Not known",
+      "basis": "inferred",
+      "subject": "{first name}, your next adventure is calling",
+      "layout": [
+        {"block": "section", "background": "#003b95"},
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "button", "align": "left"},
+        {"block": "section", "background": "#ffffff"},
+        {"block": "grid", "columns": 2, "rows": 3, "note": "places"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/smiles-davis-your-next-adventure-is-calling",
+          "date": "2024-08-08"
+        }
+      ]
+    },
+    {
+      "id": "city-guides",
+      "name": "City guides",
+      "type": "newsletter",
+      "trigger": "The reader gets the newsletter",
+      "timing": "Not known",
+      "basis": "inferred",
+      "subject": "5 city guides for your next long weekend",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 28},
+        {"block": "image", "height": 260},
+        {"block": "heading", "size": 20},
+        {"block": "text", "count": 1},
+        {"block": "image", "height": 260},
+        {"block": "heading", "size": 20},
+        {"block": "text", "count": 1},
+        {"block": "button", "align": "left"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/5-city-guides-for-your-next-long-weekend-away",
+          "date": "2019-07-14"
+        }
+      ]
+    }
+  ]
+}

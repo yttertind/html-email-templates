@@ -1,0 +1,135 @@
+{
+  "id": "google",
+  "name": "Google",
+  "kind": "Accounts and services",
+  "site": "https://www.google.com",
+  "style": {
+    "width": 600,
+    "page": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#3c4043",
+    "muted": "#666666",
+    "accent": "#0b57d0",
+    "font": {"brand": "Google Sans", "fallback": "Roboto, Helvetica, Arial, sans-serif"},
+    "heading": {"size": 22, "weight": 400, "color": "#3c4043", "align": "center"},
+    "body": {"size": 14, "line": 24, "color": "#3c4043"},
+    "button": {"background": "#0b57d0", "color": "#ffffff", "radius": 60, "height": 48},
+    "logo": "The word, small, centered at the top of a box with a thin gray border.",
+    "images": "Flat drawings of about 317 by 168."
+  },
+  "signature": [
+    "The heading is large, light and centered, and says what happened in one line.",
+    "The account it is about stands in a small pill with the picture and the address.",
+    "One blue pill, 269 by 48."
+  ],
+  "emails": [
+    {
+      "id": "security-alert",
+      "name": "New sign-in",
+      "type": "new-sign-in",
+      "trigger": "Someone signs in on a new device",
+      "timing": "At once, with a copy to the recovery address",
+      "basis": "observed",
+      "subject": "Security alert",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "avatar", "note": "picture and address in a pill"},
+        {"block": "text", "count": 3, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "data-sharing",
+      "name": "You shared data with a site",
+      "type": "account-change",
+      "trigger": "Someone uses Sign in with Google on a site for the first time",
+      "timing": "Within a minute",
+      "basis": "observed",
+      "subject": "You shared some account data with {site}",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "size": 22, "align": "center"},
+        {"block": "avatar"},
+        {"block": "image", "height": 168, "inset": true},
+        {"block": "list", "count": 4, "note": "what was shared"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/google-account-data-sharing-notification",
+          "date": "2026-08-18"
+        },
+        {"kind": "received", "date": "2026"}
+      ]
+    },
+    {
+      "id": "card-added",
+      "name": "New card",
+      "type": "account-change",
+      "trigger": "A card is added",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "{first name}, you added a new card to your account",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "panel", "count": 2, "background": "#f8f9fa", "note": "the card"},
+        {"block": "text", "count": 2},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/smiles-davis-you-added-a-new-card-to-your-google-account",
+          "date": "2023-09-28"
+        }
+      ]
+    },
+    {
+      "id": "one-year",
+      "name": "Year in review",
+      "type": "year-in-review",
+      "trigger": "A year with Google One is over",
+      "timing": "January",
+      "basis": "stated",
+      "subject": "Your {year} Google One Year in Review",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "image", "height": 260},
+        {"block": "heading", "size": 38, "align": "center"},
+        {"block": "stats", "count": 3},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/smiles-davis-your-2024-google-one-year-in-review-is-here",
+          "date": "2025-01-22"
+        }
+      ]
+    },
+    {
+      "id": "inactive",
+      "name": "Unused account",
+      "type": "inactive-account",
+      "trigger": "The account has not been used for two years",
+      "timing": "Before anything is deleted, to the account and the recovery address",
+      "basis": "documented",
+      "sources": [
+        {
+          "kind": "help page",
+          "url": "https://support.google.com/accounts/answer/12418290?hl=en",
+          "date": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}

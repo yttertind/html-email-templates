@@ -1,0 +1,304 @@
+{
+  "id": "spotify",
+  "name": "Spotify",
+  "kind": "Music streaming",
+  "site": "https://www.spotify.com",
+  "style": {
+    "width": 480,
+    "page": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#000000",
+    "muted": "#88898c",
+    "accent": "#1db954",
+    "font": {"brand": "Spotify Mix (before: Circular)", "fallback": "Helvetica, Arial, sans-serif"},
+    "heading": {"size": 36, "weight": 700, "color": "#000000", "align": "center"},
+    "body": {"size": 14, "color": "#000000"},
+    "button": {"background": "#1db954", "color": "#ffffff", "radius": 24, "height": 48, "fontSize": 14},
+    "logo": "The logo with the word, 122 by 37, centered or left, and small in a pale gray footer (#f7f7f7).",
+    "images": "Square covers at the full width of 432 to 480 pixels.",
+    "dark": "Concert emails are black with coral (#ff7163)."
+  },
+  "signature": [
+    "The email is narrow, 480 pixels, so it looks the same on phone and desktop.",
+    "Each campaign has two loud colors of its own, such as mint and navy (#c3f0c8 and #1e3264), over the whole surface.",
+    "Buttons are pills of 240 by 48 with 14 pixel bold capitals."
+  ],
+  "emails": [
+    {
+      "id": "confirm",
+      "name": "Confirm your account",
+      "type": "verify-email",
+      "trigger": "Someone signs up with an email address",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Confirm your account",
+      "layout": [
+        {"block": "image", "height": 75},
+        {"block": "heading"},
+        {"block": "button", "align": "center"},
+        {"block": "image", "height": 269, "note": "app picture"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "image", "height": 353},
+        {"block": "button", "align": "center"},
+        {"block": "footer", "background": "#f7f7f7"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/confirm-your-account-spotify",
+          "date": "2020-10-30"
+        }
+      ]
+    },
+    {
+      "id": "login-link",
+      "name": "Log in without a password",
+      "type": "magic-link",
+      "trigger": "Someone asks for a sign-in link",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Log in to Spotify",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 1},
+        {"block": "button", "align": "center"},
+        {"block": "text", "count": 4},
+        {"block": "footer", "background": "#f7f7f7"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/log-in-to-spotify",
+          "date": "2023-11-15"
+        }
+      ]
+    },
+    {
+      "id": "login-code",
+      "name": "Login code",
+      "type": "login-code",
+      "trigger": "Someone signs in without a password",
+      "timing": "At once. The code works once, for 20 minutes",
+      "basis": "observed",
+      "subject": "Your Spotify login code: {code}",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 1},
+        {"block": "code"},
+        {"block": "text", "count": 3},
+        {"block": "footer", "background": "#f7f7f7"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "new-login",
+      "name": "New login",
+      "type": "new-sign-in",
+      "trigger": "The account opens somewhere new",
+      "timing": "Within a minute after the login",
+      "basis": "observed",
+      "subject": "New login to Spotify",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 1},
+        {"block": "rows", "count": 2, "note": "country, time"},
+        {"block": "text", "count": 3},
+        {"block": "button", "align": "center"},
+        {"block": "footer", "background": "#f7f7f7"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "order",
+      "name": "Order confirmation",
+      "type": "payment-receipt",
+      "trigger": "Someone starts Premium",
+      "timing": "At once, with the receipt attached",
+      "basis": "observed",
+      "subject": "Order confirmation for {plan}",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "panel", "count": 4, "background": "#f7f7f7", "note": "plan, date, invoice number"},
+        {"block": "text", "count": 5, "note": "terms for the renewal"},
+        {"block": "footer", "background": "#f7f7f7"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "renews",
+      "name": "Your plan goes on",
+      "type": "subscription-renewal",
+      "trigger": "The first month of a plan has passed",
+      "timing": "30 days after the start",
+      "basis": "observed",
+      "subject": "We hope you like {plan}",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 5, "note": "the price, that it renews by itself, and how to stop it"},
+        {"block": "footer", "background": "#f7f7f7"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "concerts",
+      "name": "Concerts near you",
+      "type": "recommendations",
+      "trigger": "Artists the reader plays have dates nearby",
+      "timing": "Regular",
+      "basis": "inferred",
+      "subject": "Names the artists or the city",
+      "layout": [
+        {"block": "section", "background": "#000000"},
+        {"block": "image", "height": 108},
+        {"block": "heading", "align": "center"},
+        {"block": "grid", "columns": 2, "rows": 1, "note": "tour pictures"},
+        {"block": "text", "count": 2},
+        {"block": "buttons", "count": 2},
+        {"block": "grid", "columns": 2, "rows": 2},
+        {"block": "footer", "background": "#000000"}
+      ],
+      "style": {"page": "#000000", "surface": "#000000", "text": "#ffffff", "buttonBackground": "#ff7163"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/spotify-upcoming-concerts",
+          "date": "2026-07-28"
+        }
+      ]
+    },
+    {
+      "id": "playlists",
+      "name": "Playlists for you",
+      "type": "recommendations",
+      "trigger": "The season changes",
+      "timing": "Seasonal",
+      "basis": "inferred",
+      "subject": "Ties playlists to a season",
+      "layout": [
+        {"block": "section", "background": "#c3f0c8"},
+        {"block": "logo"},
+        {"block": "heading", "size": 48},
+        {"block": "text", "count": 1},
+        {"block": "image", "height": 432, "inset": true, "note": "cover"},
+        {"block": "heading", "size": 24},
+        {"block": "button", "align": "center"},
+        {"block": "image", "height": 432, "inset": true},
+        {"block": "heading", "size": 24},
+        {"block": "button", "align": "center"},
+        {"block": "footer", "background": "#f7f7f7"}
+      ],
+      "style": {"surface": "#c3f0c8", "text": "#1e3264", "buttonBackground": "#1e3264"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/personalized-playlist-recommendations-curated-just-for-your-taste-scarf-season",
+          "date": "2023-11-30"
+        }
+      ]
+    },
+    {
+      "id": "release-radar",
+      "name": "New music",
+      "type": "recommendations",
+      "trigger": "Artists the reader follows release something",
+      "timing": "Weekly",
+      "basis": "inferred",
+      "subject": "New music from artists you love, with {artist}",
+      "layout": [
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "image", "height": 480, "note": "cover"},
+        {"block": "heading", "size": 24},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "image", "height": 480},
+        {"block": "heading", "size": 24},
+        {"block": "button", "align": "center"},
+        {"block": "footer", "background": "#f7f7f7"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/new-music-from-artists-you-love-with-a-winged-victory-for-the-sullen-on-your-release-radar-now",
+          "date": "2020-05-20"
+        }
+      ]
+    },
+    {
+      "id": "merch",
+      "name": "For top fans",
+      "type": "promotional-offer",
+      "trigger": "The reader plays an artist a lot",
+      "timing": "When the goods come out",
+      "basis": "inferred",
+      "subject": "For top fans: limited goods from {artist}",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "size": 54, "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "avatar"},
+        {"block": "image", "height": 400, "inset": true, "note": "the product"},
+        {"block": "heading", "size": 23, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "heading", "size": 51},
+        {"block": "button", "align": "center"},
+        {"block": "footer", "background": "#f7f7f7"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/for-top-fans-limited-edition-merch-from-mac-demarco-and-more",
+          "date": "2023-11-15"
+        }
+      ]
+    },
+    {
+      "id": "free-months",
+      "name": "Free months",
+      "type": "promotional-offer",
+      "trigger": "The reader has no paid plan",
+      "timing": "A few times a year, with a last call on one of the last days",
+      "basis": "observed",
+      "subject": "{n} free months of Premium",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "button", "align": "left"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "image", "height": 201},
+        {"block": "button", "align": "center"},
+        {"block": "footer", "background": "#f7f7f7"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/groove-to-3-free-months-of-premium",
+          "date": "2022-08-19"
+        },
+        {"kind": "received", "date": "2026"}
+      ]
+    },
+    {
+      "id": "give-a-friend",
+      "name": "Give a friend free months",
+      "type": "referral",
+      "trigger": "The reader has a paid plan",
+      "timing": "A month before the offer ends and again on the last days",
+      "basis": "observed",
+      "subject": "Give a friend three months for free",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "image", "height": 300},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "text", "count": 3},
+        {"block": "footer", "background": "#f7f7f7"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    }
+  ]
+}

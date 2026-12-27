@@ -1,0 +1,109 @@
+{
+  "id": "dropbox",
+  "name": "Dropbox",
+  "kind": "File storage",
+  "site": "https://www.dropbox.com",
+  "style": {
+    "width": 528,
+    "page": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#444444",
+    "muted": "#a8b9c6",
+    "accent": "#007ee6",
+    "font": {"brand": "Proxima Nova", "fallback": "Open Sans, Lucida Grande, sans-serif"},
+    "body": {"size": 15, "line": 25, "color": "#444444"},
+    "button": {"background": "#007ee6", "color": "#ffffff", "radius": 3, "height": 55, "fontSize": 15},
+    "logo": "The blue box, small, centered above the text.",
+    "images": "Almost none in account emails."
+  },
+  "signature": ["Reads like a letter: a greeting, two short paragraphs, one blue button.", "The width is only 528 pixels."],
+  "emails": [
+    {
+      "id": "payment",
+      "name": "Payment received",
+      "type": "payment-receipt",
+      "trigger": "A plan is paid",
+      "timing": "Right after paying",
+      "basis": "inferred",
+      "subject": "Payment received, account upgraded",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "text", "count": 3},
+        {"block": "button", "align": "center"},
+        {"block": "text", "count": 2},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/dropbox-payment-received-account-upgraded",
+          "date": "2019-07-25"
+        }
+      ]
+    },
+    {
+      "id": "comment",
+      "name": "Comments on a file",
+      "type": "comment-notification",
+      "trigger": "Someone comments on a shared file",
+      "timing": "Soon after",
+      "basis": "inferred",
+      "subject": "Comments on {file}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "panel", "count": 2, "background": "#f7f9fa", "note": "file name"},
+        {"block": "avatar"},
+        {"block": "text", "count": 2, "note": "the comment"},
+        {"block": "button", "align": "left"},
+        {"block": "footer"}
+      ],
+      "style": {"width": 696},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/comments-on-screenshot-xxxxx-png",
+          "date": "2016-12-19"
+        }
+      ]
+    },
+    {
+      "id": "new-device",
+      "name": "New device or place",
+      "type": "new-sign-in",
+      "trigger": "The account opens somewhere new",
+      "timing": "The first time only",
+      "basis": "documented",
+      "sources": [
+        {
+          "kind": "help page",
+          "url": "https://help.dropbox.com/accounts-billing/security/accessed-new-location",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "inactive",
+      "name": "Unused account",
+      "type": "inactive-account",
+      "trigger": "The account has not been used for 12 months",
+      "timing": "Several times, each with the last date. Files are deleted within 90 days after it closes",
+      "basis": "documented",
+      "sources": [
+        {
+          "kind": "help page",
+          "url": "https://help.dropbox.com/account-access/email-about-inactive-account",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "terms",
+      "name": "Terms update",
+      "type": "policy-update",
+      "trigger": "The terms change",
+      "timing": "Once for each change",
+      "basis": "observed",
+      "sources": [{"kind": "received", "date": "2026"}]
+    }
+  ]
+}

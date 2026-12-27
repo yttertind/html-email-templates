@@ -1,0 +1,191 @@
+{
+  "id": "shopify",
+  "name": "Shopify",
+  "kind": "Online shops for businesses",
+  "site": "https://www.shopify.com",
+  "style": {
+    "width": 650,
+    "page": "#f4f6f8",
+    "surface": "#ffffff",
+    "text": "#212b35",
+    "muted": "#454f5b",
+    "accent": "#008060",
+    "font": {"brand": "Shopify Sans", "fallback": "Helvetica Neue, Helvetica, Arial, sans-serif"},
+    "heading": {"size": 24, "line": 31, "weight": 700, "color": "#212b35", "align": "center"},
+    "body": {"size": 16, "line": 24, "color": "#212b35"},
+    "button": {"background": "#008060", "color": "#ffffff", "radius": 5, "height": 58, "fontSize": 16},
+    "logo": "The bag with the word, centered.",
+    "images": "Photos of real shop owners.",
+    "dark": "The email after a trial is black with thin letters of 44 pixels."
+  },
+  "signature": [
+    "Green (#008060) is for the button and nothing else.",
+    "The emails that shops send to their own customers are a second set. They carry the shop’s logo and color."
+  ],
+  "emails": [
+    {
+      "id": "trial-start",
+      "name": "Your shop is ready",
+      "type": "welcome",
+      "trigger": "Someone starts a trial",
+      "timing": "Right after signing up",
+      "basis": "inferred",
+      "subject": "Say hello to your store",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "list", "count": 3, "note": "first steps"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/say-hello-to-your-store",
+          "date": "2022-08-30"
+        }
+      ]
+    },
+    {
+      "id": "trial-extend",
+      "name": "Trial is over",
+      "type": "trial-ending",
+      "trigger": "The free days are used up",
+      "timing": "After the trial",
+      "basis": "inferred",
+      "subject": "Extend your trial for just $1",
+      "layout": [
+        {"block": "section", "background": "#000000"},
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "size": 44, "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center", "outline": true},
+        {"block": "footer"}
+      ],
+      "style": {
+        "page": "#000000",
+        "surface": "#000000",
+        "text": "#ffffff",
+        "buttonBackground": "#ffffff",
+        "buttonColor": "#000000"
+      },
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/extend-your-trial-for-just-1",
+          "date": "2025-11-14"
+        }
+      ]
+    },
+    {
+      "id": "after-launch",
+      "name": "After you open",
+      "type": "onboarding",
+      "trigger": "The shop is open",
+      "timing": "In the first weeks",
+      "basis": "inferred",
+      "subject": "What to do after launching your store",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 2},
+        {"block": "image", "height": 300},
+        {"block": "list", "count": 4},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/what-to-do-after-launching-your-store",
+          "date": "2023-07-04"
+        }
+      ]
+    },
+    {
+      "id": "build-business",
+      "name": "Start your business",
+      "type": "win-back",
+      "trigger": "Someone looked and did not start",
+      "timing": "Not known",
+      "basis": "inferred",
+      "subject": "Build your dream business",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "size": 60, "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "image", "height": 360},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/build-your-dream-business-with-shopify",
+          "date": "2023-07-10"
+        }
+      ]
+    },
+    {
+      "id": "customer-order",
+      "name": "Order confirmed, to a customer",
+      "type": "order-confirmation",
+      "trigger": "A customer pays in a shop",
+      "timing": "At once",
+      "basis": "documented",
+      "sources": [
+        {
+          "kind": "help page",
+          "url": "https://help.shopify.com/en/manual/fulfillment/setup/notifications/customer-notifications",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "customer-shipped",
+      "name": "Order sent, to a customer",
+      "type": "shipping-notification",
+      "trigger": "The shop marks the order as sent. Later also when the tracking changes and when it is out for delivery",
+      "timing": "At each step",
+      "basis": "documented",
+      "sources": [
+        {
+          "kind": "help page",
+          "url": "https://help.shopify.com/en/manual/fulfillment/setup/notifications/customer-notifications",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "customer-delivered",
+      "name": "Order delivered, to a customer",
+      "type": "delivered",
+      "trigger": "The parcel is delivered",
+      "timing": "At once",
+      "basis": "documented",
+      "sources": [
+        {
+          "kind": "help page",
+          "url": "https://help.shopify.com/en/manual/fulfillment/setup/notifications/customer-notifications",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "customer-cart",
+      "name": "Left checkout, to a customer",
+      "type": "abandoned-cart",
+      "trigger": "A customer gives an address in the checkout and leaves",
+      "timing": "The checkout counts as left after 10 minutes. The shop picks how long to wait",
+      "basis": "documented",
+      "sources": [
+        {
+          "kind": "help page",
+          "url": "https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts",
+          "date": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}

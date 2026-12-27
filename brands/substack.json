@@ -1,0 +1,48 @@
+{
+  "id": "substack",
+  "name": "Substack",
+  "kind": "Newsletters by writers",
+  "site": "https://substack.com",
+  "style": {
+    "width": 550,
+    "page": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#363737",
+    "muted": "#777777",
+    "accent": "#ff6719",
+    "font": {"brand": "System font", "fallback": "-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif"},
+    "heading": {"size": 36, "line": 44, "weight": 700, "color": "#363737", "align": "left"},
+    "body": {"size": 16, "line": 24, "color": "#363737"},
+    "button": {"background": "#ff6719", "color": "#ffffff", "radius": 8, "height": 38, "fontSize": 14},
+    "logo": "The orange mark, small.",
+    "images": "A picture made for sharing, 550 by 957."
+  },
+  "signature": ["The text column is 550 pixels, a good length to read.", "The button is orange and as wide as the text."],
+  "emails": [
+    {
+      "id": "season-review",
+      "name": "Your reading this summer",
+      "type": "year-in-review",
+      "trigger": "A season is over",
+      "timing": "September",
+      "basis": "stated",
+      "subject": "You read {n} words this summer",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 2},
+        {"block": "button", "full": true},
+        {"block": "image", "height": 957, "note": "card to share"},
+        {"block": "button", "full": true},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/you-read-214673-words-on-substack-this-summer",
+          "date": "2024-09-25"
+        }
+      ]
+    }
+  ]
+}

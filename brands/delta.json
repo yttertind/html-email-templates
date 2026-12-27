@@ -1,0 +1,158 @@
+{
+  "id": "delta",
+  "name": "Delta Air Lines",
+  "kind": "Flights",
+  "site": "https://www.delta.com",
+  "style": {
+    "width": 600,
+    "page": "#fffffe",
+    "surface": "#fffffe",
+    "text": "#0b1f66",
+    "muted": "#7c828a",
+    "accent": "#0b1f66",
+    "font": {"brand": "Whitney Condensed", "fallback": "Arial, Helvetica, sans-serif"},
+    "heading": {"size": 36, "line": 40, "weight": 400, "color": "#0b1f66", "align": "center"},
+    "body": {"size": 14, "line": 20, "color": "#7c828a"},
+    "logo": "At the top left. Name, member number, status and miles stand at the top right.",
+    "images": "A wide photo of the place, 600 by 383.",
+    "dark": "The flight confirmation is dark navy (#001e3c)."
+  },
+  "signature": [
+    "The airport codes are the heading, up to 72 pixels.",
+    "The corner with status and miles is in every email.",
+    "Close to the flight, the email turns practical: small tiles with one task each."
+  ],
+  "emails": [
+    {
+      "id": "confirmation",
+      "name": "Flight booked",
+      "type": "booking-confirmation",
+      "trigger": "A flight is paid",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Your flight confirmation: {airport}",
+      "layout": [
+        {"block": "section", "background": "#001e3c"},
+        {"block": "logo"},
+        {"block": "text", "count": 1, "align": "right", "note": "member line"},
+        {"block": "heading", "size": 42, "align": "center", "note": "from and to"},
+        {"block": "text", "count": 1, "align": "center", "note": "confirmation number"},
+        {"block": "rows", "count": 4, "note": "the flights"},
+        {"block": "rows", "count": 3, "note": "passengers, seats"},
+        {"block": "total"},
+        {"block": "text", "count": 3},
+        {"block": "footer"}
+      ],
+      "style": {"page": "#001e3c", "surface": "#001e3c", "text": "#ffffff"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/delta-air-lines-flight-confirmation-slc",
+          "date": "2026-07-31"
+        }
+      ]
+    },
+    {
+      "id": "trip-details",
+      "name": "Your trip",
+      "type": "booking-reminder",
+      "trigger": "The flight is coming up",
+      "timing": "Days before",
+      "basis": "inferred",
+      "subject": "Your {from} to {to} trip details",
+      "layout": [
+        {"block": "logo"},
+        {"block": "text", "count": 1, "align": "right"},
+        {"block": "heading", "size": 72, "align": "center", "note": "airport codes"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "grid", "columns": 2, "rows": 2, "note": "tips"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-bna-txl-trip-details",
+          "date": "2020-03-14"
+        }
+      ]
+    },
+    {
+      "id": "on-board",
+      "name": "What waits on board",
+      "type": "booking-reminder",
+      "trigger": "The flight is close",
+      "timing": "Days before",
+      "basis": "inferred",
+      "subject": "What you can look forward to on your flight to {city}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "text", "count": 1, "align": "right"},
+        {"block": "image", "height": 383},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "grid", "columns": 2, "rows": 2, "note": "food, films, wifi"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/what-you-can-look-forward-to-on-your-flight-to-sfo",
+          "date": "2023-05-08"
+        }
+      ]
+    },
+    {
+      "id": "miles",
+      "name": "Miles statement",
+      "type": "monthly-recap",
+      "trigger": "A month is over",
+      "timing": "Monthly",
+      "basis": "stated",
+      "subject": "Your {month} SkyMiles statement is here",
+      "layout": [
+        {"block": "logo"},
+        {"block": "text", "count": 1, "align": "right"},
+        {"block": "heading", "align": "center"},
+        {"block": "stats", "count": 3},
+        {"block": "image", "height": 260},
+        {"block": "text", "count": 2},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/matthew-your-november-skymiles-statement-is-here",
+          "date": "2021-04-26"
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "name": "Halfway to your status",
+      "type": "reward",
+      "trigger": "Half the year has passed",
+      "timing": "July",
+      "basis": "stated",
+      "subject": "Your mid-year Medallion check-in",
+      "layout": [
+        {"block": "logo"},
+        {"block": "text", "count": 1, "align": "right"},
+        {"block": "heading", "align": "center"},
+        {"block": "progress", "note": "on the way to the next level"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "grid", "columns": 2, "rows": 1},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-mid-year-medallion-check-in",
+          "date": "2022-08-01"
+        }
+      ]
+    }
+  ]
+}

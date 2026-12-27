@@ -1,0 +1,50 @@
+# HTML email templates and a catalogue of brand emails
+
+> 24 free HTML email templates, and 221 emails from 37 brands described as facts: which emails they send, when, the subject, the layout and the styling.
+
+## Start here
+
+- [For coding agents](https://raw.githubusercontent.com/yttertind/html-email-templates/main/AGENTS.md): how to use the files
+- [Every brand email, one per line](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/index.json): brand, kind, trigger, timing, subject
+- [By kind of email](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/by-type.md): who sends it, when, with which subject
+- [The templates](https://raw.githubusercontent.com/yttertind/html-email-templates/main/templates.json): subject, preview text and words to replace
+
+## Brands
+
+- [Airbnb](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/airbnb.md): 13 emails. Places to stay
+- [Amazon](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/amazon.md): 4 emails. Online shop
+- [Apple](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/apple.md): 8 emails. Devices, apps and subscriptions
+- [Asana](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/asana.md): 2 emails. Work management
+- [Booking.com](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/booking-com.md): 3 emails. Hotels and travel
+- [Delta Air Lines](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/delta.md): 5 emails. Flights
+- [Discord](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/discord.md): 2 emails. Chat for communities
+- [DoorDash](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/doordash.md): 6 emails. Food delivery
+- [Dropbox](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/dropbox.md): 5 emails. File storage
+- [Duolingo](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/duolingo.md): 10 emails. Language learning
+- [Etsy](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/etsy.md): 3 emails. Handmade things
+- [Eventbrite](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/eventbrite.md): 4 emails. Event tickets
+- [Figma](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/figma.md): 6 emails. Design tool
+- [GitHub](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/github.md): 14 emails. Code hosting
+- [Google](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/google.md): 5 emails. Accounts and services
+- [Headspace](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/headspace.md): 2 emails. Meditation
+- [Instacart](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/instacart.md): 2 emails. Groceries delivered
+- [Linear](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/linear.md): 2 emails. Issue tracker
+- [LinkedIn](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/linkedin.md): 5 emails. Work network
+- [Loom](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/loom.md): 5 emails. Video messages
+- [Lyft](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/lyft.md): 5 emails. Rides
+- [Medium](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/medium.md): 5 emails. Reading and writing
+- [Netflix](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/netflix.md): 12 emails. Film and series streaming
+- [Nike](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/nike.md): 5 emails. Sports clothes
+- [Notion](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/notion.md): 5 emails. Notes and documents
+- [PayPal](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/paypal.md): 4 emails. Payments
+- [Pinterest](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/pinterest.md): 2 emails. Pictures and ideas
+- [Shopify](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/shopify.md): 8 emails. Online shops for businesses
+- [Slack](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/slack.md): 6 emails. Chat for teams
+- [Spotify](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/spotify.md): 12 emails. Music streaming
+- [Starbucks](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/starbucks.md): 2 emails. Coffee shops
+- [Strava](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/strava.md): 11 emails. Training diary
+- [Stripe](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/stripe.md): 15 emails. Payments for businesses
+- [Substack](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/substack.md): 1 emails. Newsletters by writers
+- [Uber](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/uber.md): 12 emails. Rides and food delivery
+- [Venmo](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/venmo.md): 1 emails. Payments between friends
+- [Vercel](https://raw.githubusercontent.com/yttertind/html-email-templates/main/brands/vercel.md): 9 emails. Web hosting

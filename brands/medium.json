@@ -1,0 +1,145 @@
+{
+  "id": "medium",
+  "name": "Medium",
+  "kind": "Reading and writing",
+  "site": "https://medium.com",
+  "style": {
+    "width": 600,
+    "page": "#f9f9f9",
+    "surface": "#ffffff",
+    "text": "#242424",
+    "muted": "#6b6b6b",
+    "accent": "#191919",
+    "font": {"brand": "Sohne and GT Super", "fallback": "Arial, sans-serif for text and Georgia, serif for headings"},
+    "heading": {"size": 28, "line": 31, "weight": 400, "color": "#242424", "align": "left"},
+    "body": {"size": 16, "line": 22, "color": "#242424"},
+    "button": {"background": "#191919", "color": "#ffffff", "radius": 99, "height": 40},
+    "logo": "The word or the three dots, centered.",
+    "images": "Covers of 80 by 54 at the right of each story."
+  },
+  "signature": [
+    "Headings use a serif at normal weight, like a printed magazine.",
+    "One black pill of 191 by 40.",
+    "A story is a small gray line, a bold title and a small picture at the right."
+  ],
+  "emails": [
+    {
+      "id": "sign-in",
+      "name": "Sign-in link",
+      "type": "magic-link",
+      "trigger": "Someone asks to sign in",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Sign in to Medium",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "text", "count": 3, "align": "center"},
+        {"block": "footer"}
+      ],
+      "style": {"buttonBackground": "#02b875"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/sign-in-to-medium",
+          "date": "2015-12-03"
+        }
+      ]
+    },
+    {
+      "id": "login-code",
+      "name": "Login code",
+      "type": "login-code",
+      "trigger": "Someone asks to sign in",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Your login code",
+      "layout": [
+        {"block": "image", "height": 200, "note": "drawing"},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "heading", "size": 32, "align": "center", "note": "the code"},
+        {"block": "button", "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-login-code-medium",
+          "date": "2026-06-30"
+        }
+      ]
+    },
+    {
+      "id": "digest",
+      "name": "Digest",
+      "type": "newsletter",
+      "trigger": "The reader has chosen topics to follow",
+      "timing": "Daily or weekly, as the reader chooses",
+      "basis": "documented",
+      "subject": "Names the first story",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 28},
+        {"block": "text", "count": 1},
+        {"block": "list", "count": 8, "note": "writer, title, one line, small cover at the right"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/medium-weekly-digest",
+          "date": "2026-08-04"
+        },
+        {
+          "kind": "help page",
+          "url": "https://help.medium.com/hc/en-us/articles/115004745947-Choose-which-emails-Medium-sends-you",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "best-stories",
+      "name": "How to find good stories",
+      "type": "onboarding",
+      "trigger": "The reader is new",
+      "timing": "In the first weeks",
+      "basis": "inferred",
+      "subject": "Are you reading the best stories?",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "image", "height": 280},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 2},
+        {"block": "steps", "count": 4, "note": "numbered tips"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/are-you-reading-mediums-best-stories",
+          "date": "2026-07-04"
+        }
+      ]
+    },
+    {
+      "id": "activity",
+      "name": "Replies, mentions and followers",
+      "type": "comment-notification",
+      "trigger": "Someone answers, names or follows the reader",
+      "timing": "As the reader chooses for each kind",
+      "basis": "documented",
+      "sources": [
+        {
+          "kind": "help page",
+          "url": "https://help.medium.com/hc/en-us/articles/115004745947-Choose-which-emails-Medium-sends-you",
+          "date": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}

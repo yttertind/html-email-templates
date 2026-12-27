@@ -1,0 +1,77 @@
+{
+  "id": "headspace",
+  "name": "Headspace",
+  "kind": "Meditation",
+  "site": "https://www.headspace.com",
+  "style": {
+    "width": 600,
+    "page": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#626a7f",
+    "muted": "#a4a1a8",
+    "accent": "#f47d31",
+    "font": {"brand": "Apercu", "fallback": "Arial, sans-serif"},
+    "heading": {"size": 42, "line": 52, "weight": 700, "color": "#626a7f", "align": "center"},
+    "body": {"size": 18, "line": 30, "color": "#626a7f"},
+    "button": {"background": "#f47d31", "color": "#ffffff", "radius": 60, "height": 60, "fontSize": 14},
+    "logo": "Centered at the top.",
+    "images": "Drawings with round shapes.",
+    "dark": "Emails about sleep are deep purple (#251b6f)."
+  },
+  "signature": ["One color field, one drawing, one pill of about 300 by 60.", "Headings at 42 pixels, always centered."],
+  "emails": [
+    {
+      "id": "plus-welcome",
+      "name": "Welcome to the paid plan",
+      "type": "welcome",
+      "trigger": "Someone starts a subscription",
+      "timing": "Right after paying",
+      "basis": "inferred",
+      "subject": "Welcome to Headspace Plus",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "image", "height": 300},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "list", "count": 3},
+        {"block": "footer"}
+      ],
+      "style": {"buttonBackground": "#626a7f"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/welcome-to-headspace-plus",
+          "date": "2020-07-27"
+        }
+      ]
+    },
+    {
+      "id": "any-day",
+      "name": "Fits into any day",
+      "type": "recommendations",
+      "trigger": "The reader has an account",
+      "timing": "Not known",
+      "basis": "inferred",
+      "subject": "Fit Headspace into any day or night",
+      "layout": [
+        {"block": "section", "background": "#251b6f"},
+        {"block": "logo", "align": "center"},
+        {"block": "image", "height": 300},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "list", "count": 3},
+        {"block": "footer"}
+      ],
+      "style": {"page": "#251b6f", "surface": "#251b6f", "text": "#ffffff"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/fit-headspace-into-any-day-or-night-headspace",
+          "date": "2020-11-16"
+        }
+      ]
+    }
+  ]
+}

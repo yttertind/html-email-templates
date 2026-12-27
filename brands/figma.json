@@ -1,0 +1,164 @@
+{
+  "id": "figma",
+  "name": "Figma",
+  "kind": "Design tool",
+  "site": "https://www.figma.com",
+  "style": {
+    "width": 670,
+    "page": "#000000",
+    "surface": "#000000",
+    "text": "#fdfdfd",
+    "muted": "#a5a5a5",
+    "accent": "#fdfdfd",
+    "font": {"brand": "Whyte", "fallback": "Helvetica, Arial, sans-serif"},
+    "heading": {"size": 26, "line": 30, "weight": 700, "color": "#fdfdfd", "align": "center"},
+    "body": {"size": 18, "line": 22, "color": "#fdfdfd"},
+    "button": {
+      "background": "#000000",
+      "color": "#ffffff",
+      "radius": 5,
+      "height": 58,
+      "fontSize": 20,
+      "border": "#fdfdfd"
+    },
+    "logo": "Drawn into the first picture.",
+    "images": "Large graphic pictures with flat, loud colors, 650 by 433, and small ones of 289 by 193 in pairs.",
+    "dark": "The whole email is black for everyone."
+  },
+  "signature": [
+    "Black ground, white words, and only the pictures have color.",
+    "Buttons have an outline and no fill, 173 by 58.",
+    "Release notes give each feature one picture, one bold line and one sentence."
+  ],
+  "emails": [
+    {
+      "id": "welcome",
+      "name": "Welcome",
+      "type": "welcome",
+      "trigger": "Someone makes an account",
+      "timing": "Right after signing up",
+      "basis": "inferred",
+      "subject": "Welcome to Figma",
+      "layout": [
+        {"block": "image", "height": 433},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center", "outline": true},
+        {"block": "list", "count": 3, "note": "picture of 150 by 150 beside each text"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/welcome-to-figma",
+          "date": "2026-02-06"
+        }
+      ]
+    },
+    {
+      "id": "joined-team",
+      "name": "You joined a team",
+      "type": "onboarding",
+      "trigger": "Someone joins a team",
+      "timing": "Right after",
+      "basis": "inferred",
+      "subject": "Congrats on joining your team in Figma",
+      "layout": [
+        {"block": "image", "height": 433},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center", "outline": true},
+        {"block": "list", "count": 3},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/congrats-on-joining-your-team-in-figma",
+          "date": "2024-06-18"
+        }
+      ]
+    },
+    {
+      "id": "release-notes",
+      "name": "Release notes",
+      "type": "feature-announcement",
+      "trigger": "A month of new features",
+      "timing": "Monthly",
+      "basis": "stated",
+      "subject": "{month} release notes from Figma",
+      "layout": [
+        {"block": "image", "height": 433},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 2},
+        {"block": "heading", "size": 32},
+        {"block": "image", "height": 380},
+        {"block": "text", "count": 2},
+        {"block": "grid", "columns": 2, "rows": 3, "note": "small pictures with a line under"},
+        {"block": "button", "align": "center", "outline": true},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/april-release-notes-from-figma",
+          "date": "2025-04-09"
+        }
+      ]
+    },
+    {
+      "id": "config",
+      "name": "Conference",
+      "type": "event-invitation",
+      "trigger": "The yearly conference",
+      "timing": "Around the event",
+      "basis": "inferred",
+      "subject": "Config {year}",
+      "layout": [
+        {"block": "image", "height": 433},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center", "outline": true},
+        {"block": "grid", "columns": 2, "rows": 2},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/figma-config-2026-launch",
+          "date": "2026-07-07"
+        }
+      ]
+    },
+    {
+      "id": "comments",
+      "name": "Comments on a file",
+      "type": "comment-notification",
+      "trigger": "Someone comments on a file you follow",
+      "timing": "Gathered every 30 minutes for each file",
+      "basis": "documented",
+      "sources": [
+        {
+          "kind": "help page",
+          "url": "https://help.figma.com/hc/en-us/articles/360039813234-Manage-your-notification-preferences",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "invites",
+      "name": "Invitations and requests",
+      "type": "team-invitation",
+      "trigger": "Someone shares a file or asks for access",
+      "timing": "At once",
+      "basis": "documented",
+      "sources": [
+        {
+          "kind": "help page",
+          "url": "https://help.figma.com/hc/en-us/articles/360039813234-Manage-your-notification-preferences",
+          "date": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}

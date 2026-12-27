@@ -1,0 +1,150 @@
+{
+  "id": "loom",
+  "name": "Loom",
+  "kind": "Video messages",
+  "site": "https://www.loom.com",
+  "style": {
+    "width": 662,
+    "page": "#f9f9f9",
+    "surface": "#ffffff",
+    "text": "#000000",
+    "muted": "#7c7c7c",
+    "accent": "#625df5",
+    "font": {"brand": "Circular", "fallback": "Helvetica Neue, Helvetica, Arial, sans-serif"},
+    "heading": {"size": 24, "line": 26, "weight": 700, "color": "#000000", "align": "center"},
+    "body": {"size": 16, "line": 26, "color": "#000000"},
+    "button": {"background": "#625df5", "color": "#ffffff", "radius": 6, "height": 53, "fontSize": 18},
+    "logo": "The mark with the word, small, centered or left.",
+    "images": "The video itself as a picture, 430 by 242, with a play button.",
+    "dark": "The email about a first view is dark violet (#140b2a)."
+  },
+  "signature": [
+    "The reader’s own video is the picture.",
+    "Violet (#625df5) button.",
+    "Numbers up to 90 pixels in the monthly review."
+  ],
+  "emails": [
+    {
+      "id": "invite-reminder",
+      "name": "Reminder of an invitation",
+      "type": "team-invitation",
+      "trigger": "An invitation has not been answered",
+      "timing": "Days after the first",
+      "basis": "stated",
+      "subject": "Reminder: {person} has invited you to join your team",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/reminder-email-smiles-davis-has-invited-you-to-join-your-team-on-loom",
+          "date": "2024-06-18"
+        }
+      ]
+    },
+    {
+      "id": "first-view",
+      "name": "Your video was watched",
+      "type": "milestone",
+      "trigger": "Someone watches the video for the first time",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Your video has been viewed",
+      "layout": [
+        {"block": "section", "background": "#140b2a"},
+        {"block": "logo", "align": "center"},
+        {"block": "image", "height": 242, "inset": true, "note": "the video"},
+        {"block": "heading", "size": 48, "align": "center"},
+        {"block": "stats", "count": 2},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "style": {"page": "#140b2a", "surface": "#140b2a", "text": "#ffffff"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-video-has-been-viewed-loom-message-15-november-2022",
+          "date": "2022-11-23"
+        }
+      ]
+    },
+    {
+      "id": "welcome",
+      "name": "Welcome",
+      "type": "welcome",
+      "trigger": "Someone makes an account",
+      "timing": "Right after signing up",
+      "basis": "inferred",
+      "subject": "Welcome to Loom",
+      "layout": [
+        {"block": "logo"},
+        {"block": "text", "count": 6, "note": "a letter"},
+        {"block": "button", "align": "left"},
+        {"block": "text", "count": 2},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/welcome-to-loom-",
+          "date": "2021-04-12"
+        }
+      ]
+    },
+    {
+      "id": "monthly",
+      "name": "Monthly review",
+      "type": "monthly-recap",
+      "trigger": "A month is over",
+      "timing": "Monthly",
+      "basis": "stated",
+      "subject": "Your {month} Loom review",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "size": 90, "align": "center", "note": "one number"},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "stats", "count": 3},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-april-loom-review",
+          "date": "2023-06-29"
+        }
+      ]
+    },
+    {
+      "id": "year",
+      "name": "Year in review",
+      "type": "year-in-review",
+      "trigger": "A year is over",
+      "timing": "After the new year",
+      "basis": "inferred",
+      "subject": "The Loom year in review is here",
+      "layout": [
+        {"block": "section", "background": "#e9e9fd"},
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "size": 40, "align": "center"},
+        {"block": "image", "height": 372},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "style": {"page": "#e9e9fd", "surface": "#e9e9fd"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/the-loom-year-in-review-is-here",
+          "date": "2026-02-04"
+        }
+      ]
+    }
+  ]
+}

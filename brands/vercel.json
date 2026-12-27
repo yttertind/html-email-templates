@@ -1,0 +1,161 @@
+{
+  "id": "vercel",
+  "name": "Vercel",
+  "kind": "Web hosting",
+  "site": "https://vercel.com",
+  "style": {
+    "width": 600,
+    "page": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#000000",
+    "muted": "#8f8f8f",
+    "accent": "#000000",
+    "font": {"brand": "Geist", "fallback": "-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif"},
+    "heading": {"size": 24, "line": 32, "weight": 500, "color": "#000000", "align": "center"},
+    "body": {"size": 14, "color": "#000000"},
+    "button": {"background": "#000000", "color": "#ffffff", "radius": 999, "height": 51, "fontSize": 16},
+    "logo": "The black triangle, centered.",
+    "images": "None in account emails.",
+    "dark": "The email after sign-up is nearly black (#0a0a0a) with a white button."
+  },
+  "signature": [
+    "Black, white and gray. No other color.",
+    "The email to a new user shows the command to type, in a box.",
+    "Usage is a plain table with the name at the left and the number at the right."
+  ],
+  "emails": [
+    {
+      "id": "activation",
+      "name": "Get started",
+      "type": "onboarding",
+      "trigger": "Someone makes a free account",
+      "timing": "Right after signing up",
+      "basis": "inferred",
+      "subject": "Start with {plan}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 32},
+        {"block": "text", "count": 2},
+        {"block": "button", "align": "left"},
+        {"block": "panel", "count": 1, "background": "#1a1a1a", "note": "a command to copy"},
+        {"block": "text", "count": 2},
+        {"block": "footer"}
+      ],
+      "style": {
+        "page": "#0a0a0a",
+        "surface": "#0a0a0a",
+        "text": "#ededed",
+        "buttonBackground": "#ffffff",
+        "buttonColor": "#0a0a0a"
+      },
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/vercel-hobby-account-activation",
+          "date": "2026-11-05"
+        }
+      ]
+    },
+    {
+      "id": "weekly-usage",
+      "name": "Weekly usage",
+      "type": "weekly-summary",
+      "trigger": "A week of use",
+      "timing": "Weekly, on the same weekday",
+      "basis": "observed",
+      "subject": "Weekly usage summary for {team}",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 1},
+        {"block": "rows", "count": 8, "note": "name of the resource, number"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/weekly-usage-summary-for-rge",
+          "date": "2026-01-02"
+        },
+        {"kind": "received", "date": "2026"}
+      ]
+    },
+    {
+      "id": "year",
+      "name": "Year in review",
+      "type": "year-in-review",
+      "trigger": "The year is ending",
+      "timing": "Mid December, with numbers up to the end of November",
+      "basis": "observed",
+      "subject": "Your Vercel Wrapped {year}",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "size": 32, "align": "center"},
+        {"block": "stats", "count": 1, "note": "deployments, and how you rank"},
+        {"block": "panel", "count": 5, "background": "#fafafa", "note": "months as bars"},
+        {"block": "stats", "count": 4},
+        {"block": "heading", "size": 24, "align": "center"},
+        {"block": "stats", "count": 4, "note": "what your agents did"},
+        {"block": "button", "align": "center"},
+        {"block": "text", "count": 2, "note": "how it was counted"},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "new-sign-in",
+      "name": "New sign-in",
+      "type": "new-sign-in",
+      "trigger": "Someone signs in from a new device",
+      "timing": "At once",
+      "basis": "observed",
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "domain-setup",
+      "name": "Domain needs setup",
+      "type": "account-change",
+      "trigger": "A domain points to the wrong place",
+      "timing": "Gathered in one email",
+      "basis": "observed",
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "failed-deployment",
+      "name": "Deployment failed",
+      "type": "security-alert",
+      "trigger": "A deployment fails",
+      "timing": "At once, unless it is seen in the app first",
+      "basis": "documented",
+      "sources": [{"kind": "help page", "url": "https://vercel.com/docs/notifications", "date": "2026-12-27"}]
+    },
+    {
+      "id": "domain-renewal",
+      "name": "Domain renews",
+      "type": "subscription-renewal",
+      "trigger": "A domain will renew by itself",
+      "timing": "About 30 days and 5 days before. Without automatic renewal: about 60 and 35 days before it expires",
+      "basis": "documented",
+      "sources": [{"kind": "help page", "url": "https://vercel.com/docs/notifications", "date": "2026-12-27"}]
+    },
+    {
+      "id": "usage-limit",
+      "name": "Close to a limit",
+      "type": "security-alert",
+      "trigger": "Usage passes a threshold",
+      "timing": "At once",
+      "basis": "documented",
+      "sources": [{"kind": "help page", "url": "https://vercel.com/docs/notifications", "date": "2026-12-27"}]
+    },
+    {
+      "id": "payment-failed",
+      "name": "Payment failed",
+      "type": "failed-payment",
+      "trigger": "An invoice cannot be paid",
+      "timing": "At once",
+      "basis": "documented",
+      "sources": [{"kind": "help page", "url": "https://vercel.com/docs/notifications", "date": "2026-12-27"}]
+    }
+  ]
+}

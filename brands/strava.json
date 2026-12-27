@@ -1,0 +1,267 @@
+{
+  "id": "strava",
+  "name": "Strava",
+  "kind": "Training diary",
+  "site": "https://www.strava.com",
+  "style": {
+    "width": 640,
+    "page": "#f0f0f5",
+    "surface": "#ffffff",
+    "text": "#000000",
+    "muted": "#a4a4a4",
+    "accent": "#fc5200",
+    "font": {"brand": "Helvetica (before: Maison Neue)", "fallback": "Arial, sans-serif"},
+    "heading": {"size": 34, "line": 41, "weight": 700, "color": "#000000", "align": "center"},
+    "body": {"size": 16, "line": 22, "color": "#000000"},
+    "button": {"background": "#fc5200", "color": "#ffffff", "radius": 8, "height": 45, "fontSize": 17},
+    "logo": "The word in orange, centered or at the left.",
+    "images": "Photos of people training, and large numbers set as pictures.",
+    "dark": "Monthly and yearly numbers are dark navy (#0b1527) or purple black (#1b1a20)."
+  },
+  "signature": [
+    "Orange (#fc5200) marks the one thing to press.",
+    "Numbers are the picture, up to 102 pixels high.",
+    "Activity emails show the person first and the text after."
+  ],
+  "emails": [
+    {
+      "id": "welcome",
+      "name": "Welcome",
+      "type": "welcome",
+      "trigger": "Someone makes an account",
+      "timing": "Right after signing up",
+      "basis": "inferred",
+      "subject": "Welcome to Strava",
+      "layout": [
+        {"block": "image", "height": 722, "note": "photo"},
+        {"block": "heading", "size": 42, "align": "center"},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "list", "count": 3, "note": "three things to do, each with an icon"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "style": {"width": 600},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/welcome-to-strava",
+          "date": "2017-10-11"
+        }
+      ]
+    },
+    {
+      "id": "new-follower",
+      "name": "New follower",
+      "type": "new-follower",
+      "trigger": "Someone follows the reader",
+      "timing": "At once",
+      "basis": "observed",
+      "subject": "{person} is now following you on Strava.",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "avatar"},
+        {"block": "heading", "size": 24, "align": "center"},
+        {"block": "text", "count": 1, "align": "center", "note": "place"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "friend-joined",
+      "name": "A friend joined",
+      "type": "new-follower",
+      "trigger": "Someone from the address book makes an account",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "{person} joined Strava",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "avatar"},
+        {"block": "heading", "align": "center"},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/mike-realgood-joined-strava",
+          "date": "2020-08-01"
+        }
+      ]
+    },
+    {
+      "id": "comment",
+      "name": "New comment",
+      "type": "comment-notification",
+      "trigger": "Someone comments on an activity",
+      "timing": "At once, at most five emails for each activity of someone else",
+      "basis": "observed",
+      "subject": "{person} commented on {activity}!",
+      "layout": [
+        {"block": "logo"},
+        {"block": "avatar"},
+        {"block": "text", "count": 2, "note": "the comment"},
+        {"block": "button", "align": "left"},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "mention",
+      "name": "Mention",
+      "type": "comment-notification",
+      "trigger": "Someone names the reader in a comment",
+      "timing": "At once",
+      "basis": "observed",
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "monthly-recap",
+      "name": "Monthly numbers",
+      "type": "monthly-recap",
+      "trigger": "A month is over",
+      "timing": "In the last days of the month or the first of the next",
+      "basis": "inferred",
+      "subject": "Your monthly stats recap has arrived",
+      "layout": [
+        {"block": "section", "background": "#0b1527"},
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "size": 48, "align": "center"},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "image", "height": 420, "note": "the numbers"},
+        {"block": "button", "align": "center"},
+        {"block": "section", "background": "#f3f2ed"},
+        {"block": "footer"}
+      ],
+      "style": {"page": "#0b1527", "surface": "#0b1527", "text": "#ffffff"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-monthly-stats-recap-has-arrived",
+          "date": "2025-01-30"
+        }
+      ]
+    },
+    {
+      "id": "year-so-far",
+      "name": "Year so far",
+      "type": "year-in-review",
+      "trigger": "The year has started",
+      "timing": "Early in the year",
+      "basis": "inferred",
+      "subject": "Your year on Strava so far",
+      "layout": [
+        {"block": "section", "background": "#1b1a20"},
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "size": 102, "align": "center", "note": "one number"},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "section", "background": "#4d0680"},
+        {"block": "stats", "count": 3},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "style": {"page": "#1b1a20", "surface": "#1b1a20", "text": "#ffffff"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-year-on-strava-so-far",
+          "date": "2018-02-05"
+        }
+      ]
+    },
+    {
+      "id": "record-lost",
+      "name": "Someone took your title",
+      "type": "milestone",
+      "trigger": "Another person beats the reader",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "There it goes! {person} took your title",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "image", "height": 260, "inset": true},
+        {"block": "heading", "size": 34, "align": "center"},
+        {"block": "rows", "count": 3, "note": "the effort"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/there-it-goes-smiles-davis-nabbed-your-local-legend-title",
+          "date": "2022-07-25"
+        }
+      ]
+    },
+    {
+      "id": "trial-ends",
+      "name": "Trial ends",
+      "type": "trial-ending",
+      "trigger": "A free preview is running out",
+      "timing": "4 days before",
+      "basis": "stated",
+      "subject": "4 days left. Do not miss out",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "image", "height": 440, "inset": true},
+        {"block": "heading", "size": 36, "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "grid", "columns": 2, "rows": 3, "note": "what is included, with icons"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/subscription-preview-4-days-left-dont-miss-out",
+          "date": "2024-08-07"
+        }
+      ]
+    },
+    {
+      "id": "receipt",
+      "name": "Receipt",
+      "type": "payment-receipt",
+      "trigger": "A subscription is paid",
+      "timing": "Right after paying",
+      "basis": "observed",
+      "subject": "Your Strava receipt",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "rows", "count": 5, "note": "name, date, method, item, amount"},
+        {"block": "text", "count": 2},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "account-deleted",
+      "name": "Account will be deleted",
+      "type": "inactive-account",
+      "trigger": "The account has not been used for a long time",
+      "timing": "Before it is deleted",
+      "basis": "inferred",
+      "subject": "Log in to keep your account from being deleted",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 38},
+        {"block": "text", "count": 3},
+        {"block": "button", "align": "left"},
+        {"block": "heading", "size": 32},
+        {"block": "text", "count": 4},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/log-in-to-keep-your-account-from-being-deleted",
+          "date": "2022-11-21"
+        }
+      ]
+    }
+  ]
+}

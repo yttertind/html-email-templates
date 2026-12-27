@@ -1,0 +1,44 @@
+{
+  "id": "venmo",
+  "name": "Venmo",
+  "kind": "Payments between friends",
+  "site": "https://venmo.com",
+  "style": {
+    "width": 580,
+    "page": "#fefefe",
+    "surface": "#fefefe",
+    "text": "#231f20",
+    "accent": "#469fd4",
+    "font": {"brand": "Helvetica Neue", "fallback": "Helvetica, Arial, sans-serif"},
+    "heading": {"size": 20, "line": 28, "weight": 400, "color": "#231f20", "align": "left"},
+    "body": {"size": 16, "line": 22, "color": "#231f20"},
+    "logo": "The word in blue at the top.",
+    "images": "None."
+  },
+  "signature": ["A money email is a list of facts: how much, to where, when it arrives, which number."],
+  "emails": [
+    {
+      "id": "bank-transfer",
+      "name": "Transfer to the bank",
+      "type": "payout",
+      "trigger": "Someone moves money to a bank account",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Your bank transfer has been initiated",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "rows", "count": 6, "note": "amount, fee, bank, arrival, number"},
+        {"block": "text", "count": 3},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-venmo-bank-transfer-has-been-initiated",
+          "date": "2019-03-14"
+        }
+      ]
+    }
+  ]
+}

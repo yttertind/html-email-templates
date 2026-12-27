@@ -1,0 +1,74 @@
+{
+  "id": "asana",
+  "name": "Asana",
+  "kind": "Work management",
+  "site": "https://asana.com",
+  "style": {
+    "width": 600,
+    "page": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#0d0e10",
+    "muted": "#505050",
+    "accent": "#690031",
+    "font": {"brand": "TWK Lausanne", "fallback": "Helvetica Neue, Helvetica, Arial, sans-serif"},
+    "heading": {"size": 52, "line": 60, "weight": 400, "color": "#690031", "align": "left"},
+    "body": {"size": 16, "line": 30, "color": "#0d0e10"},
+    "button": {"background": "#690031", "color": "#ffeaec", "radius": 100, "height": 62, "fontSize": 20},
+    "logo": "The three dots with the word, top left.",
+    "images": "Few. Color does the work."
+  },
+  "signature": ["Deep wine red (#690031) with pale pink words (#ffeaec).", "Thin letters at 52 pixels."],
+  "emails": [
+    {
+      "id": "invite",
+      "name": "Invited to a team",
+      "type": "team-invitation",
+      "trigger": "Someone invites a colleague",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Action required: {person} invited you to join {team} in Asana",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 28},
+        {"block": "text", "count": 2},
+        {"block": "button", "align": "left"},
+        {"block": "text", "count": 2},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/action-required-smiles-davis-invited-you-to-join-tomorrow-health-in-asana",
+          "date": "2020-06-17"
+        }
+      ]
+    },
+    {
+      "id": "trial-welcome",
+      "name": "Welcome to the trial",
+      "type": "welcome",
+      "trigger": "A trial starts",
+      "timing": "Right after signing up",
+      "basis": "inferred",
+      "subject": "Welcome to your Asana trial",
+      "layout": [
+        {"block": "section", "background": "#690031"},
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 2},
+        {"block": "button", "align": "left"},
+        {"block": "section", "background": "#ffffff"},
+        {"block": "list", "count": 3},
+        {"block": "footer"}
+      ],
+      "style": {"surface": "#690031", "text": "#ffeaec", "buttonBackground": "#ffeaec", "buttonColor": "#690031"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/welcome-to-your-asana-trial",
+          "date": "2025-11-14"
+        }
+      ]
+    }
+  ]
+}

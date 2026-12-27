@@ -1,0 +1,79 @@
+{
+  "id": "instacart",
+  "name": "Instacart",
+  "kind": "Groceries delivered",
+  "site": "https://www.instacart.com",
+  "style": {
+    "width": 688,
+    "page": "#f7f7f7",
+    "surface": "#ffffff",
+    "text": "#424242",
+    "muted": "#888888",
+    "accent": "#750046",
+    "font": {"brand": "Open Sans", "fallback": "Helvetica Neue, Helvetica, Arial, sans-serif"},
+    "heading": {"size": 22, "line": 28, "weight": 700, "color": "#424242", "align": "left"},
+    "body": {"size": 15, "color": "#424242"},
+    "button": {"background": "#fff5eb", "color": "#750046", "radius": 10, "height": 48, "fontSize": 16},
+    "logo": "The word with the carrot, top.",
+    "images": "A photo of the person who shopped, 192 pixels, and small photos of the goods."
+  },
+  "signature": [
+    "The person who shopped is the first thing you see on the receipt.",
+    "Changed goods get their own list, above the rest."
+  ],
+  "emails": [
+    {
+      "id": "confirmed",
+      "name": "Order confirmed",
+      "type": "food-order",
+      "trigger": "An order is placed",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Your {shop} order is confirmed for {date}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 22},
+        {"block": "grid", "columns": 2, "rows": 1, "note": "address, time"},
+        {"block": "button", "align": "left"},
+        {"block": "list", "count": 5, "note": "the goods"},
+        {"block": "rows", "count": 4},
+        {"block": "total"},
+        {"block": "footer"}
+      ],
+      "style": {"width": 688},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-sprouts-express-order-is-confirmed-for-september-20",
+          "date": "2023-09-28"
+        }
+      ]
+    },
+    {
+      "id": "receipt",
+      "name": "Receipt after delivery",
+      "type": "food-order",
+      "trigger": "The goods are delivered",
+      "timing": "Right after",
+      "basis": "inferred",
+      "subject": "Your Instacart order receipt",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "avatar", "note": "the shopper"},
+        {"block": "stars"},
+        {"block": "list", "count": 5, "note": "the goods, with changes first"},
+        {"block": "rows", "count": 6},
+        {"block": "total"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-instacart-order-receipt",
+          "date": "2019-10-07"
+        }
+      ]
+    }
+  ]
+}

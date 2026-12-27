@@ -1,0 +1,152 @@
+{
+  "id": "lyft",
+  "name": "Lyft",
+  "kind": "Rides",
+  "site": "https://www.lyft.com",
+  "style": {
+    "width": 600,
+    "page": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#11111f",
+    "muted": "#63637b",
+    "accent": "#ea0b8c",
+    "font": {"brand": "Lyft Pro", "fallback": "Helvetica Neue, Helvetica, Arial, sans-serif"},
+    "heading": {"size": 56, "line": 56, "weight": 700, "color": "#11111f", "align": "left"},
+    "body": {"size": 16, "line": 22, "color": "#11111f"},
+    "button": {"background": "#ea0b8c", "color": "#ffffff", "radius": 40, "height": 68},
+    "logo": "The word in pink at the top.",
+    "images": "Drawings and phone pictures. The monthly recap is made of large pictures in pink and purple."
+  },
+  "signature": [
+    "Pink (#ea0b8c, later #ff00bf) is used for the button and hardly anywhere else.",
+    "Big headings at 52 to 56 pixels, also in plain account emails.",
+    "Buttons are pills."
+  ],
+  "emails": [
+    {
+      "id": "receipt",
+      "name": "Ride receipts of the day",
+      "type": "trip-receipt",
+      "trigger": "The rides of the day are over",
+      "timing": "Once, with all rides of the day",
+      "basis": "stated",
+      "subject": "Your receipt for rides on {date}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 30},
+        {"block": "rows", "count": 4, "note": "the first ride"},
+        {"block": "list", "count": 2, "note": "picked up, dropped off"},
+        {"block": "divider"},
+        {"block": "rows", "count": 4, "note": "the next ride"},
+        {"block": "total"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-receipt-for-rides-on-april-12",
+          "date": "2022-05-25"
+        }
+      ]
+    },
+    {
+      "id": "pass",
+      "name": "Ride pass bought",
+      "type": "payment-receipt",
+      "trigger": "Someone buys a pass",
+      "timing": "Right after paying",
+      "basis": "inferred",
+      "subject": "Ride pass purchase confirmed",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 56},
+        {"block": "text", "count": 2},
+        {"block": "total"},
+        {"block": "rows", "count": 3, "note": "how long it lasts"},
+        {"block": "button", "align": "left"},
+        {"block": "footer"}
+      ],
+      "style": {"heading": "#8d3a7f", "buttonBackground": "#ffffff", "buttonColor": "#000000"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/lyft-ride-pass-purchase-confirmed",
+          "date": "2019-09-18"
+        }
+      ]
+    },
+    {
+      "id": "card-expires",
+      "name": "Card about to expire",
+      "type": "card-expiring",
+      "trigger": "The saved card is about to expire",
+      "timing": "Before the date on the card",
+      "basis": "inferred",
+      "subject": "Your card is about to expire",
+      "layout": [
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "size": 20, "align": "center"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "image", "height": 561, "inset": true, "note": "phone that shows where to press"},
+        {"block": "footer"}
+      ],
+      "style": {"width": 520},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-card-is-about-to-expire",
+          "date": "2018-03-14"
+        }
+      ]
+    },
+    {
+      "id": "monthly",
+      "name": "Your month",
+      "type": "monthly-recap",
+      "trigger": "A month is over",
+      "timing": "Monthly",
+      "basis": "stated",
+      "subject": "Your month with Lyft",
+      "layout": [
+        {"block": "logo"},
+        {"block": "image", "height": 400, "note": "badges"},
+        {"block": "image", "height": 300},
+        {"block": "image", "height": 300},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/smiles-daviss-month-with-lyft",
+          "date": "2018"
+        }
+      ]
+    },
+    {
+      "id": "work-email",
+      "name": "Confirm work address",
+      "type": "verify-email",
+      "trigger": "Someone adds a work address",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Confirm your email address to start riding for work",
+      "layout": [
+        {"block": "logo"},
+        {"block": "image", "height": 286},
+        {"block": "heading", "size": 52},
+        {"block": "text", "count": 2},
+        {"block": "button", "align": "left"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/confirm-your-email-address-to-start-riding-for-work",
+          "date": "2019-09-05"
+        }
+      ]
+    }
+  ]
+}

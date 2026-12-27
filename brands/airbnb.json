@@ -1,0 +1,341 @@
+{
+  "id": "airbnb",
+  "name": "Airbnb",
+  "kind": "Places to stay",
+  "site": "https://www.airbnb.com",
+  "style": {
+    "width": 640,
+    "page": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#222222",
+    "muted": "#6a6a6a",
+    "accent": "#ff385c",
+    "font": {"brand": "Airbnb Cereal", "fallback": "Helvetica Neue, Helvetica, Arial, sans-serif"},
+    "heading": {"size": 32, "line": 36, "weight": 800, "color": "#222222", "align": "left"},
+    "body": {"size": 18, "line": 28, "color": "#222222"},
+    "button": {"background": "#ff385c", "color": "#ffffff", "radius": 8, "height": 56, "fontSize": 18},
+    "logo": "A 32 pixel mark at the top left.",
+    "images": "Photos run from edge to edge, 638 pixels wide and 330 to 790 high."
+  },
+  "signature": [
+    "Large photos do the selling and the words stay at 18 pixels.",
+    "Headings are extra bold (800) with little space between lines, up to 64 pixels in a launch.",
+    "The main button is either pink (#ff385c) or black (#222222), never both in one email."
+  ],
+  "emails": [
+    {
+      "id": "welcome",
+      "name": "Welcome",
+      "type": "welcome",
+      "trigger": "Someone makes an account",
+      "timing": "Right after signing up",
+      "basis": "inferred",
+      "subject": "Welcome to Airbnb",
+      "layout": [
+        {"block": "logo"},
+        {"block": "image", "height": 255},
+        {"block": "image", "height": 517, "note": "photo"},
+        {"block": "text", "count": 1},
+        {"block": "button", "align": "left"},
+        {"block": "heading", "size": 22, "align": "center"},
+        {"block": "text", "count": 1},
+        {"block": "button", "align": "center", "outline": true},
+        {"block": "heading", "size": 22, "align": "center"},
+        {"block": "text", "count": 1},
+        {"block": "button", "align": "center", "outline": true},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/welcome-to-airbnb-2",
+          "date": "2023-06-19"
+        }
+      ]
+    },
+    {
+      "id": "login-code",
+      "name": "Code or new sign-in",
+      "type": "new-sign-in",
+      "trigger": "Someone signs in on a new device",
+      "timing": "At once",
+      "basis": "observed",
+      "subject": "Account activity: new login from {browser} with {system}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 3},
+        {"block": "button", "align": "left"},
+        {"block": "text", "count": 2},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "request-sent",
+      "name": "Booking request sent",
+      "type": "booking-confirmation",
+      "trigger": "A guest asks for a place that the host must approve",
+      "timing": "At once. The host has 24 hours to answer",
+      "basis": "observed",
+      "subject": "Booking request sent to {place}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 2, "note": "not confirmed yet"},
+        {"block": "image", "height": 330},
+        {"block": "rows", "count": 4},
+        {"block": "button", "align": "left"},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "confirmed",
+      "name": "Booking confirmed with receipt",
+      "type": "booking-confirmation",
+      "trigger": "The host accepts, or the place can be booked at once",
+      "timing": "Within a minute",
+      "basis": "observed",
+      "subject": "Confirmed: here is your receipt for {dates}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "image", "height": 330, "note": "the place"},
+        {"block": "text", "count": 1, "note": "its name and host"},
+        {"block": "rows", "count": 2, "note": "check-in, check-out"},
+        {"block": "text", "count": 2, "note": "address with a link to directions"},
+        {"block": "rows", "count": 1, "note": "guests"},
+        {"block": "button", "align": "left"},
+        {"block": "list", "count": 3, "note": "house rules, safety, cancellation"},
+        {"block": "rows", "count": 4, "note": "price"},
+        {"block": "rows", "count": 1, "note": "payment"},
+        {"block": "button", "align": "left", "outline": true, "note": "receipt"},
+        {"block": "text", "count": 2, "note": "how to reach the host and Airbnb"},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "reminder",
+      "name": "Pack your bags",
+      "type": "booking-reminder",
+      "trigger": "A stay is coming up",
+      "timing": "Two days before check-in, and also eight days before when it was booked early",
+      "basis": "observed",
+      "subject": "Reservation reminder: {date}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 1},
+        {"block": "image", "height": 330, "note": "the place"},
+        {"block": "text", "count": 1},
+        {"block": "rows", "count": 2, "note": "check-in, check-out"},
+        {"block": "text", "count": 2, "note": "address with a link to directions"},
+        {"block": "button", "align": "left"},
+        {"block": "rows", "count": 1, "note": "guests"},
+        {"block": "list", "count": 3, "note": "house rules, safety, what to bring"},
+        {"block": "image", "height": 200, "note": "rental cars"},
+        {"block": "button", "align": "left", "outline": true},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "arrival",
+      "name": "Welcome to the place",
+      "type": "booking-reminder",
+      "trigger": "It is the day of arrival",
+      "timing": "In the afternoon of check-in day",
+      "basis": "observed",
+      "subject": "Welcome to {place}, {first name}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 2},
+        {"block": "button", "align": "left", "note": "write to the host"},
+        {"block": "list", "count": 3},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "host-message",
+      "name": "Message from the host",
+      "type": "message",
+      "trigger": "Host or guest writes in the app",
+      "timing": "At once. All messages about one stay are kept in one thread",
+      "basis": "observed",
+      "subject": "RE: Reservation for {place}, {dates}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 22},
+        {"block": "avatar"},
+        {"block": "text", "count": 4, "note": "the message"},
+        {"block": "button", "align": "left", "note": "answer"},
+        {"block": "divider"},
+        {"block": "rows", "count": 3, "note": "the booking"},
+        {"block": "footer"}
+      ],
+      "sources": [{"kind": "received", "date": "2026"}]
+    },
+    {
+      "id": "review",
+      "name": "Write a review",
+      "type": "review-request",
+      "trigger": "The guest has checked out",
+      "timing": "On check-out day, then a reminder two days later with the last date. Reviews close 14 days after check-out",
+      "basis": "observed",
+      "subject": "Write a review of {host}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "stars", "note": "five faces from terrible to great, each a link"},
+        {"block": "heading", "size": 22},
+        {
+          "block": "text",
+          "count": 4,
+          "note": "why reviews matter, and that nobody sees one before both are written"
+        },
+        {"block": "button", "align": "left"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {"kind": "received", "date": "2026"},
+        {"kind": "help page", "url": "https://www.airbnb.com/help/article/13", "date": "2026-12-27"}
+      ]
+    },
+    {
+      "id": "host-reviewed",
+      "name": "You got a review",
+      "type": "review-request",
+      "trigger": "The other side has written a review",
+      "timing": "At once when both have written, or after 14 days",
+      "basis": "observed",
+      "subject": "{host} wrote a review",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "avatar"},
+        {"block": "text", "count": 2},
+        {"block": "button", "align": "left"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {"kind": "received", "date": "2026"},
+        {"kind": "help page", "url": "https://www.airbnb.com/help/article/13", "date": "2026-12-27"}
+      ]
+    },
+    {
+      "id": "gift",
+      "name": "Gift card receipt",
+      "type": "gift-card",
+      "trigger": "Someone buys a gift card",
+      "timing": "Right after paying",
+      "basis": "inferred",
+      "subject": "Your Airbnb gift confirmation",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 22},
+        {"block": "image", "height": 70, "inset": true, "note": "the card"},
+        {"block": "rows", "count": 5},
+        {"block": "text", "count": 2},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-airbnb-gift-confirmation",
+          "date": "2019-10-08"
+        }
+      ]
+    },
+    {
+      "id": "inspiration",
+      "name": "Places to dream about",
+      "type": "recommendations",
+      "trigger": "The reader has not booked for a while",
+      "timing": "Seasonal",
+      "basis": "inferred",
+      "subject": "Teases with a kind of trip, such as a lake",
+      "layout": [
+        {"block": "logo"},
+        {"block": "image", "height": 329},
+        {"block": "image", "height": 514, "note": "photo"},
+        {"block": "text", "count": 2},
+        {"block": "button", "align": "left"},
+        {"block": "image", "height": 560},
+        {"block": "heading"},
+        {"block": "text", "count": 1},
+        {"block": "image", "height": 440},
+        {"block": "heading"},
+        {"block": "text", "count": 1},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-lake-vacay-wont-book-itself",
+          "date": "2023-07-18"
+        }
+      ]
+    },
+    {
+      "id": "launch",
+      "name": "Big launch",
+      "type": "product-launch",
+      "trigger": "A new version of the service",
+      "timing": "Once, on launch day",
+      "basis": "inferred",
+      "subject": "Says that everything is new",
+      "layout": [
+        {"block": "logo"},
+        {"block": "image", "height": 339, "note": "film still"},
+        {"block": "text", "count": 2, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "image", "height": 333},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "heading", "align": "center"},
+        {"block": "image", "height": 392},
+        {"block": "text", "count": 1, "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/introducing-a-whole-new-airbnb",
+          "date": "2025-07-25"
+        }
+      ]
+    },
+    {
+      "id": "host-tip",
+      "name": "Tip for hosts",
+      "type": "feature-announcement",
+      "trigger": "Hosts get a new tool",
+      "timing": "Once",
+      "basis": "inferred",
+      "subject": "Names the new tool",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "size": 64},
+        {"block": "image", "height": 305},
+        {"block": "text", "count": 2},
+        {"block": "button", "align": "left"},
+        {"block": "heading", "size": 22},
+        {"block": "text", "count": 4},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/all-new-checkout-instructions-are-here",
+          "date": "2023-08-18"
+        }
+      ]
+    }
+  ]
+}

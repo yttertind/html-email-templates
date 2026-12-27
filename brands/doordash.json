@@ -1,0 +1,202 @@
+{
+  "id": "doordash",
+  "name": "DoorDash",
+  "kind": "Food delivery",
+  "site": "https://www.doordash.com",
+  "style": {
+    "width": 700,
+    "page": "#ffffff",
+    "surface": "#ffffff",
+    "text": "#191919",
+    "muted": "#9a9a9a",
+    "accent": "#ff3008",
+    "font": {"brand": "TT Norms", "fallback": "system-ui, sans-serif"},
+    "heading": {"size": 50, "line": 50, "weight": 800, "color": "#ff3008", "align": "left"},
+    "body": {"size": 16, "color": "#191919"},
+    "button": {
+      "background": "#ffffff",
+      "color": "#191919",
+      "radius": 30,
+      "height": 48,
+      "fontSize": 18,
+      "border": "#ff3008"
+    },
+    "logo": "The mark at the top left, in red.",
+    "images": "Flat drawings, 577 by 298, one for each step of the order. Product photos at 230 in cart emails.",
+    "dark": "The email has its own dark version (#191919 with white words) for readers who use dark mode."
+  },
+  "signature": [
+    "Each step of an order has its own color field and drawing: teal (#c5e8e9 with #00838a) means ready.",
+    "Offers use letters of 72 pixels, set tightly, on red or pink.",
+    "Second buttons are pills with only an outline."
+  ],
+  "emails": [
+    {
+      "id": "order-confirmed",
+      "name": "Order confirmed",
+      "type": "food-order",
+      "trigger": "An order is placed",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Order confirmation for {first name} from {restaurant}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "image", "height": 298, "note": "drawing"},
+        {"block": "text", "count": 1, "note": "when it arrives"},
+        {"block": "button", "align": "left", "outline": true, "note": "follow the order"},
+        {"block": "list", "count": 3, "note": "what was ordered"},
+        {"block": "rows", "count": 5},
+        {"block": "total"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/order-confirmation-for-smiles-davis-from-ozzys-apizza",
+          "date": "2024-03-12"
+        }
+      ]
+    },
+    {
+      "id": "final-receipt",
+      "name": "Final receipt",
+      "type": "food-order",
+      "trigger": "The total changed, for example when a shop lacked an item",
+      "timing": "After delivery",
+      "basis": "inferred",
+      "subject": "Final receipt for {first name} from {shop}",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading"},
+        {"block": "text", "count": 2},
+        {"block": "list", "count": 3},
+        {"block": "rows", "count": 5},
+        {"block": "total", "note": "the new sum"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/final-receipt-for-matt-from-sprouts-farmers-market",
+          "date": "2024-08-05"
+        }
+      ]
+    },
+    {
+      "id": "pickup-ready",
+      "name": "Ready for pickup",
+      "type": "food-order",
+      "trigger": "The food can be picked up",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "Your {restaurant} pickup order is ready",
+      "layout": [
+        {"block": "section", "background": "#c5e8e9"},
+        {"block": "logo"},
+        {"block": "heading", "size": 58},
+        {"block": "image", "height": 298},
+        {"block": "button", "align": "left"},
+        {"block": "section", "background": "#ffffff"},
+        {"block": "rows", "count": 3},
+        {"block": "footer"}
+      ],
+      "style": {"buttonBackground": "#00838a"},
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/your-masa-of-echo-park-pickup-order-is-ready",
+          "date": "2024-05-07"
+        }
+      ]
+    },
+    {
+      "id": "new-login",
+      "name": "New login",
+      "type": "new-sign-in",
+      "trigger": "Someone signs in on a new device",
+      "timing": "At once",
+      "basis": "inferred",
+      "subject": "New login to your DoorDash account",
+      "layout": [
+        {"block": "section", "background": "#ddf4f4"},
+        {"block": "logo"},
+        {"block": "heading", "size": 58},
+        {"block": "section", "background": "#ffffff"},
+        {"block": "text", "count": 2},
+        {"block": "rows", "count": 2, "note": "when, which device"},
+        {"block": "text", "count": 2},
+        {"block": "button", "align": "left"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/new-login-to-your-doordash-account",
+          "date": "2022-06-21"
+        }
+      ]
+    },
+    {
+      "id": "welcome-offer",
+      "name": "First order offer",
+      "type": "promotional-offer",
+      "trigger": "Someone made an account and has not ordered",
+      "timing": "In the first days",
+      "basis": "inferred",
+      "subject": "Hey, you made it. Here is 40% off",
+      "layout": [
+        {"block": "section", "background": "#eb1700"},
+        {"block": "logo", "align": "center"},
+        {"block": "heading", "size": 72, "align": "center"},
+        {"block": "code", "note": "the offer code"},
+        {"block": "button", "align": "center"},
+        {"block": "section", "background": "#520000"},
+        {"block": "list", "count": 3},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "style": {
+        "page": "#520000",
+        "surface": "#eb1700",
+        "heading": "#ffc4fc",
+        "text": "#ffffff",
+        "buttonBackground": "#feffff",
+        "buttonColor": "#191919"
+      },
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/hey-you-made-it-heres-40-off",
+          "date": "2025-12-11"
+        }
+      ]
+    },
+    {
+      "id": "cart",
+      "name": "Saved cart",
+      "type": "abandoned-cart",
+      "trigger": "Goods were left in the cart",
+      "timing": "Not known",
+      "basis": "inferred",
+      "subject": "We saved this {shop} cart for you",
+      "layout": [
+        {"block": "logo"},
+        {"block": "heading", "align": "center"},
+        {"block": "button", "align": "center"},
+        {"block": "image", "height": 450},
+        {"block": "list", "count": 3, "note": "small product photos"},
+        {"block": "grid", "columns": 3, "rows": 1},
+        {"block": "button", "align": "center"},
+        {"block": "footer"}
+      ],
+      "sources": [
+        {
+          "kind": "gallery",
+          "url": "https://reallygoodemails.com/emails/we-saved-this-dashmart-cart-for-you",
+          "date": "2025-12-12"
+        }
+      ]
+    }
+  ]
+}
