@@ -1,0 +1,13 @@
+Room for a fresh start.
+
+It has been a little while. If another project is on your mind, here are two things we have made easier.
+
+Start with what you have: bring an existing collection of links into a board in one go.
+Find your way back: pinned boards keep current projects close, even when your workspace grows.
+
+Take another look: https://example.com/workspace
+No project right now? Choose your updates: https://example.com/preferences
+
+---
+Studio · {{company_address}}
+Unsubscribe: {{unsubscribe_url}}

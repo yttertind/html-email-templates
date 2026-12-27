@@ -1,0 +1,17 @@
+See you tomorrow.
+
+You are registered for A calmer way to plan your next project.
+
+When: September 24, 2026 at 16:00 UTC
+Duration: 30 minutes
+Host: Maya Chen
+Join: https://example.com/events/join
+
+Bring one small project. A few references and a blank page are plenty. There is no software to install.
+
+Calendar: https://example.com/events/calendar.ics
+Help: https://example.com/events/help
+
+---
+Studio · {{company_address}}
+Unsubscribe: {{unsubscribe_url}}

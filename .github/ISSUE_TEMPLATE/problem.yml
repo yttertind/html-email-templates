@@ -1,0 +1,50 @@
+name: A template looks wrong
+description: It looks broken in a mail program, or something in the code is wrong.
+labels: [bug]
+body:
+  - type: dropdown
+    id: template
+    attributes:
+      label: Which template?
+      options:
+        - "Password reset"
+        - "Editorial newsletter"
+        - "Welcome & first steps"
+        - "Payment receipt"
+        - "Product launch"
+        - "Seasonal collection"
+        - "Email verification"
+        - "Magic sign-in link"
+        - "One-time login code"
+        - "Team invitation"
+        - "Order confirmation"
+        - "Invoice & payment request"
+        - "Failed payment"
+        - "Subscription renewal"
+        - "Shipping notification"
+        - "Feature announcement"
+        - "Promotional offer"
+        - "Abandoned cart"
+        - "Back in stock"
+        - "Win-back campaign"
+        - "Webinar invitation"
+        - "Event reminder"
+        - "Customer story"
+        - "Review request"
+        - More than one
+    validations:
+      required: true
+  - type: input
+    id: program
+    attributes:
+      label: Mail program and device
+      placeholder: Outlook 2021 on Windows
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      description: Drop a screenshot here if you can. Everyone can see it, so hide names and addresses.
+    validations:
+      required: true

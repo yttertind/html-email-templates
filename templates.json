@@ -1,0 +1,790 @@
+[
+  {
+    "id": "password-reset",
+    "name": "Password reset",
+    "category": "transactional",
+    "description": "One clear action, an expiring reset link and a short note for people who did not request it.",
+    "subject": "Reset your Northstar password",
+    "preheader": "Your reset link expires in 30 minutes.",
+    "replace": [
+      {
+        "find": "Northstar",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "Alex",
+        "with": "Recipient’s first name"
+      },
+      {
+        "find": "30 minutes",
+        "with": "Actual link lifetime"
+      },
+      {
+        "find": "https://example.com/reset-password",
+        "with": "One-time password reset URL"
+      }
+    ],
+    "notes": [
+      "Use the same one-time reset URL in both links. Generate and expire it on your server.",
+      "Make the expiry wording match your authentication system. Keep promotional content out of a password reset."
+    ]
+  },
+  {
+    "id": "newsletter",
+    "name": "Editorial newsletter",
+    "category": "marketing",
+    "description": "A reading-first newsletter with one lead story, two shorter notes and a restrained footer.",
+    "subject": "Fieldnotes 08 · A little less, a little better",
+    "preheader": "A small desk, a good notebook, and room to think.",
+    "replace": [
+      {
+        "find": "Fieldnotes",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "ISSUE 08 · SEPTEMBER 2026",
+        "with": "Issue number and date"
+      },
+      {
+        "find": "https://example.com/journal/a-clear-desk",
+        "with": "Lead story URL"
+      },
+      {
+        "find": "{{company_address}}",
+        "with": "Your company’s postal address"
+      },
+      {
+        "find": "{{unsubscribe_url}}",
+        "with": "Your provider’s working unsubscribe URL or merge tag"
+      }
+    ],
+    "notes": [
+      "Lead with one story. Replace each headline, summary and destination together so the email promises what the article delivers.",
+      "Update the issue/date and keep all three stories in the plain-text version too."
+    ]
+  },
+  {
+    "id": "welcome",
+    "name": "Welcome & first steps",
+    "category": "transactional",
+    "description": "A friendly account welcome with a workspace link and three small steps to get started.",
+    "subject": "Welcome to Studio, Alex",
+    "preheader": "Your workspace is ready. Here is where to start.",
+    "replace": [
+      {
+        "find": "Studio",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "Alex",
+        "with": "Recipient’s first name"
+      },
+      {
+        "find": "https://example.com/workspace",
+        "with": "Workspace URL"
+      }
+    ],
+    "notes": [
+      "Replace the three steps with actions a new account can actually take.",
+      "Link directly to the recipient’s workspace. Keep this account message focused on setup."
+    ]
+  },
+  {
+    "id": "payment-receipt",
+    "name": "Payment receipt",
+    "category": "transactional",
+    "description": "A quiet receipt with payment details, a clear total and a download link.",
+    "subject": "Your Northstar receipt · $29.00",
+    "preheader": "Payment received for your September subscription.",
+    "replace": [
+      {
+        "find": "Northstar",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "$29.00",
+        "with": "Paid amount, also in subject"
+      },
+      {
+        "find": "4242",
+        "with": "Card’s last four digits"
+      },
+      {
+        "find": "https://example.com/receipts/0910",
+        "with": "Receipt download URL"
+      }
+    ],
+    "notes": [
+      "Use the completed payment’s amount, currency, billing dates and receipt identifier. Add tax details when applicable.",
+      "Show only a card brand and last four digits. Link to an authorized receipt download."
+    ]
+  },
+  {
+    "id": "product-launch",
+    "name": "Product launch",
+    "category": "marketing",
+    "description": "A product introduction with a bold feature panel, three practical benefits and one main action.",
+    "subject": "Meet Boards, a new home for your ideas",
+    "preheader": "Collect the things worth coming back to.",
+    "replace": [
+      {
+        "find": "Studio",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "Boards",
+        "with": "Product name"
+      },
+      {
+        "find": "https://example.com/boards",
+        "with": "Product landing page"
+      },
+      {
+        "find": "{{company_address}}",
+        "with": "Your company’s postal address"
+      },
+      {
+        "find": "{{unsubscribe_url}}",
+        "with": "Your provider’s working unsubscribe URL or merge tag"
+      }
+    ],
+    "notes": [
+      "Replace the product name, three benefits and launch URL. Describe features that are available on the linked page.",
+      "If access is limited by plan, region or waitlist, explain that beside the main action."
+    ]
+  },
+  {
+    "id": "seasonal-collection",
+    "name": "Seasonal collection",
+    "category": "marketing",
+    "description": "A collection introduction with two product stories, prices and individual shopping links.",
+    "subject": "For slower mornings · the autumn collection",
+    "preheader": "Warm paper, soft colors and a fresh page.",
+    "replace": [
+      {
+        "find": "Fieldnotes",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "https://example.com/notebooks/oat",
+        "with": "First product URL"
+      },
+      {
+        "find": "https://example.com/weekly-pad",
+        "with": "Second product URL"
+      },
+      {
+        "find": "https://example.com/collections/autumn",
+        "with": "Collection landing page"
+      },
+      {
+        "find": "{{company_address}}",
+        "with": "Your company’s postal address"
+      },
+      {
+        "find": "{{unsubscribe_url}}",
+        "with": "Your provider’s working unsubscribe URL or merge tag"
+      }
+    ],
+    "notes": [
+      "Replace both product blocks, prices and links with items in the collection. Match the season to your audience’s region.",
+      "The text-based product panels work without remote images. If you add product photos, use hosted HTTPS images, explicit widths and descriptive alt text."
+    ]
+  },
+  {
+    "id": "verify-email",
+    "name": "Email verification",
+    "category": "transactional",
+    "description": "Confirm a new email address with an expiring button and a fallback text link.",
+    "subject": "Confirm your Northstar email address",
+    "preheader": "One last step to finish setting up your account.",
+    "replace": [
+      {
+        "find": "Northstar",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "24 hours",
+        "with": "Verification link lifetime"
+      },
+      {
+        "find": "https://example.com/verify-email",
+        "with": "Signed verification URL"
+      }
+    ],
+    "notes": [
+      "Both confirmation links must use the same signed verification URL.",
+      "Only mark an address verified after your server validates the token. Set the expiry copy to match."
+    ]
+  },
+  {
+    "id": "magic-link",
+    "name": "Magic sign-in link",
+    "category": "transactional",
+    "description": "A short passwordless sign-in email with a single-use link and request context.",
+    "subject": "Your Northstar sign-in link",
+    "preheader": "Use this link within 15 minutes to sign in.",
+    "replace": [
+      {
+        "find": "Northstar",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "Alex",
+        "with": "Recipient’s first name"
+      },
+      {
+        "find": "15 minutes",
+        "with": "Link lifetime"
+      },
+      {
+        "find": "https://example.com/sign-in",
+        "with": "Single-use sign-in URL"
+      }
+    ],
+    "notes": [
+      "Replace the sample URL with a short-lived, single-use sign-in URL.",
+      "Do not put the real sign-in token in the subject or preheader. Set the lifetime to match your server."
+    ]
+  },
+  {
+    "id": "login-code",
+    "name": "One-time login code",
+    "category": "transactional",
+    "description": "A large, selectable six-digit code with expiry and clear instructions. No images required.",
+    "subject": "Your Northstar verification code",
+    "preheader": "Enter this code to finish signing in.",
+    "replace": [
+      {
+        "find": "Northstar",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "482&nbsp;913",
+        "with": "One-time code (HTML)"
+      },
+      {
+        "find": "10 minutes",
+        "with": "Code lifetime"
+      }
+    ],
+    "notes": [
+      "Replace 482 913 in both the HTML and plain text with the generated code. The HTML uses a nonbreaking space between the groups.",
+      "Match code length and expiry to your authentication system. Keep the code out of the subject and preheader."
+    ]
+  },
+  {
+    "id": "team-invitation",
+    "name": "Team invitation",
+    "category": "transactional",
+    "description": "An invitation that names the sender, workspace and role before asking someone to join.",
+    "subject": "Sam invited you to join Acorn on Studio",
+    "preheader": "Join the Acorn workspace as an editor.",
+    "replace": [
+      {
+        "find": "Studio",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "Sam",
+        "with": "Inviter name"
+      },
+      {
+        "find": "Acorn",
+        "with": "Workspace name"
+      },
+      {
+        "find": "Editor",
+        "with": "Permission level"
+      },
+      {
+        "find": "https://example.com/invitation",
+        "with": "Invitation URL"
+      }
+    ],
+    "notes": [
+      "Show the real inviter, workspace and permission level. Escape user-controlled names before inserting them into HTML.",
+      "Use an invitation token tied to the intended workspace and recipient."
+    ]
+  },
+  {
+    "id": "order-confirmation",
+    "name": "Order confirmation",
+    "category": "transactional",
+    "description": "An itemized order summary with delivery address, shipping estimate and a link to order details.",
+    "subject": "We have your order, #1048",
+    "preheader": "Two good things are on their way to you.",
+    "replace": [
+      {
+        "find": "Northstar",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "#1048",
+        "with": "Order number"
+      },
+      {
+        "find": "Alex Morgan",
+        "with": "Recipient name"
+      },
+      {
+        "find": "https://example.com/orders/1048",
+        "with": "Secure order details URL"
+      }
+    ],
+    "notes": [
+      "Replace all line items, quantity, currency, tax, totals and the address using the confirmed order record.",
+      "Say “total due” instead of “total paid” if payment has not completed. Use a realistic dispatch estimate."
+    ]
+  },
+  {
+    "id": "invoice",
+    "name": "Invoice & payment request",
+    "category": "transactional",
+    "description": "A payment request with an invoice number, due date and a concise balance breakdown.",
+    "subject": "Invoice INV-204 · due September 24",
+    "preheader": "Your invoice for the September design retainer is ready.",
+    "replace": [
+      {
+        "find": "Northstar",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "INV-204",
+        "with": "Invoice number"
+      },
+      {
+        "find": "September 24, 2026",
+        "with": "Payment due date"
+      },
+      {
+        "find": "https://example.com/invoices/204",
+        "with": "Hosted invoice URL"
+      }
+    ],
+    "notes": [
+      "Replace the invoice number, actual services, tax, currency and due date. Add issuer details required for your invoice.",
+      "Link to the invoice in your billing system; this email is a notification, not a substitute for the invoice itself."
+    ]
+  },
+  {
+    "id": "failed-payment",
+    "name": "Failed payment",
+    "category": "transactional",
+    "description": "A calm payment reminder that explains what happened and gives the customer a way to fix it.",
+    "subject": "Please update your Northstar payment details",
+    "preheader": "We could not process your $29.00 subscription payment.",
+    "replace": [
+      {
+        "find": "Northstar",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "$29.00",
+        "with": "Attempted charge"
+      },
+      {
+        "find": "September 13, 2026",
+        "with": "Next scheduled retry"
+      },
+      {
+        "find": "https://example.com/billing/payment-method",
+        "with": "Secure billing settings URL"
+      }
+    ],
+    "notes": [
+      "State the actual retry date and account status. Remove the access assurance if the account is already restricted.",
+      "Do not speculate about why a bank declined a payment. Link to your secure billing portal."
+    ]
+  },
+  {
+    "id": "subscription-renewal",
+    "name": "Subscription renewal",
+    "category": "transactional",
+    "description": "An advance renewal notice with the upcoming amount, date and a direct subscription-management link.",
+    "subject": "Your Northstar plan renews on October 10",
+    "preheader": "Review your upcoming $29.00 subscription renewal.",
+    "replace": [
+      {
+        "find": "Northstar",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "October 10, 2026",
+        "with": "Next billing date"
+      },
+      {
+        "find": "Monthly",
+        "with": "Billing frequency"
+      },
+      {
+        "find": "https://example.com/billing/subscription",
+        "with": "Subscription management URL"
+      }
+    ],
+    "notes": [
+      "Use the next billing date and final amount including any applicable tax or price changes.",
+      "Keep the manage/cancel link easy to find. Match the cancellation wording to what your settings actually allow."
+    ]
+  },
+  {
+    "id": "shipping-notification",
+    "name": "Shipping notification",
+    "category": "transactional",
+    "description": "A dispatch update with shipment status, delivery estimate and tracking details.",
+    "subject": "Order #1048 is on its way",
+    "preheader": "Your parcel has shipped. Follow its progress here.",
+    "replace": [
+      {
+        "find": "Studio",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "#1048",
+        "with": "Order number"
+      },
+      {
+        "find": "EP104800129",
+        "with": "Tracking number"
+      },
+      {
+        "find": "https://example.com/tracking/1048",
+        "with": "Carrier tracking URL"
+      }
+    ],
+    "notes": [
+      "Send this after the shipment event your wording describes; a printed label alone does not mean the parcel has left.",
+      "Use the carrier’s tracking URL, identifier and current delivery estimate."
+    ]
+  },
+  {
+    "id": "feature-announcement",
+    "name": "Feature announcement",
+    "category": "marketing",
+    "description": "A focused update that explains one new feature, where to find it and how to use it.",
+    "subject": "New in Studio: leave a note, right where it matters",
+    "preheader": "Comments are now available on every board.",
+    "replace": [
+      {
+        "find": "Studio",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "https://example.com/boards/comments",
+        "with": "Feature entry point"
+      },
+      {
+        "find": "https://example.com/releases/comments",
+        "with": "Release notes URL"
+      },
+      {
+        "find": "{{company_address}}",
+        "with": "Your company’s postal address"
+      },
+      {
+        "find": "{{unsubscribe_url}}",
+        "with": "Your provider’s working unsubscribe URL or merge tag"
+      }
+    ],
+    "notes": [
+      "Describe one feature and the exact steps to find it in your product. Replace the sample comment with a fictional example.",
+      "Link to a screen where eligible users can try it, and explain plan restrictions if there are any."
+    ]
+  },
+  {
+    "id": "promotional-offer",
+    "name": "Promotional offer",
+    "category": "marketing",
+    "description": "A simple discount announcement with a visible code, end date and space for the offer terms.",
+    "subject": "A small thank-you: 20% off notebooks",
+    "preheader": "Use THANKYOU20 through September 20.",
+    "replace": [
+      {
+        "find": "Fieldnotes",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "THANKYOU20",
+        "with": "Working discount code"
+      },
+      {
+        "find": "September 20, 2026 at 23:59 UTC",
+        "with": "Offer deadline and time zone"
+      },
+      {
+        "find": "https://example.com/notebooks",
+        "with": "Eligible collection URL"
+      },
+      {
+        "find": "{{company_address}}",
+        "with": "Your company’s postal address"
+      },
+      {
+        "find": "{{unsubscribe_url}}",
+        "with": "Your provider’s working unsubscribe URL or merge tag"
+      }
+    ],
+    "notes": [
+      "Replace the discount, code, eligible products, deadline and time zone as one set. Keep the terms visible.",
+      "Remove urgency if there is no real deadline. Test the code in your checkout before sending."
+    ]
+  },
+  {
+    "id": "abandoned-cart",
+    "name": "Abandoned cart",
+    "category": "marketing",
+    "description": "A low-pressure cart reminder with the saved item, price and a return-to-cart link.",
+    "subject": "Your notebook is still in your basket",
+    "preheader": "Pick up where you left off, whenever you are ready.",
+    "replace": [
+      {
+        "find": "Fieldnotes",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "The everyday notebook",
+        "with": "Cart item title"
+      },
+      {
+        "find": "https://example.com/cart/restore",
+        "with": "Recipient’s cart recovery URL"
+      },
+      {
+        "find": "{{company_address}}",
+        "with": "Your company’s postal address"
+      },
+      {
+        "find": "{{unsubscribe_url}}",
+        "with": "Your provider’s working unsubscribe URL or merge tag"
+      }
+    ],
+    "notes": [
+      "Use the recipient’s actual cart items and current prices. Remove the message from your queue if the order is completed.",
+      "Use a secure cart-restoration link and apply your audience’s marketing consent rules."
+    ]
+  },
+  {
+    "id": "back-in-stock",
+    "name": "Back in stock",
+    "category": "marketing",
+    "description": "A restock alert for one requested item, with its variant, price and a direct product link.",
+    "subject": "The everyday notebook in Moss is back",
+    "preheader": "You asked us to let you know. It is available again.",
+    "replace": [
+      {
+        "find": "Fieldnotes",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "Moss",
+        "with": "Requested variant"
+      },
+      {
+        "find": "https://example.com/notebooks/moss",
+        "with": "Restocked product URL"
+      },
+      {
+        "find": "{{company_address}}",
+        "with": "Your company’s postal address"
+      },
+      {
+        "find": "{{unsubscribe_url}}",
+        "with": "Your provider’s working unsubscribe URL or merge tag"
+      }
+    ],
+    "notes": [
+      "Match the exact product and variant the recipient requested. Confirm stock before triggering the notification.",
+      "Keep the reason for the email accurate; remove the requested-alert wording for a general campaign."
+    ]
+  },
+  {
+    "id": "win-back",
+    "name": "Win-back campaign",
+    "category": "marketing",
+    "description": "A considerate invitation to return, built around two useful updates and no invented deadline.",
+    "subject": "A couple of things have changed at Studio",
+    "preheader": "A quicker start, and a little more room for your work.",
+    "replace": [
+      {
+        "find": "Studio",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "https://example.com/workspace",
+        "with": "Return destination"
+      },
+      {
+        "find": "https://example.com/preferences",
+        "with": "Email preference center"
+      },
+      {
+        "find": "{{company_address}}",
+        "with": "Your company’s postal address"
+      },
+      {
+        "find": "{{unsubscribe_url}}",
+        "with": "Your provider’s working unsubscribe URL or merge tag"
+      }
+    ],
+    "notes": [
+      "Describe changes made since this audience last used the product. Do not claim you saved their work unless you did.",
+      "Link to a working preferences page as well as the required unsubscribe destination."
+    ]
+  },
+  {
+    "id": "webinar-invitation",
+    "name": "Webinar invitation",
+    "category": "marketing",
+    "description": "An event invitation with a date, time zone, host and an agenda people can scan.",
+    "subject": "Join us: a calmer way to plan your next project",
+    "preheader": "A 30-minute live session on September 24.",
+    "replace": [
+      {
+        "find": "Studio",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "Maya Chen",
+        "with": "Host name"
+      },
+      {
+        "find": "September 24, 2026",
+        "with": "Event date"
+      },
+      {
+        "find": "16:00 UTC",
+        "with": "Time and time zone"
+      },
+      {
+        "find": "https://example.com/events/project-planning",
+        "with": "Registration URL"
+      },
+      {
+        "find": "{{company_address}}",
+        "with": "Your company’s postal address"
+      },
+      {
+        "find": "{{unsubscribe_url}}",
+        "with": "Your provider’s working unsubscribe URL or merge tag"
+      }
+    ],
+    "notes": [
+      "Replace the fictional host, agenda, duration, date and explicit time zone. Make the registration page agree with the email.",
+      "Only promise a recording if one will be provided. Keep registration separate from the private joining link."
+    ]
+  },
+  {
+    "id": "event-reminder",
+    "name": "Event reminder",
+    "category": "marketing",
+    "description": "A registered-attendee reminder that puts the joining link, start time and preparation first.",
+    "subject": "Tomorrow: your Studio planning workshop",
+    "preheader": "Your joining link and a few things to bring.",
+    "replace": [
+      {
+        "find": "Studio",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "https://example.com/events/join",
+        "with": "Attendee joining URL"
+      },
+      {
+        "find": "https://example.com/events/calendar.ics",
+        "with": "Hosted calendar file URL"
+      },
+      {
+        "find": "16:00 UTC",
+        "with": "Time and time zone"
+      },
+      {
+        "find": "{{company_address}}",
+        "with": "Your company’s postal address"
+      },
+      {
+        "find": "{{unsubscribe_url}}",
+        "with": "Your provider’s working unsubscribe URL or merge tag"
+      }
+    ],
+    "notes": [
+      "Send at the right time for the word “tomorrow”, or use the calendar date in the subject and heading.",
+      "Use the attendee’s joining URL and a real calendar file. Decide whether to treat this as a service reminder or marketing in your sending system."
+    ]
+  },
+  {
+    "id": "customer-story",
+    "name": "Customer story",
+    "category": "marketing",
+    "description": "A case-study introduction with a short narrative and a clearly identified example quote.",
+    "subject": "At the workbench with Acorn Studio",
+    "preheader": "How one small team keeps its references in order.",
+    "replace": [
+      {
+        "find": "Fieldnotes",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "Acorn Studio",
+        "with": "Customer organization"
+      },
+      {
+        "find": "Sam Lee",
+        "with": "Approved quote attribution"
+      },
+      {
+        "find": "https://example.com/stories/acorn",
+        "with": "Published customer story URL"
+      },
+      {
+        "find": "{{company_address}}",
+        "with": "Your company’s postal address"
+      },
+      {
+        "find": "{{unsubscribe_url}}",
+        "with": "Your provider’s working unsubscribe URL or merge tag"
+      }
+    ],
+    "notes": [
+      "This story and quote are fictional examples. Replace them with an approved customer story and a quote you have permission to use.",
+      "Remove the “fictional example” label only after replacing the example. Include results only when you can substantiate them."
+    ]
+  },
+  {
+    "id": "review-request",
+    "name": "Review request",
+    "category": "marketing",
+    "description": "A short post-purchase request that welcomes an honest review and offers a separate help link.",
+    "subject": "How is your everyday notebook?",
+    "preheader": "We would like to hear what you think.",
+    "replace": [
+      {
+        "find": "Northstar",
+        "with": "Your company or product name"
+      },
+      {
+        "find": "#1048",
+        "with": "Order reference"
+      },
+      {
+        "find": "https://example.com/reviews/1048",
+        "with": "Review form URL"
+      },
+      {
+        "find": "https://example.com/orders/help",
+        "with": "Order support URL"
+      },
+      {
+        "find": "{{company_address}}",
+        "with": "Your company’s postal address"
+      },
+      {
+        "find": "{{unsubscribe_url}}",
+        "with": "Your provider’s working unsubscribe URL or merge tag"
+      }
+    ],
+    "notes": [
+      "Send after the customer has had time to use the item. Replace the product and order reference.",
+      "Ask for an honest review without filtering for a positive rating. Keep customer support available as a separate action."
+    ]
+  }
+]

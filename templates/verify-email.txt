@@ -1,0 +1,9 @@
+Thanks for creating a Northstar account. Please confirm your email address to finish setting it up.
+
+Confirm email address: https://example.com/verify-email
+
+This confirmation link expires in 24 hours. If you did not create an account, no action is needed.
+
+---
+Northstar
+Help: https://example.com/help

@@ -1,0 +1,11 @@
+Hi Alex, use this link to sign in to Northstar. There is no password to remember.
+
+Sign in: https://example.com/sign-in
+
+This link expires in 15 minutes and can be used once.
+
+If you did not ask to sign in, ignore this email. Do not forward it: anyone with the link can use it to access your account.
+
+---
+Northstar
+Help: https://example.com/help

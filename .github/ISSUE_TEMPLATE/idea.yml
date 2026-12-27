@@ -1,0 +1,11 @@
+name: A template you miss
+description: An email that you need and can't find here.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: email
+    attributes:
+      label: Which email?
+      description: Say when it is sent, who gets it, and what they should do with it.
+    validations:
+      required: true

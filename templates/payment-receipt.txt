@@ -1,0 +1,14 @@
+Thank you. Your payment for Northstar has gone through.
+
+Paid: $29.00 USD
+Plan: Northstar Standard
+Billing period: Sep 10 – Oct 9, 2026
+Payment method: Visa ending in 4242
+Receipt: NS-2026-0910
+
+Download receipt: https://example.com/receipts/0910
+Billing help: https://example.com/billing/help
+
+---
+Northstar
+Help: https://example.com/help

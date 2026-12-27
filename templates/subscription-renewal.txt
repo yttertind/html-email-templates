@@ -1,0 +1,12 @@
+Hi Alex, your Northstar subscription is due to renew soon.
+
+Plan: Northstar Standard
+Renewal date: October 10, 2026
+Upcoming charge: $29.00 USD
+Billing frequency: Monthly
+
+Manage or cancel before renewal: https://example.com/billing/subscription
+
+---
+Northstar
+Help: https://example.com/help

@@ -1,0 +1,12 @@
+For your next good idea.
+
+Take 20% off our notebook collection this week.
+Use code THANKYOU20 at checkout.
+
+Find your notebook: https://example.com/notebooks
+
+Offer ends September 20, 2026 at 23:59 UTC. Applies to full-price notebooks only. Cannot be combined with other offers. Shipping and taxes are excluded.
+
+---
+Fieldnotes · {{company_address}}
+Unsubscribe: {{unsubscribe_url}}

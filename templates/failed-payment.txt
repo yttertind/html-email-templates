@@ -1,0 +1,11 @@
+Hi Alex, we could not process your $29.00 USD payment for Northstar Standard.
+
+Your workspace is still available. We will try the payment again on September 13, 2026.
+
+Update payment method: https://example.com/billing/payment-method
+
+Check that your card details are current and that your bank allows the payment. Billing help: https://example.com/billing/help
+
+---
+Northstar
+Help: https://example.com/help

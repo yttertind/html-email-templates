@@ -1,0 +1,15 @@
+Still thinking it over?
+
+You left something in your basket. We saved the details so you can take another look.
+
+The everyday notebook
+Oat · Dotted paper · Quantity 1
+$18.00 USD
+
+Return to your basket: https://example.com/cart/restore
+
+Shipping and tax are calculated at checkout. Availability and prices can change. Help: https://example.com/help
+
+---
+Fieldnotes · {{company_address}}
+Unsubscribe: {{unsubscribe_url}}

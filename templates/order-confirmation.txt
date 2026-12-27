@@ -1,0 +1,18 @@
+Hi Alex, we have received order #1048. We will email you again when it ships.
+
+Everyday notebook × 2: $36.00
+Shipping: $4.00
+Tax: $0.00
+Total paid: $40.00
+
+Delivering to:
+Alex Morgan
+12 Example Street
+Portland, OR 97205
+
+Estimated dispatch: September 14–15, 2026
+View your order: https://example.com/orders/1048
+
+---
+Northstar
+Help: https://example.com/help

@@ -1,0 +1,12 @@
+Hi Alex, you have had a little time with your everyday notebook. We would like to hear how it is working for you.
+
+The everyday notebook · Order #1048
+
+A few honest words help other people choose and help us improve what we make.
+
+Write a review: https://example.com/reviews/1048
+Something not right? https://example.com/orders/help
+
+---
+Northstar · {{company_address}}
+Unsubscribe: {{unsubscribe_url}}

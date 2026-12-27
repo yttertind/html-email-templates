@@ -1,0 +1,13 @@
+Sam has invited you to the Acorn workspace on Studio.
+
+Workspace: Acorn
+Your role: Editor
+Invited by: Sam
+
+Accept invitation: https://example.com/invitation
+
+This invitation expires in 7 days. If you were not expecting it, check with Sam before joining.
+
+---
+Studio
+Help: https://example.com/help

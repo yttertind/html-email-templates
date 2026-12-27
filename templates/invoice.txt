@@ -1,0 +1,15 @@
+Hi Alex, here is your invoice for the September design retainer.
+
+Invoice: INV-204
+Design retainer: $1,200.00
+Tax: $0.00
+Amount due: $1,200.00 USD
+Due date: September 24, 2026
+
+View and pay invoice: https://example.com/invoices/204
+
+If you have already arranged payment, thank you. Contact billing with any questions: https://example.com/billing/help
+
+---
+Northstar
+Help: https://example.com/help
