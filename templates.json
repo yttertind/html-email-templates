@@ -177,7 +177,7 @@
       }
     ],
     "notes": [
-      "Put the title of the show in the picture and also in the text, for people whose mail program hides pictures.",
+      "Put the title of the show in the picture and also in the text, for people whose email client hides pictures.",
       "The rows below are easy to change: each poster is one table cell with a link."
     ]
   },
@@ -1105,7 +1105,7 @@
     ],
     "notes": [
       "Show the address that is being confirmed. People have more than one, and mistype them.",
-      "Let the link open a page with one more button, since some mail programs open links by themselves."
+      "Let the link open a page with one more button, since some email clients open links by themselves."
     ]
   },
   {
@@ -1276,7 +1276,7 @@
     ],
     "notes": [
       "Make the link work once and for a short time.",
-      "Some mail programs open links to check them. Ask for one more press on your page, so that such a check does not use up the link."
+      "Some email clients open links to check them. Ask for one more press on your page, so that such a check does not use up the link."
     ]
   },
   {

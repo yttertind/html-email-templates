@@ -109,9 +109,10 @@ Each brand has a page and a JSON file with the trigger, the timing, the subject,
 
 ## What is tested
 
-- **In browsers:** the layout in Chromium 159 and WebKit 27.2, at 320, 375, 600 and 900 pixels, in light and dark mode. Last done on 27 December 2026.
+- **In browsers:** the layout in Chromium 159 and WebKit 27.2, at 320, 375, 600 and 900 pixels, in light and dark mode. Last done on 28 December 2026.
 - **Against the tables from [Can I email](https://www.caniemail.com):** Gmail and Outlook.com use the fallback font, Gmail leaves out the dark version, and classic Outlook on Windows draws square corners. The tables are from 13 May 2026.
-- **In the mail programs themselves:** not yet. If something looks wrong in yours, please [tell us](https://github.com/yttertind/html-email-templates/issues/new/choose), with a screenshot.
+- **In Outlook for Mac:** we opened all of them on 28 December 2026, in dark mode, and some in light mode too. Outlook turns light backgrounds dark by itself, so dark logos and icons have a thin light edge that you only see there.
+- **In Gmail, Apple Mail and Outlook on Windows:** not yet. If something looks wrong in yours, please [tell us](https://github.com/yttertind/html-email-templates/issues/new/choose), with a screenshot.
 
 ## License
 
